@@ -39,7 +39,8 @@ npm run preview
 
 **Code and hosting:**
 - **Code:** GitHub, `amruthaanil402/lume-psc-pyq`, public, branch `main`.
-- **Hosting:** Vercel project `lume-learning`, connected to that repo. Every push to `main` deploys to https://lume-learning.vercel.app.
+- **Hosting:** Vercel project `lume-psc-pyq`, connected to that repo. Every push to `main` deploys to https://lume-psc-pyq.vercel.app.
+- **Do not touch** the other Vercel project, `lume-learning` (https://lume-learning.vercel.app). It is the client's separate Science & Maths classes site, uploaded with Vercel Drop and not linked to Git.
 - **Routing:** `vercel.json` rewrites every path to `index.html`, so client routes like `/exams/ldc` load directly.
 - **Pushing:** Git is at `C:\Program Files\Git\cmd\git.exe` (not on the agent shell's PATH). Git Credential Manager stores the GitHub login.
 
