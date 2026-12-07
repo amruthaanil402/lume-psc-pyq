@@ -1,0 +1,269 @@
+{
+  "title": "Last Grade Servants (Various) – Pathanamthitta, Idukki, Malappuram, Kannur, 23 November 2024 (Question Code 165/2024)",
+  "idPrefix": "lgs-2024-165",
+  "source": {
+    "type": "pyq",
+    "exam": "LGS",
+    "category": "535/2023",
+    "booklet": "A",
+    "keyType": "final",
+    "paperCode": "165/2024",
+    "date": "2024-11-23",
+    "districts": [
+      "Pathanamthitta",
+      "Idukki",
+      "Malappuram",
+      "Kannur"
+    ],
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-01/finalkeyforomr_165_24m.pdf"
+  },
+  "exclude": {
+    "18": "economics, outside the LGS syllabus",
+    "35": "literature, outside the LGS syllabus",
+    "36": "taxation, outside the LGS syllabus",
+    "46": "Sanskrit literature, outside the LGS syllabus",
+    "48": "sociology, outside the LGS syllabus",
+    "51": "outdated (asks for the current UN Secretary-General)",
+    "82": "maths not readable",
+    "84": "maths not readable",
+    "86": "maths not readable"
+  },
+  "fixes": {
+    "6": {
+      "question": "രവീന്ദ്രനാഥ ടാഗോർ ‘കേരളത്തിന്റെ രാജാറാം മോഹൻ റോയ്’ എന്നു വിശേഷിപ്പിച്ചത്",
+      "options": [
+        "ഡോ. അയ്യത്താൻ ഗോപാലൻ",
+        "ബ്രഹ്മാനന്ദ ശിവയോഗി",
+        "വാഗ്ഭടാനന്ദൻ",
+        "ചട്ടമ്പി സ്വാമികൾ"
+      ]
+    },
+    "97": {
+      "question": "A, B യുടെ അച്ഛനാണ്.\nC, D യുടെ സഹോദരനാണ്.\nE, C യുടെ അമ്മയാണ്.\nB യും D യും സഹോദരന്മാരാണ്.\nE-ക്ക് A യുമായുള്ള ബന്ധം എന്ത് ?"
+    },
+    "100": {
+      "options": [
+        "X ÷ Y",
+        "X × Y",
+        "X + Y",
+        "Xʸ"
+      ]
+    }
+  },
+  "factCheck": {
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 50th G7 summit (2024) was held in Apulia, Italy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/50th_G7_summit"
+      ]
+    },
+    "21": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Gaganyaan is India's first human spaceflight programme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gaganyaan"
+      ]
+    },
+    "23": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Manu Bhaker won bronze in the women's 10 m air pistol at Paris 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manu_Bhaker"
+      ]
+    },
+    "24": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "India's first underwater metro tunnel (under the Hooghly, Kolkata Metro) was inaugurated on 6 March 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kolkata_Metro"
+      ]
+    },
+    "31": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Mammootty was named best actor at the 53rd Kerala State Film Awards (Nanpakal Nerathu Mayakkam).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/53rd_Kerala_State_Film_Awards"
+      ]
+    },
+    "32": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Australia won the 2023 ICC Men's Cricket World Cup.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup"
+      ]
+    },
+    "47": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Aditya-L1 was launched on PSLV-C57 on 2 September 2023.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aditya-L1"
+      ]
+    },
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Argentina, a South American country, won the 2022 FIFA World Cup.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "“Soil and water: a source of life” was the theme of World Soil Day 2023.",
+      "sources": [
+        "https://www.fao.org/world-soil-day/en/"
+      ]
+    },
+    "52": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2023 Nobel Memorial Prize in Economic Sciences went to Claudia Goldin.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/"
+      ]
+    },
+    "58": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Saudi Arabia hosted World Environment Day 2024.",
+      "sources": [
+        "https://www.unep.org/news-and-stories/press-release/saudi-arabia-and-unep-launch-world-environment-day-campaigns-combat",
+        "https://www.unep.org/en/events/un-day/world-environment-day-2024"
+      ]
+    },
+    "59": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Zimbabwe introduced the ZiG (Zimbabwe Gold) currency in April 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zimbabwe_Gold"
+      ]
+    },
+    "65": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The theme of World Environment Day 2024 was land restoration, desertification and drought resilience.",
+      "sources": [
+        "https://www.unep.org/en/events/un-day/world-environment-day-2024"
+      ]
+    },
+    "66": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2023 Nobel Prize in Chemistry was shared by three people: Moungi Bawendi, Louis Brus and Alexei Ekimov.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/2023/summary/"
+      ]
+    },
+    "79": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The first captive breeding of the Himalayan vulture in India was recorded at the Assam State Zoo, Guwahati.",
+      "sources": [
+        "https://www.deccanherald.com/india/rescued-himalayan-vultures-script-indias-first-captive-breeding-success-story-in-assam-zoo-1242902.html",
+        "https://threatenedtaxa.org/index.php/JoTT/article/view/8607"
+      ]
+    },
+    "80": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Nagaland became the first state to implement a disaster risk insurance scheme (parametric insurance with SBI General, 2024).",
+      "sources": [
+        "https://www.gktoday.in/nagaland-becomes-first-state-to-implement-disaster-insurance/",
+        "https://theprint.in/india/nagaland-govt-sbi-general-insurance-ink-mou-on-disaster-risk-management-solution/2204956"
+      ]
+    }
+  },
+  "topics": {
+    "1": "india-history",
+    "2": "india-history",
+    "3": "india-history",
+    "4": "india-history",
+    "5": "india-history",
+    "6": "kerala-renaissance",
+    "8": "kerala-renaissance",
+    "9": "kerala-renaissance",
+    "12": "current-affairs",
+    "13": "civics",
+    "14": "civics",
+    "15": "civics",
+    "16": "civics",
+    "17": "civics",
+    "19": "india-history",
+    "21": "current-affairs",
+    "22": "india-history",
+    "23": "current-affairs",
+    "24": "current-affairs",
+    "25": "india-geography",
+    "26": "india-geography",
+    "27": "india-geography",
+    "28": "kerala",
+    "29": "india-geography",
+    "30": "kerala",
+    "31": "current-affairs",
+    "32": "current-affairs",
+    "33": "kerala",
+    "34": "kerala",
+    "37": "kerala",
+    "38": "kerala",
+    "39": "kerala",
+    "40": "kerala",
+    "41": "india-geography",
+    "42": "india-geography",
+    "44": "civics",
+    "47": "current-affairs",
+    "49": "current-affairs",
+    "50": "current-affairs",
+    "52": "current-affairs",
+    "53": "natural-science",
+    "54": "natural-science",
+    "56": "natural-science",
+    "57": "natural-science",
+    "58": "current-affairs",
+    "59": "current-affairs",
+    "60": "physical-science",
+    "61": "physical-science",
+    "62": "physical-science",
+    "63": "physical-science",
+    "64": "physical-science",
+    "65": "current-affairs",
+    "66": "current-affairs",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "natural-science",
+    "72": "natural-science",
+    "73": "natural-science",
+    "75": "natural-science",
+    "76": "natural-science",
+    "77": "kerala",
+    "79": "current-affairs",
+    "80": "current-affairs",
+    "81": "arithmetic",
+    "85": "arithmetic",
+    "87": "arithmetic",
+    "88": "arithmetic",
+    "89": "arithmetic",
+    "90": "mental-ability",
+    "92": "arithmetic",
+    "93": "mental-ability",
+    "94": "mental-ability",
+    "95": "mental-ability",
+    "96": "arithmetic",
+    "97": "mental-ability",
+    "98": "mental-ability",
+    "99": "mental-ability",
+    "100": "mental-ability"
+  }
+}

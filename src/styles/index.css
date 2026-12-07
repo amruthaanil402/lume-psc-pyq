@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Brand tokens — colours sampled from the LUME logo */
+@theme {
+  --color-bg: #f6f7f7;
+  --color-surface: #ffffff;
+  --color-ink: #0e1b24;
+  --color-muted: #5b6b76;
+  --color-line: #e3e7ea;
+
+  --color-brand: #045e89;
+  --color-brand-deep: #03476a;
+  --color-brand-soft: #e7f0f5;
+
+  --color-lume: #e8cf1f;
+  --color-lume-soft: #fbf3c4;
+
+  --color-correct: #1f9d6b;
+  --color-correct-soft: #dcf3e8;
+  --color-wrong: #d9473f;
+  --color-wrong-soft: #fbe4e2;
+
+  --font-display: "Geist", "Noto Sans Malayalam", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Malayalam", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-chip: 12px;
+  --radius-card: 20px;
+  --radius-panel: 28px;
+
+  --shadow-soft: 0 1px 2px rgb(14 27 36 / 0.04), 0 8px 24px rgb(14 27 36 / 0.06);
+}
+
+/* Lenis recommended styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+[lang="ml"] {
+  line-height: 1.75;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* SplitText line masks */
+.line-mask {
+  overflow: clip;
+  padding-bottom: 0.08em;
+}

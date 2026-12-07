@@ -1,0 +1,59 @@
+{
+  "title": "LD Clerk – Various Departments, Thiruvananthapuram & Malappuram, 17 June 2017 (Question Code 069/2017)",
+  "idPrefix": "ldc-2017-069",
+  "source": {
+    "type": "pyq",
+    "exam": "LDC",
+    "paperCode": "069/2017",
+    "date": "2017-06-17",
+    "districts": ["Thiruvananthapuram", "Malappuram"],
+    "booklet": "A",
+    "keyType": "provisional",
+    "paperUrl": "https://keralapsc.gov.in/pscnew/sites/default/files/inline-files/069_2017_m_set_a_0.pdf",
+    "keyUrl": "https://keralapsc.gov.in/sites/default/files/2018-08/69_17_provl_answer_key_mal.pdf"
+  },
+  "exclude": {
+    "16": "current affairs, outdated",
+    "21": "current affairs from 2017",
+    "22": "current affairs, outdated",
+    "23": "fact changed after 2019 amendment",
+    "39": "degree symbols not readable",
+    "51": "fractions not readable",
+    "52": "fractions not readable",
+    "53": "exponents not readable",
+    "58": "fractions not readable",
+    "70": "options not readable",
+    "76": "depends on underlined word",
+    "92": "depends on a picture"
+  },
+  "fixes": {
+    "4": { "question": "വിജയനഗര രാജാവായിരുന്ന കൃഷ്ണദേവരായർ ഏത് രാജവംശത്തിലുൾപ്പെടുന്നു ?" },
+    "55": { "options": ["360°", "180°", "300°", "90°"] },
+    "63": { "question": "10⁴⁹⁹ -ൽ എത്ര അക്കങ്ങൾ ഉണ്ട് ?" },
+    "79": { "question": "I couldn’t tolerate her behaviour.\n(Find out the appropriate phrasal verb for the word ‘tolerate’)" },
+    "82": { "question": "She has hit the nail on the head, while speaking to her relatives.\n(Find out the meaning of the idiom ‘hit the nail on the head’)" },
+    "94": { "question": "‘കോടിമുണ്ട്’ :- ഇതിലെ ‘കോടി’ എന്ന പദത്തിന്റെ അർത്ഥം കണ്ടെത്തി എഴുതുക." }
+  },
+  "topics": {
+    "1": "geography", "2": "geography", "3": "history", "4": "history", "5": "geography",
+    "6": "arts-culture", "7": "geography", "8": "arts-culture", "9": "geography", "10": "geography",
+    "11": "history", "12": "economics", "13": "important-acts", "14": "important-acts", "15": "constitution",
+    "17": "history", "18": "history", "19": "history", "20": "constitution",
+    "24": "economics", "25": "kerala-governance", "26": "important-acts", "27": "history", "28": "geography",
+    "29": "economics", "30": "economics", "31": "chemistry", "32": "chemistry", "33": "chemistry",
+    "34": "chemistry", "35": "chemistry", "36": "physics", "37": "physics", "38": "geography",
+    "40": "physics", "41": "biology-health", "42": "biology-health", "43": "biology-health", "44": "biology-health",
+    "45": "geography", "46": "biology-health", "47": "biology-health", "48": "biology-health", "49": "biology-health",
+    "50": "geography",
+    "54": "maths-reasoning", "55": "maths-reasoning", "56": "maths-reasoning", "57": "maths-reasoning",
+    "59": "maths-reasoning", "60": "maths-reasoning", "61": "maths-reasoning", "62": "maths-reasoning",
+    "63": "maths-reasoning", "64": "maths-reasoning", "65": "maths-reasoning", "66": "maths-reasoning",
+    "67": "maths-reasoning", "68": "maths-reasoning", "69": "maths-reasoning",
+    "71": "english", "72": "english", "73": "english", "74": "english", "75": "english",
+    "77": "english", "78": "english", "79": "english", "80": "english", "81": "english", "82": "english",
+    "83": "english", "84": "english", "85": "english", "86": "english", "87": "english", "88": "english",
+    "89": "english", "90": "english",
+    "91": "malayalam", "93": "malayalam", "94": "malayalam", "95": "malayalam", "96": "malayalam",
+    "97": "malayalam", "98": "malayalam", "99": "malayalam", "100": "malayalam"
+  }
+}

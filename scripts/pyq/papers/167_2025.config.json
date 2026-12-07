@@ -1,0 +1,212 @@
+{
+  "title": "Woman Fire and Rescue Officer (Trainee), Fire and Rescue Services, 6 December 2025 (Question Code 167/2025)",
+  "idPrefix": "fro-2025-167",
+  "replace": [
+    [
+      "അറി യപ്പെടുന്നു",
+      "അറിയപ്പെടുന്നു"
+    ]
+  ],
+  "joins": [
+    "അടി|സ്ഥാനത്തിൽ",
+    "സ്ഥാപിച്ചി|രിക്കുന്നത്.",
+    "മാറ്റി|യത്",
+    "യ|പ്പെടുന്നു.",
+    "സൂചി|പ്പിക്കുന്നു",
+    "പ്രസ്താവ|നകൾ",
+    "കിലോ|മീറ്ററും",
+    "ശരി|യായത്",
+    "നടത്തുന്നതി|നായുള്ള",
+    "തരം|തിരിക്കുന്നതിനെ",
+    "നിരുപദ്രവകാരി|യുമാണെന്ന്"
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Woman Fire & Rescue Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "215/2025",
+    "paperCode": "167/2025",
+    "date": "2025-12-06",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-12/167-25%20M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-01/fkey-167-25-malayalam.pdf"
+  },
+  "exclude": {
+    "51": "maths not readable"
+  },
+  "fixes": {
+    "38": {
+      "options": [
+        "N/m²",
+        "Kg.m/s²",
+        "Kg/m.s²",
+        "പാസ്കൽ"
+      ]
+    },
+    "40": {
+      "options": [
+        "72 × 10⁷ J",
+        "7.2 × 10⁵ J",
+        "720 × 10⁵ J",
+        "72 × 10⁶ J"
+      ]
+    }
+  },
+  "factCheck": {
+    "4": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Kerala Jyothi award 2025, announced on 31 October 2025, went to historian Dr M.R. Raghava Warrier.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2025/10/31/kerala-awards-2025-recipients.html",
+        "https://keralakaumudi.com/en/news/news-amp.php?id=1638693"
+      ]
+    },
+    "18": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Tesla is an electric-car maker; it entered India with its first showroom in Mumbai on 15 July 2025.",
+      "sources": [
+        "https://techcrunch.com/2025/07/14/tesla-finally-enters-india-nine-years-after-elon-musk-first-teased-its-debut",
+        "https://www.euronews.com/2025/07/16/tesla-opens-first-showroom-in-india-but-evs-likely-too-expensive-for-locals"
+      ]
+    },
+    "26": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Jan Vishwas (Amendment of Provisions) Bill, 2023 decriminalised 183 provisions in 42 Central Acts administered by 19 ministries/departments; it became an Act in August 2023.",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=1943393",
+        "https://www.scconline.com/blog/post/2023/08/16/jan-vishwas-amendment-of-provisions-act-2023"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2024 Nobel Peace Prize went to Nihon Hidankyo, the Japanese organisation of atomic-bomb survivors.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/peace/2024/summary/"
+      ]
+    },
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Prabha Varma won the 2025 ONV Literary Award and Banu Mushtaq won the 2025 International Booker Prize, so (i) and (ii) are right; the 2024 Mathrubhumi Literary Award went to Sarah Joseph and the 2024 Vayalar Award to Ashokan Charuvil, so (iii) and (iv) are wrong.",
+      "sources": [
+        "https://keralakaumudi.com/en/news/kerala/general/comprehensive-contribution-to-field-of-literature-poet-prabha-varma-wins-onv-award-1532877",
+        "https://www.deccanherald.com/india/kerala/prominent-writer-sarah-joseph-conferred-with-mathrubhumi-literary-award-3576835",
+        "https://www.onmanorama.com/news/kerala/2024/10/06/ashokan-charuvil-vayalar-award-kattoorkadavu.html",
+        "https://thebookerprizes.com/the-booker-library/prize-years/international/2025"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Meenangadi grama panchayat (Wayanad) won the first Carbon Neutral Vishesh Panchayat Puraskar of the Ministry of Panchayati Raj, presented in April 2023.",
+      "sources": [
+        "https://webjosh.com/article/meenangadi-grama-panchayat-bags-carbon-neutral-vishesh-panchayat-puraskar-1681778470-10290",
+        "https://www.onmanorama.com/lifestyle/news/2024/12/17/meenangadi-ambitious-mission-carbon-neutral-panchayat.html"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "current-affairs",
+    "5": "history",
+    "6": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "physics",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "current-affairs",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "26": "current-affairs",
+    "27": "constitution",
+    "28": "kerala-governance",
+    "29": "kerala-governance",
+    "30": "kerala-governance",
+    "31": "kerala-governance",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "current-affairs",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "chemistry",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "history",
+    "49": "current-affairs",
+    "50": "current-affairs",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "fire",
+    "62": "fire",
+    "63": "fire",
+    "64": "fire",
+    "65": "fire",
+    "66": "fire",
+    "67": "fire",
+    "68": "fire",
+    "69": "fire",
+    "70": "first-aid",
+    "71": "first-aid",
+    "72": "first-aid",
+    "73": "first-aid",
+    "74": "first-aid",
+    "75": "first-aid",
+    "76": "first-aid",
+    "77": "first-aid",
+    "78": "first-aid",
+    "79": "it-act",
+    "80": "it-act",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

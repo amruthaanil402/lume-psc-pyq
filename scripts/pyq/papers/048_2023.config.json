@@ -1,0 +1,159 @@
+{
+  "title": "Fire and Rescue Officer (+2 Level Main Exam 2022), Fire and Rescue Services, 29 May 2023 (Question Code 048/2023)",
+  "idPrefix": "fro-2023-048",
+  "replace": [
+    [
+      "⟨â⟩",
+      "ര"
+    ],
+    [
+      "മാനൃമരണ",
+      "മാതൃമരണ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Fire & Rescue Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "+2 Level Main Exam 2022",
+    "paperCode": "048/2023",
+    "date": "2023-05-29",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-05/48_2023_malayalam.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-07/048_2023_m.pdf"
+  },
+  "exclude": {
+    "6": "outdated (asks for a current office-holder)",
+    "31": "outdated (the number of constitutional amendments has changed since)",
+    "41": "current affairs from a paper older than 2024",
+    "45": "current affairs from a paper older than 2024",
+    "50": "current affairs from a paper older than 2024"
+  },
+  "fixes": {
+    "25": {
+      "options": [
+        "44-ആം ഭേദഗതി",
+        "42-ആം ഭേദഗതി",
+        "73-ആം ഭേദഗതി",
+        "96-ആം ഭേദഗതി"
+      ]
+    },
+    "51": {
+      "question": "(0.001 × 0.04) ÷ (0.004 × 0.01) = ______ ?"
+    },
+    "53": {
+      "question": "3ⁿ⁻² = 243 ആയാൽ n ന്റെ വില എത്ര?"
+    },
+    "54": {
+      "question": "25 – (30 + 42) ÷ 12 × 2 = ______ ?"
+    },
+    "56": {
+      "question": "ചതുരത്തിലെ വിട്ടുപോയ കളത്തിലെ സംഖ്യ ഏത്?\n3 | 8 | 9\n6 | ? | 4\n11 | 2 | 7"
+    },
+    "59": {
+      "question": "A എന്ന സ്ഥലത്തു നിന്ന് ജോണി 2/5 Km വടക്കോട്ട് സഞ്ചരിച്ച ശേഷം 1 2/3 Km തെക്കോട്ട് സഞ്ചരിച്ചു. എങ്കിൽ A യിൽ നിന്ന് ജോണി എത്ര ദൂരെയാണ്?",
+      "options": [
+        "1 4/15 Km വടക്ക്",
+        "1 4/15 Km തെക്ക്",
+        "1 2/3 Km വടക്ക്",
+        "1 2/3 Km തെക്ക്"
+      ]
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "12": "geography",
+    "13": "geography",
+    "14": "economics",
+    "15": "geography",
+    "16": "geography",
+    "17": "economics",
+    "18": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "27": "kerala-governance",
+    "28": "kerala-governance",
+    "29": "kerala-governance",
+    "30": "kerala-governance",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "fire",
+    "82": "fire",
+    "83": "fire",
+    "84": "fire",
+    "85": "fire",
+    "86": "fire",
+    "87": "fire",
+    "88": "fire",
+    "89": "fire",
+    "90": "first-aid",
+    "91": "first-aid",
+    "92": "first-aid",
+    "93": "first-aid",
+    "94": "first-aid",
+    "95": "first-aid",
+    "96": "first-aid",
+    "97": "first-aid",
+    "98": "first-aid",
+    "99": "it-act",
+    "100": "it-act"
+  }
+}

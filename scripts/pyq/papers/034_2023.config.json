@@ -1,0 +1,59 @@
+{
+  "title": "Jr. Assistant / Clerk / LD Clerk – SSLC Level Main Examination 2022, 6 May 2023 (Question Code 034/2023)",
+  "idPrefix": "ldc-2023-034",
+  "source": {
+    "type": "pyq",
+    "exam": "LDC",
+    "paperCode": "034/2023",
+    "date": "2023-05-06",
+    "districts": [],
+    "booklet": "A",
+    "keyType": "provisional",
+    "paperUrl": "http://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf",
+    "keyUrl": "http://www.keralapsc.gov.in/sites/default/files/2023-05/jr__asst__slc___malayalam.pdf"
+  },
+  "exclude": {
+    "6": "current affairs from 2022",
+    "13": "current affairs from 2022",
+    "15": "current affairs from 2022",
+    "21": "current affairs, outdated",
+    "24": "current affairs from 2022",
+    "50": "current affairs from 2022",
+    "52": "current affairs from 2021",
+    "57": "current affairs from 2022",
+    "58": "current affairs from 2022",
+    "69": "current affairs, outdated",
+    "75": "fractions not readable",
+    "78": "symbols not readable"
+  },
+  "fixes": {
+    "17": { "question": "ധാതുക്കളുടെ ശേഖരമുള്ള സ്ഥലം ലിസ്റ്റ് 1 ലും അവിടെ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്ന ധാതുക്കൾ ലിസ്റ്റ് 2 ലും നൽകിയിരിക്കുന്നു. ശരിയായ ജോഡികൾ കണ്ടെത്തി ഉത്തരം നൽകുക :\n(I) മയൂർഭഞ്ജ് – (a) കൽക്കരി\n(II) കോലാർ – (b) ചെമ്പ്\n(III) റാണിഗഞ്ച് – (c) സ്വർണ്ണം\n(IV) മലഞ്ച്ഖണ്ഡ് – (d) ഇരുമ്പ്\nഉത്തരം ക്രമത്തിൽ: I II III IV" },
+    "40": {
+      "question": "എബി (AB) രക്ത ഗ്രൂപ്പുള്ള ഒരാൾക്ക് ഏതൊക്കെ ഗ്രൂപ്പുകാർക്ക് രക്തം ദാനം ചെയ്യാൻ സാധിക്കും?",
+      "options": ["രക്തഗ്രൂപ്പ് എ (A)", "രക്തഗ്രൂപ്പ് ബി (B)", "രക്തഗ്രൂപ്പ് ഒ (O)", "രക്തഗ്രൂപ്പ് എബി (AB)"]
+    },
+    "77": { "options": ["175°", "180°", "178°", "185°"] },
+    "94": { "question": "അ + അൻ = അവൻ ഇവിടെ സന്ധിയേത്?" }
+  },
+  "topics": {
+    "1": "history", "2": "history", "3": "history", "4": "history", "5": "history",
+    "7": "geography", "8": "geography", "9": "geography", "10": "geography", "11": "geography", "12": "geography",
+    "14": "economics", "16": "economics", "17": "geography", "18": "economics", "19": "economics",
+    "20": "constitution", "22": "constitution", "23": "kerala-governance", "25": "important-acts",
+    "26": "constitution", "27": "kerala-governance", "28": "constitution", "29": "kerala-governance",
+    "30": "constitution", "31": "geography", "32": "kerala-governance", "33": "constitution", "34": "geography",
+    "35": "biology-health", "36": "biology-health", "37": "biology-health", "38": "biology-health",
+    "39": "geography", "40": "biology-health", "41": "geography", "42": "physics", "43": "physics",
+    "44": "physics", "45": "chemistry", "46": "physics", "47": "chemistry", "48": "chemistry", "49": "chemistry",
+    "51": "chemistry", "53": "arts-culture", "54": "arts-culture", "55": "arts-culture", "56": "arts-culture",
+    "59": "computer", "60": "computer", "61": "computer", "62": "computer", "63": "computer",
+    "64": "important-acts", "65": "important-acts", "66": "constitution", "67": "important-acts",
+    "68": "important-acts", "70": "history",
+    "71": "maths-reasoning", "72": "maths-reasoning", "73": "maths-reasoning", "74": "maths-reasoning",
+    "76": "maths-reasoning", "77": "maths-reasoning", "79": "maths-reasoning", "80": "maths-reasoning",
+    "81": "english", "82": "english", "83": "english", "84": "english", "85": "english",
+    "86": "english", "87": "english", "88": "english", "89": "english", "90": "english",
+    "91": "malayalam", "92": "malayalam", "93": "malayalam", "94": "malayalam", "95": "malayalam",
+    "96": "malayalam", "97": "malayalam", "98": "malayalam", "99": "malayalam", "100": "malayalam"
+  }
+}

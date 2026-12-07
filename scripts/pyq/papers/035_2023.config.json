@@ -1,0 +1,153 @@
+{
+  "title": "Beat Forest Officer etc. (Forest), 9 May 2023 (Question Code 035/2023)",
+  "idPrefix": "bfo-2023-035",
+  "joins": [
+    "കാരണമായ|തെന്ത്?"
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Beat Forest Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "303–305/2022, 556–563/2022",
+    "paperCode": "035/2023",
+    "date": "2023-05-09",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-05/035_2023_m_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-06/035_2023_m.pdf"
+  },
+  "exclude": {
+    "18": "current affairs from a paper older than 2024",
+    "30": "outdated (asks for a current office-holder)",
+    "41": "current affairs from a paper older than 2024",
+    "48": "current affairs from a paper older than 2024",
+    "53": "maths not readable",
+    "60": "maths not readable",
+    "67": "needs the underlined word, which the text does not show"
+  },
+  "fixes": {
+    "7": {
+      "question": "ആൻഡമാൻ നിക്കോബാർ ദ്വീപുകൾ, സുന്ദർബൻസ്, മഹാനദി, കൃഷ്ണ, ഗോദാവരി എന്നീ നദികളുടെ പ്രദേശങ്ങൾ ______ വനങ്ങൾക്ക് പ്രസിദ്ധമാണ്."
+    },
+    "11": {
+      "options": [
+        "നൈട്രജൻ",
+        "CO₂",
+        "മീഥേൻ",
+        "ക്ലോറോഫ്ലൂറോ കാർബൺ"
+      ]
+    },
+    "12": {
+      "question": "ചേരുംപടി ചേർക്കുക :\nA₁ കൽപ്പാക്കം  |  (1) ന്യൂസ്പ്രിന്റ്\nB₁ ഝാരിയ  |  (2) എണ്ണ ശുദ്ധീകരണശാല\nC₁ മഥുര  |  (3) കൽക്കരി ഖനനം\nD₁ നേപ്പാനഗർ  |  (4) ആണവ നിലയം\nഉത്തരം A₁ B₁ C₁ D₁ എന്ന ക്രമത്തിൽ :"
+    },
+    "13": {
+      "question": "താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ശരിയേത്?\n(i) കോർപ്പറേറ്റ് നികുതി, വ്യക്തിഗത ആദായനികുതി എന്നിവ കേന്ദ്ര സർക്കാർ ചുമത്തുന്നതാണ്\n(ii) വസ്തു നികുതി, സ്റ്റാമ്പ് ഡ്യൂട്ടി എന്നിവ കേന്ദ്ര സർക്കാർ ചുമത്തുന്നതാണ്\n(iii) കോർപ്പറേറ്റ് നികുതി, യൂണിയൻ എക്സൈസ് ഡ്യൂട്ടി എന്നിവ കേന്ദ്ര സർക്കാർ ചുമത്തുന്നതാണ്"
+    },
+    "25": {
+      "question": "താഴെ തന്നിരിക്കുന്നവയിൽ ശരിയായ ജോഡി കണ്ടെത്തുക :\n(ഭരണഘടനാ ആശയങ്ങൾ – കടം കൊണ്ട രാജ്യങ്ങൾ)\n(1) ഏക പൗരത്വം – ബ്രിട്ടൻ\n(2) ഭരണഘടനാ ഭേദഗതി – കാനഡ\n(3) അടിയന്തരാവസ്ഥ – ആസ്ട്രേലിയ\n(4) മൗലികകടമകൾ – യു.എസ്.എസ്.ആർ. (USSR)"
+    },
+    "88": {
+      "options": [
+        "PARIVESH",
+        "MOEFCC",
+        "TRAFFIC",
+        "സംസ്ഥാന വനംവകുപ്പ്"
+      ]
+    },
+    "96": {
+      "question": "വന്യജീവി സംരക്ഷണ നിയമം - 1972-ൽ വേട്ടയെ നിർവ്വചിക്കുന്ന സെക്ഷൻ :"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "4": "history",
+    "5": "history",
+    "6": "arts-culture",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "geography",
+    "13": "economics",
+    "14": "geography",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "27": "kerala-governance",
+    "28": "geography",
+    "29": "kerala-governance",
+    "31": "constitution",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "chemistry",
+    "37": "forest",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "chemistry",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "forest",
+    "82": "forest-conservation",
+    "83": "wildlife",
+    "84": "forest",
+    "85": "forest",
+    "86": "forest",
+    "87": "wildlife",
+    "88": "wildlife",
+    "90": "wildlife",
+    "91": "wildlife",
+    "92": "wildlife",
+    "93": "wildlife",
+    "95": "forest-conservation",
+    "96": "forest-conservation",
+    "97": "wildlife",
+    "98": "forest-conservation",
+    "99": "it-act"
+  }
+}

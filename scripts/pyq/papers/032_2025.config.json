@@ -1,0 +1,223 @@
+{
+  "title": "Village Field Assistant (Revenue), Cat. 049/2024, 28 April 2025 (Question Code 032/2025)",
+  "idPrefix": "vfa-2025-032",
+  "source": {
+    "type": "pyq",
+    "exam": "Village Field Assistant",
+    "booklet": "A",
+    "category": "049/2024",
+    "paperCode": "032/2025",
+    "date": "2025-04-28",
+    "districts": [],
+    "keyType": "final",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-04/32-25-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/vfa_final_key_malayalam-1.pdf"
+  },
+  "exclude": {
+    "6": "outdated (asks for a current office-holder)",
+    "26": "outdated (asks for a current office-holder)",
+    "30": "outdated (asks for a current office-holder)",
+    "32": "outdated (asks for a current office-holder)",
+    "41": "could not be fact-checked as worded (Nigeria was the first country to roll out Men5CV; the vaccine is made by the Serum Institute of India)",
+    "45": "could not be fact-checked (no year given; Time Out's 2025 list has both Mumbai and Delhi)",
+    "48": "chemical formulae not readable (subscripts lost)",
+    "50": "chemical formulae not readable (subscripts lost)",
+    "74": "question text not readable",
+    "78": "maths not readable"
+  },
+  "fixes": {
+    "1": {
+      "question": "“ഹിസ്റ്ററി ഓഫ് കേരള” എന്ന പുസ്തകം രചിച്ചതാര് ?"
+    },
+    "3": {
+      "options": [
+        "ഇന്ത്യ – ശ്രീലങ്ക",
+        "ഇന്ത്യ – പാകിസ്ഥാൻ",
+        "ഇന്ത്യ – ബംഗ്ലാദേശ്",
+        "ഇന്ത്യ – ചൈന"
+      ]
+    },
+    "36": {
+      "question": "സാംക്രമിക രോഗങ്ങളും അവയുടെ രോഗകാരികളും തന്നിരിക്കുന്നു. ശരിയായ ജോഡി കണ്ടെത്തുക.\n1. കോളറ – വൈറസ്\n2. എലിപ്പനി – ലെപ്റ്റോസ്പൈറ\n3. സ്ക്രബ് ടൈഫസ് – വിബ്രിയോ കോളറ\n4. കുരങ്ങു പനി – ബാക്ടീരിയ"
+    },
+    "47": {
+      "options": [
+        "കാൽസ്യം ഹൈഡ്രോക്സൈഡ്",
+        "കാൽസ്യം ഓക്സൈഡ്",
+        "കാൽസ്യം കാർബണേറ്റ്",
+        "മഗ്നീഷ്യം ഓക്സൈഡ്"
+      ]
+    },
+    "66": {
+      "question": "ദേശീയ–സംസ്ഥാന തലങ്ങളിലെ മുഖ്യ വിവരാവകാശ കമ്മീഷണർമാരുടെ കാലാവധി എത്ര ?"
+    },
+    "68": {
+      "options": [
+        "പ്രൊട്ടക്ഷൻ ഓഫീസർമാരും സർവ്വീസ് പ്രൊവൈഡേഴ്സും പബ്ലിക് സർവന്റ്സ് ആയിരിക്കും.",
+        "കേന്ദ്ര–സംസ്ഥാന സർക്കാരുകൾ ഗാർഹിക പീഡന നിരോധന നിയമത്തെ കുറിച്ച് കാലാകാലങ്ങളിൽ പൊതു മാധ്യമങ്ങൾ വഴി പരസ്യം നൽകണം.",
+        "ഗാർഹിക അതിക്രമത്തിന് ഇര ആയവർക്ക് സൗജന്യ നിയമ സഹായം ലഭ്യമാകുന്നതാണ്.",
+        "ഗാർഹിക പീഡനത്തിന് ഇര ആയവർക്ക് പങ്കാളിയായി താമസിച്ച വീട്ടിൽ താമസിക്കുവാനുള്ള അവകാശം ഉണ്ടായിരിക്കുന്നതല്ല."
+      ]
+    },
+    "81": {
+      "question": "Modern technology makes it easier than ever to eavesdrop on electronic communication.\nFind the option that is closest in meaning to the word ‘eavesdrop’."
+    },
+    "84": {
+      "question": "Pursuing a graduate degree from a reputable institution these days can cost an arm and a leg.\nIdentify the meaning of the idiom ‘an arm and a leg’."
+    }
+  },
+  "factCheck": {
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "In early 2025 the Indian Army renamed Fort William, the Eastern Command headquarters in Kolkata, as Vijay Durg.",
+      "sources": [
+        "https://www.theweek.in/news/defence/2025/02/05/understanding-indian-armys-renaming-move-eastern-command-headquarters-fort-william-is-now-vijay-durg.amp.html",
+        "https://theprint.in/defence/army-eastern-command-hq-shrugs-off-colonial-legacy-by-renaming-fort-william-to-vijay-durg/2481027"
+      ]
+    },
+    "16": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Padma Vibhushan 2024: Vyjayanthimala, Chiranjeevi, M. Venkaiah Naidu, Bindeshwar Pathak (posthumous) and Padma Subrahmanyam. L.K. Advani and M.S. Swaminathan received the Bharat Ratna in 2024; Justice M. Fathima Beevi received the Padma Bhushan.",
+      "sources": [
+        "https://www.thenewsminute.com/telangana/veteran-actor-vyjayantimala-chiranjeevi-venkaiah-naidu-conferred-padma-vibhushan",
+        "https://www.outlookindia.com/national/padma-awards-2024-here-is-the-complete-list-of-34-winners"
+      ]
+    },
+    "24": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "cVIGIL is the Election Commission of India's app for citizens to report Model Code of Conduct violations; it was used widely in the 2024 Lok Sabha election.",
+      "sources": [
+        "https://www.drishtiias.com/daily-updates/daily-news-analysis/cvigil-empowering-electoral-oversight/print_manually",
+        "https://en.vikaspedia.in/e-governance/mobile-governance/cvigil-app"
+      ]
+    },
+    "33": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2024 Ezhuthachan Puraskaram went to N.S. Madhavan.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2024/11/01/ezhuthachan-award-n-s-madhavan.amp.html"
+      ]
+    },
+    "40": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Saudi Arabia hosted World Environment Day 2024 (Riyadh, 5 June 2024), on land restoration, desertification and drought resilience.",
+      "sources": [
+        "https://www.unep.org/news-and-stories/press-release/saudi-arabia-host-world-environment-day-2024-focus-land-restoration",
+        "https://www.unep.org/en/news-and-stories/press-release/record-breaking-world-environment-day-spotlights-land-restoration"
+      ]
+    },
+    "46": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "On 31 March 2023 Italy's data protection authority temporarily blocked ChatGPT, making Italy the first Western country to do so.",
+      "sources": [
+        "https://www.scmp.com/news/world/europe/article/3215646/italy-becomes-first-western-nation-ban-chatgpt-amid-privacy-concerns",
+        "https://npr.org/2023/03/31/1167491843/chatgpt-italy-ban-openai-data-collection-ai"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "12": "current-affairs",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "current-affairs",
+    "17": "economics",
+    "18": "economics",
+    "19": "geography",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "current-affairs",
+    "25": "constitution",
+    "27": "important-acts",
+    "28": "important-acts",
+    "29": "biology-health",
+    "31": "kerala-governance",
+    "33": "current-affairs",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "current-affairs",
+    "42": "physics",
+    "43": "physics",
+    "44": "physics",
+    "46": "current-affairs",
+    "47": "chemistry",
+    "49": "chemistry",
+    "51": "chemistry",
+    "52": "kerala-governance",
+    "53": "arts-culture",
+    "54": "arts-culture",
+    "55": "arts-culture",
+    "56": "arts-culture",
+    "57": "arts-culture",
+    "58": "arts-culture",
+    "59": "computer",
+    "60": "computer",
+    "61": "computer",
+    "62": "computer",
+    "63": "computer",
+    "64": "important-acts",
+    "65": "important-acts",
+    "66": "important-acts",
+    "67": "important-acts",
+    "68": "important-acts",
+    "69": "important-acts",
+    "70": "important-acts",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  },
+  "joins": [
+    "വർദ്ധി|പ്പിക്കുന്നു.",
+    "അദ്ധ്യായത്തിൽ|പ്പെടാത്തത്",
+    "ലംഘി|ക്കുന്നതും,",
+    "ശരി|യായത്",
+    "അക്കാദമി|യുടെ",
+    "കൂടി|യിരിക്കണം"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "lume-pyq-tools",
+  "private": true,
+  "description": "Turns official Kerala PSC question paper PDFs and answer keys into question modules for src/data/ldc/pyq/",
+  "type": "module",
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

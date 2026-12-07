@@ -1,0 +1,182 @@
+{
+  "title": "Up to 10th Level Common Preliminary Examination, 28 December 2024 (Question Code 185/2024)",
+  "idPrefix": "p10-2024-185",
+  "source": {
+    "type": "pyq",
+    "exam": "10th Prelims",
+    "booklet": "A",
+    "keyType": "final",
+    "districts": [],
+    "category": "134/2023 etc.",
+    "paperCode": "185/2024",
+    "date": "2024-12-28",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-12/185-24-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-01/malayalam__final_key_for_omr.pdf"
+  },
+  "exclude": {
+    "19": "outside the syllabus (world geography)",
+    "25": "outside the syllabus (literature)",
+    "48": "outdated (asks for a current office-holder)",
+    "84": "maths not readable",
+    "87": "maths not readable",
+    "100": "maths not readable"
+  },
+  "fixes": {
+    "82": {
+      "question": "ഏതു രണ്ടു ചിഹ്നങ്ങൾ പരസ്പരം മാറ്റിയാലാണ് 5 + 3 × 8 – 12 ÷ 4 = 3 എന്ന സമവാക്യം ശരിയാകുക ?"
+    }
+  },
+  "factCheck": {
+    "3": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Han Kang won the 2024 Nobel Prize in Literature, the first South Korean and the first Asian woman to win it; The Vegetarian won the 2016 (Man) Booker International Prize; The White Book is her autobiographical prose work. So all four statements hold.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/literature/2024/press-release/",
+        "https://www.smithsonianmag.com/smart-news/han-kang-becomes-the-first-south-korean-author-to-win-the-nobel-prize-in-literature-180985248/"
+      ]
+    },
+    "5": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 16th BRICS summit was held in Kazan, Russia (22–24 October 2024); BRIC held its first summit in 2009. Kazan is in Russia and BRICS has no headquarters in New Delhi, so only i and iv hold.",
+      "sources": [
+        "https://www.ndb.int/event/ndb-at-the-16th-brics-summit/",
+        "https://epthinktank.eu/2024/11/08/outcome-of-the-16th-brics-summit-in-kazan-russia/"
+      ]
+    },
+    "8": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "2024: Ezhuthachan Puraskaram – N.S. Madhavan; Vayalar Award – Asokan Charuvil (Kattoorkadavu); Kerala Jyothi – M.K. Sanu. No record of D. Vinayachandran receiving the Odakkuzhal Award (2023: P.N. Gopikrishnan), so pair iv is the wrong one.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2024/11/01/ezhuthachan-award-n-s-madhavan.amp.html",
+        "https://www.onmanorama.com/news/kerala/2024/10/06/ashokan-charuvil-vayalar-award-kattoorkadavu.html",
+        "https://www.onmanorama.com/news/kerala/2024/10/31/sanju-samson-somanath-among-eight-receive-kerala-awards.html",
+        "https://en.wikipedia.org/wiki/Odakkuzhal_Award"
+      ]
+    },
+    "34": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Kerala Puraskaram 2024 (announced 31 October 2024): Kerala Prabha went to ISRO chairman S. Somanath and Bhuvaneswari; Kerala Jyothi to M.K. Sanu.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2024/10/31/sanju-samson-somanath-among-eight-receive-kerala-awards.html",
+        "https://thesouthfirst.com/news/mk-sanu-s-somnath-and-sanju-samson-among-the-winners-of-kerala-awards-2024"
+      ]
+    },
+    "36": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2024 (16th) BRICS summit was held in Kazan, Russia.",
+      "sources": [
+        "https://www.ndb.int/event/ndb-at-the-16th-brics-summit/",
+        "https://epthinktank.eu/2024/11/08/outcome-of-the-16th-brics-summit-in-kazan-russia/"
+      ]
+    },
+    "40": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The November 2024 assembly by-elections in Kerala were for Palakkad and Chelakkara; Wayanad was a Lok Sabha by-election.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2024/11/23/kerala-byelection-results-2024-partywise-candidate-votes-live.html",
+        "https://deccanchronicle.com/southern-states/kerala/kerala-wayanad-chelakkara-palakkad-bypolls-on-november-13-1830369"
+      ]
+    }
+  },
+  "topics": {
+    "1": "kerala-renaissance",
+    "2": "kerala-renaissance",
+    "3": "current-affairs",
+    "4": "india-history",
+    "5": "current-affairs",
+    "6": "india-history",
+    "7": "kerala-renaissance",
+    "8": "current-affairs",
+    "9": "india-history",
+    "10": "kerala",
+    "11": "india-geography",
+    "12": "india-geography",
+    "13": "india-geography",
+    "14": "india-geography",
+    "15": "india-geography",
+    "16": "india-geography",
+    "17": "india-geography",
+    "18": "india-geography",
+    "20": "natural-science",
+    "21": "kerala",
+    "22": "india-history",
+    "23": "kerala-renaissance",
+    "24": "india-history",
+    "26": "india-history",
+    "27": "india-history",
+    "28": "india-history",
+    "29": "india-history",
+    "30": "kerala-renaissance",
+    "31": "civics",
+    "32": "civics",
+    "33": "civics",
+    "34": "current-affairs",
+    "35": "civics",
+    "36": "current-affairs",
+    "37": "kerala-renaissance",
+    "38": "kerala-renaissance",
+    "39": "civics",
+    "40": "current-affairs",
+    "41": "kerala",
+    "42": "kerala",
+    "43": "kerala",
+    "44": "kerala",
+    "45": "kerala",
+    "46": "kerala-renaissance",
+    "47": "kerala",
+    "49": "kerala",
+    "50": "kerala-renaissance",
+    "51": "kerala",
+    "52": "kerala-renaissance",
+    "53": "kerala-renaissance",
+    "54": "kerala-renaissance",
+    "55": "kerala-renaissance",
+    "56": "kerala-renaissance",
+    "57": "kerala-renaissance",
+    "58": "kerala",
+    "59": "kerala-renaissance",
+    "60": "kerala",
+    "61": "natural-science",
+    "62": "natural-science",
+    "63": "natural-science",
+    "64": "natural-science",
+    "65": "natural-science",
+    "66": "natural-science",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "physical-science",
+    "72": "physical-science",
+    "73": "physical-science",
+    "74": "physical-science",
+    "75": "physical-science",
+    "76": "physical-science",
+    "77": "physical-science",
+    "78": "physical-science",
+    "79": "physical-science",
+    "80": "physical-science",
+    "81": "arithmetic",
+    "82": "mental-ability",
+    "83": "arithmetic",
+    "85": "arithmetic",
+    "86": "arithmetic",
+    "88": "arithmetic",
+    "89": "mental-ability",
+    "90": "mental-ability",
+    "91": "mental-ability",
+    "92": "mental-ability",
+    "93": "arithmetic",
+    "94": "arithmetic",
+    "95": "arithmetic",
+    "96": "mental-ability",
+    "97": "arithmetic",
+    "99": "arithmetic"
+  }
+}

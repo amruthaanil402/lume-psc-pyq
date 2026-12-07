@@ -1,0 +1,197 @@
+{
+  "title": "Beat Forest Officer (Forest), 6 May 2026 (Question Code 044/2026)",
+  "idPrefix": "bfo-2026-044",
+  "joins": [
+    "സ്ഥാപിത|മായത്",
+    "പദ്ധതി|കൾക്കായി",
+    "വർദ്ധി|പ്പിക്കുക",
+    "ഉൽപ്പാദി|പ്പിക്കപ്പെടുന്ന"
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Beat Forest Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "431–435/2025, 856–859/2025",
+    "paperCode": "044/2026",
+    "date": "2026-05-06",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-05/44-26-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-06/final_answer_key_beat_forest_officer__m_.pdf"
+  },
+  "exclude": {
+    "5": "outdated (asks for a current office-holder)",
+    "18": "could not be fact-checked as worded (Marizanne Kapp became the all-time leading World Cup wicket-taker in 2025, but Deepti Sharma took the most wickets at the 2025 tournament)",
+    "27": "outdated (asks for a current office-holder)"
+  },
+  "fixes": {
+    "14": {
+      "question": "നവരത്ന, മിനി രത്ന എന്നീ വാക്കുകൾ താഴെ തന്നിരിക്കുന്നവയിൽ ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു ?\ni. സാമ്പത്തിക പരിഷ്കാരങ്ങൾ 1991\nii. ഇന്ത്യയിലെ കയറ്റുമതി മേഖല\niii. സ്വകാര്യവത്കരണം\niv. ഇന്ത്യൻ വ്യവസായ മേഖല"
+    },
+    "44": {
+      "question": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏതെല്ലാം ബോയിൽ നിയമത്തെ സൂചിപ്പിക്കുന്നു ?\ni. സ്ഥിരതാപനിലയിൽ V ∝ 1/P\nii. സ്ഥിരതാപനിലയിൽ V ∝ T\niii. P₁V₁ = P₂V₂\niv. P₁/T₁ = P₂/T₂"
+    },
+    "48": {
+      "question": "“ഹാ! വിജുഗീഷു മൃത്യുവിന്നാമോ\nജീവിതത്തിൽ കൊടിപ്പടം താഴ്ത്താൻ”!\nഈ വരികൾ ഏത് കൃതിയിലേതാണ് ?"
+    },
+    "51": {
+      "question": "6√5 ന്റെയും 2√5 ന്റെയും ഗുണനഫലം",
+      "options": [
+        "60",
+        "12√5",
+        "40",
+        "300"
+      ]
+    },
+    "52": {
+      "question": "(32)^(1/5) = ?"
+    },
+    "95": {
+      "question": "വനസംരക്ഷണ നിയമം 1980-ന്റെ ലക്ഷ്യം :"
+    }
+  },
+  "factCheck": {
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Mohanlal received the Dadasaheb Phalke Award for 2023 (announced 20 September 2025), the 55th edition of the award.",
+      "sources": [
+        "https://www.newsonair.gov.in/mohanlal-to-receive-dadasaheb-phalke-award-2023-for-iconic-contribution-to-indian-cinema",
+        "https://www.khaleejtimes.com/entertainment/mohanlal-dadasaheb-phalke-award-2023"
+      ]
+    },
+    "17": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Union Budget 2025-26 (1 February 2025) set the fiscal deficit at 4.4% of GDP.",
+      "sources": [
+        "https://theprint.in/economy/budget-2025-fiscal-deficit-target-pegged-at-4-4-for-2025-26/2474553",
+        "https://www.india.gov.in/spotlight/union-budget-2025-2026"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "ISRO launched EOS-09 on PSLV-C61 on 18 May 2025 (the satellite was lost after a third-stage problem, but it was launched in May 2025).",
+      "sources": [
+        "https://www.isro.gov.in/Mission_PSLV_C61_EOS_09.html",
+        "https://www.space.com/space-exploration/launches-spacecraft/indian-rocket-launch-fails-earth-observation-satellite-lost"
+      ]
+    },
+    "45": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The UN General Assembly proclaimed 2025 the International Year of Quantum Science and Technology, with UNESCO as lead agency.",
+      "sources": [
+        "https://aps.org/about/news/2024/06/united-nations-2025-iyq",
+        "https://physicstoday.aip.org/news/2025-is-the-international-year-of-quantum-science-and-technology"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2024 Odakkuzhal Award went to K. Aravindakshan for his novel Gopa.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Odakkuzhal_Award"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "6": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "current-affairs",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "current-affairs",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "28": "constitution",
+    "29": "economics",
+    "30": "kerala-governance",
+    "31": "constitution",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "geography",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "current-affairs",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "current-affairs",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "current-affairs",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "forest",
+    "82": "forest",
+    "83": "forest",
+    "84": "wildlife",
+    "85": "wildlife",
+    "86": "forest",
+    "87": "wildlife",
+    "88": "forest-conservation",
+    "89": "wildlife",
+    "90": "forest-conservation",
+    "91": "forest",
+    "92": "forest",
+    "93": "wildlife",
+    "94": "wildlife",
+    "95": "forest-conservation",
+    "96": "wildlife",
+    "97": "forest-conservation",
+    "98": "forest-conservation",
+    "99": "it-act",
+    "100": "it-act"
+  }
+}

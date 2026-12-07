@@ -1,0 +1,214 @@
+{
+  "title": "Woman Fire and Rescue Officer (Trainee), Fire and Rescue Services, 10 February 2024 (Question Code 020/2024)",
+  "idPrefix": "fro-2024-020",
+  "joins": [
+    "നടത്തു|ന്നത്",
+    "പൊതുമേഖ|ലയുമായി",
+    "പൊതു|മേഖലയ്ക്കുള്ള",
+    "കൽക്കരി|യുടെ",
+    "മത|നിരപേക്ഷ",
+    "പരിമിതപ്പെ|ടുത്തിയ",
+    "ബന്ധപ്പെട്ടി|രിക്കുന്നു",
+    "കൂട്ടി|യാൽ",
+    "അഗ്നി|ശമനം",
+    "ശരിയായി|ട്ടുള്ളത്",
+    "പ്രകടി|പ്പിക്കുവാൻ"
+  ],
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "ഞ്ജങ്ങൾ",
+      "ഞങ്ങൾ"
+    ],
+    [
+      "ഞ്ജെട്ടി",
+      "ഞെട്ടി"
+    ],
+    [
+      "kh ങ്ങളുടെ",
+      "പദങ്ങളുടെ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Woman Fire & Rescue Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "287/2023 etc.",
+    "paperCode": "020/2024",
+    "date": "2024-02-10",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-02/qp-20-24-mlm.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-03/Final%20Key-%20Women%20fire%20and%20Rescue%20Officer-%20Malayalam.pdf"
+  },
+  "exclude": {
+    "12": "outdated ranking (Gujarat has since overtaken Tamil Nadu in installed wind power)",
+    "28": "outdated (asks which minister represents which constituency)",
+    "39": "symbols not readable",
+    "52": "maths not readable",
+    "59": "needs the Venn diagram"
+  },
+  "fixes": {
+    "44": {
+      "question": "ഒരു പദാർത്ഥത്തിന്റെ തന്മാത്ര ഭാരം 108 ആണെങ്കിൽ ആ പദാർത്ഥത്തിന്റെ 6.022 × 10²³ തന്മാത്രകളുടെ പിണ്ഡം എത്ര ?",
+      "options": [
+        "108 g",
+        "108 × 6.022 × 10²³ g",
+        "6.022 × 10²³ ÷ 108 g",
+        "6.022 × 10²³ g"
+      ]
+    },
+    "51": {
+      "options": [
+        "96√3 cm²",
+        "16√3 cm²",
+        "48√3 cm²",
+        "ഇതൊന്നുമല്ല"
+      ]
+    },
+    "94": {
+      "options": [
+        "ശരീരത്തിൽ പൊള്ളൽ ഏറ്റതുമൂലം ഉണ്ടാകുന്ന കുമിളകൾ (Blisters) അടിയന്തിരമായി പൊട്ടിച്ച് കളയണം.",
+        "ശരീരത്തിൽ പാമ്പ് കടി ഏറ്റാൽ പാമ്പ് കടി ഏറ്റ ഭാഗം സോപ്പും വെള്ളവും ഉപയോഗിച്ച് കഴുകേണ്ടതാണ്.",
+        "മുറിവിൽ നിന്ന് രക്തസ്രാവം ഉള്ള പക്ഷം വൃത്തിയുള്ള ഒരു തുണി ഉപയോഗിച്ച് മുറിവുള്ള ഭാഗത്ത് അമർത്തിപ്പിടിക്കേണ്ടതാണ്.",
+        "അസ്ഥിഭംഗം സംഭവിച്ച ഭാഗത്ത് പലക പോലെ ബലമുളള വസ്തുക്കൾ ഉപയോഗിച്ച് ബലപ്പെടുത്തി പരിക്കേറ്റ ഭാഗം അനങ്ങുന്നില്ല എന്ന് ഉറപ്പുവരുത്തേണ്ടതാണ്."
+      ]
+    }
+  },
+  "factCheck": {
+    "6": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "NCRB's Crime in India 2022 report (released 6 December 2023) ranked Kolkata the safest of the 19 cities with over 20 lakh people, for the third year in a row (86.5 cognisable offences per lakh population).",
+      "sources": [
+        "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2022-report",
+        "https://www.outlookindia.com/national/kolkata-is-india-s-safest-city-with-increase-in-crimes-against-women-news-334721"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "ISRO lists three Chandrayaan-3 mission objectives: a safe and soft landing on the lunar surface, rover roving on the Moon, and in-situ scientific experiments.",
+      "sources": [
+        "https://www.isro.gov.in/Chandrayaan3_Details.html"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "State Bank of India named M.S. Dhoni its official brand ambassador on 29 October 2023.",
+      "sources": [
+        "https://www.tribuneindia.com/news/business/sbi-ropes-in-ms-dhoni-as-brand-ambassador-557613",
+        "https://theprint.in/economy/state-bank-of-india-signs-ms-dhoni-as-brand-ambassador/1823603"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "current-affairs",
+    "7": "geography",
+    "8": "physics",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "27": "kerala-governance",
+    "29": "constitution",
+    "30": "constitution",
+    "31": "constitution",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "kerala-governance",
+    "37": "geography",
+    "38": "physics",
+    "40": "physics",
+    "41": "current-affairs",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "chemistry",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "current-affairs",
+    "51": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "fire",
+    "82": "fire",
+    "83": "fire",
+    "84": "fire",
+    "85": "fire",
+    "86": "fire",
+    "87": "fire",
+    "88": "fire",
+    "89": "fire",
+    "90": "first-aid",
+    "91": "first-aid",
+    "92": "first-aid",
+    "93": "first-aid",
+    "94": "first-aid",
+    "95": "first-aid",
+    "96": "first-aid",
+    "97": "first-aid",
+    "98": "first-aid",
+    "99": "it-act",
+    "100": "it-act"
+  }
+}

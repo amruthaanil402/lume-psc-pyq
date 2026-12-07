@@ -1,0 +1,258 @@
+{
+  "title": "Village Field Assistant (Revenue), Cat. 571/2025, KLM/EKM/PKD/KNR, 31 October 2026 (Question Code 094/2026)",
+  "idPrefix": "vfa-2026-094",
+  "source": {
+    "type": "pyq",
+    "exam": "Village Field Assistant",
+    "booklet": "A",
+    "category": "571/2025",
+    "paperCode": "094/2026",
+    "date": "2026-10-31",
+    "keyType": "provisional",
+    "districts": [
+      "Kollam",
+      "Ernakulam",
+      "Palakkad",
+      "Kannur"
+    ],
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-11/94-26-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-11/94-26%20M%20AnswerKey.pdf"
+  },
+  "exclude": {
+    "74": "maths not readable"
+  },
+  "fixes": {
+    "36": {
+      "question": "താഴെ നൽകിയിരിക്കുന്ന രോഗങ്ങളെ അവയ്ക്ക് കാരണമാകുന്ന രോഗാണുക്കളുമായി യോജിപ്പിക്കുക.\ni. എലിപ്പനി – P. കോറിൻ ബാക്ടീരിയം\nii. ക്ഷയം – Q. പ്ലാസ്മോഡിയം\niii. മലമ്പനി – R. മൈകോ ബാക്ടീരിയം\niv. ഡിഫ്തീരിയ – S. ലെപ്റ്റോ സ്പൈറ\nതാഴെ പറയുന്നവയിൽ ശരിയായ പൊരുത്തം ഏതാണ് ?"
+    },
+    "37": {
+      "question": "ലക്ഷ്യവും അനുയോജ്യമായ പദ്ധതി/സമീപനവും:\ni. ആശുപത്രി ചികിത്സ മൂലമുള്ള സ്വന്തം ചെലവ് കുറയ്ക്കുക – P\nii. പ്രാഥമിക ആരോഗ്യ സേവനങ്ങളുടെ ലഭ്യത മെച്ചപ്പെടുത്തുക – Q\nമുകളിലെ പട്ടികയിൽ ഒന്നാം കോളത്തിലെ വിവരണത്തിന് യോജിച്ച പദ്ധതി/സമീപനം മനസ്സിലാക്കി, P, Q എന്നിവയെ ശരിയായി പ്രതിനിധീകരിക്കുന്ന ജോഡി ഏതാണെന്ന് കണ്ടെത്തുക."
+    },
+    "46": {
+      "question": "ആദിത്യ–എൽ 1 (Aditya-L1) രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത് പ്രധാനമായും എന്തിനെ കുറിച്ച് പഠിക്കാൻ വേണ്ടിയാണ് ?"
+    },
+    "51": {
+      "options": [
+        "പ്രോട്ടീൻ ഘടന",
+        "മെറ്റൽ–ഓർഗാനിക് ഫ്രെയിം വർക്കുകൾ",
+        "ക്വാണ്ടം ഡോട്സ്",
+        "ഓർഗാനോ കാറ്റാലിസിസ്"
+      ]
+    },
+    "55": {
+      "question": "“സയൻസെന്യേ തമസ്സെല്ലാം;\nസയൻസിനു തൊഴുന്നു ഞാൻ ...”\n– ആരുടെ വരികൾ ?"
+    }
+  },
+  "factCheck": {
+    "6": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2026 NATO summit was held in Ankara, Türkiye, on 7–8 July 2026.",
+      "sources": [
+        "https://www.nato.int/en/news-and-events/articles/news/2025/08/20/turkiye-to-host-2026-nato-summit-in-ankara",
+        "https://foreignpolicy.com/2026/07/08/nato-ankara-summit-declaration-full-text-trump-ukraine-russia/"
+      ]
+    },
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Skyroot Aerospace (Hyderabad) is an Indian private space company; its Vikram-1 made India's first private orbital launch in July 2026. Sierra Space, Axiom Space and SpaceX are US companies.",
+      "sources": [
+        "https://dailypioneer.com/news/indias-private-space-era-takes-off-with-mission-aagaman",
+        "https://space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1"
+      ]
+    },
+    "14": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The RBI launched Mission SAKSHAM (Sahkari Bank Kshamta Nirman), an all-India capacity-building programme for urban co-operative banks, on 28 April 2026.",
+      "sources": [
+        "https://newsonair.gov.in/rbi-launches-mission-saksham-for-capacity-building-of-urban-co-operative-banking-sector/",
+        "https://www.onmanorama.com/upsc/current-affairs/2026/04/29/what-is-rbi-s-mission-saksham.html"
+      ]
+    },
+    "25": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Tamil poet-lyricist R. Vairamuthu was named the 60th Jnanpith Award winner (for 2025) on 14 March 2026.",
+      "sources": [
+        "https://www.tribuneindia.com/news/india/tamil-poet-vairamuthu-wins-60th-jnanpith-award/",
+        "https://vajiramandravi.com/current-affairs/60th-jnanpith-award/"
+      ]
+    },
+    "26": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 20th G20 summit was held in Johannesburg, South Africa, on 22–23 November 2025, the first on African soil.",
+      "sources": [
+        "https://g20.utoronto.ca/2025/251122-declaration.html",
+        "https://www.sanews.gov.za/south-africa/first-ever-g20-leaders-summit-african-soil-kicks"
+      ]
+    },
+    "32": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Constitution (131st Amendment) Bill, 2026, to raise the Lok Sabha's maximum strength and implement women's reservation, was introduced on 16 April 2026 (it was defeated on 17 April).",
+      "sources": [
+        "https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026",
+        "https://www.livelaw.in/amp/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736"
+      ]
+    },
+    "33": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Kerala's 2026 assembly election was held in a single phase on 9 April 2026 and formed the 16th Kerala Legislative Assembly.",
+      "sources": [
+        "https://www.etvbharat.com/en/state/live-blog--kerala-assembly-elections-2026-live-updates-voting-timing-turnout-udf-ldf-nda-cpm-congress-bjp-pinarayi-vijayan-election-commission-enn26040802154",
+        "https://www.deccanherald.com/elections/kerala/kerala-assembly-election-results-2026-udf-returns-to-power-after-10-years-full-list-of-winners-and-losers-3990480"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "On 5 June 2026 the Jai Prakash Narayan Bird Sanctuary (Surha Tal, Ballia) was designated India's 100th Ramsar site. Ramsar sites are wetlands of international importance, especially as waterfowl habitat.",
+      "sources": [
+        "https://newsonair.gov.in/pm-modi-welcomes-designation-of-surha-tal-as-indias-100th-ramsar-site/",
+        "https://www.drishtiias.com/daily-updates/daily-news-analysis/jai-prakash-narayan-bird-sanctuary-indias-100th-ramsar-site/print_manually"
+      ]
+    },
+    "51": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2025 Nobel Prize in Chemistry went to Kitagawa, Robson and Yaghi for the development of metal–organic frameworks.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
+        "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
+      ]
+    },
+    "57": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Spain's Unai Simón won the Golden Glove at the 2026 FIFA World Cup.",
+      "sources": [
+        "https://www.nbcsports.com/soccer/news/2026-world-cup-award-winners-golden-boot-golden-ball-best-young-player-golden-glove",
+        "https://www.foxsports.com/stories/soccer/spain-goalkeeper-unai-simon-wins-golden-glove-after-historic-world-cup"
+      ]
+    },
+    "58": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "NASA astronaut Anil Menon launched on Soyuz MS-29 on 14 July 2026 and joined Expedition 74 on the ISS.",
+      "sources": [
+        "https://www.nasa.gov/blogs/spacestation/2026/07/14/soyuz-spacecraft-launches-new-crew-for-station-arrival-today/",
+        "https://www.freepressjournal.in/tech/indian-origin-nasa-astronaut-anil-menon-reaches-iss-for-eight-month-mission-on-soyuz-ms-29"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "current-affairs",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "current-affairs",
+    "13": "physics",
+    "14": "current-affairs",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "current-affairs",
+    "26": "current-affairs",
+    "27": "kerala-governance",
+    "28": "kerala-governance",
+    "29": "constitution",
+    "30": "kerala-governance",
+    "31": "constitution",
+    "32": "current-affairs",
+    "33": "current-affairs",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "biology-health",
+    "41": "current-affairs",
+    "42": "physics",
+    "43": "physics",
+    "44": "physics",
+    "45": "physics",
+    "46": "physics",
+    "47": "physics",
+    "48": "chemistry",
+    "49": "chemistry",
+    "50": "chemistry",
+    "51": "current-affairs",
+    "52": "arts-culture",
+    "53": "arts-culture",
+    "54": "arts-culture",
+    "55": "arts-culture",
+    "56": "arts-culture",
+    "57": "current-affairs",
+    "58": "current-affairs",
+    "59": "computer",
+    "60": "computer",
+    "61": "computer",
+    "62": "computer",
+    "63": "computer",
+    "64": "important-acts",
+    "65": "important-acts",
+    "66": "important-acts",
+    "67": "important-acts",
+    "68": "important-acts",
+    "69": "constitution",
+    "70": "important-acts",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "78": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  },
+  "joins": [
+    "ആയി|രുന്നു.",
+    "കൂട്ടി|ച്ചേർക്കപ്പെട്ട",
+    "നടപ്പാക്കുന്നതി|നുവേണ്ടി",
+    "അവതരി|പ്പിച്ച",
+    "പൊതുതെര|ഞ്ഞെടുപ്പ്",
+    "നിർണ്ണയി|ച്ചുകൊണ്ട്",
+    "എഴുത്തു|കാരനാര്",
+    "പ്രവർത്തി|പ്പിക്കുകയും"
+  ]
+}

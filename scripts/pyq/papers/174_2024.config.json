@@ -1,0 +1,223 @@
+{
+  "title": "Last Grade Servants (Various) – Alappuzha, Ernakulam, Kozhikode, 7 December 2024 (Question Code 174/2024)",
+  "idPrefix": "lgs-2024-174",
+  "source": {
+    "type": "pyq",
+    "exam": "LGS",
+    "category": "535/2023",
+    "booklet": "A",
+    "keyType": "final",
+    "paperCode": "174/2024",
+    "date": "2024-12-07",
+    "districts": [
+      "Alappuzha",
+      "Ernakulam",
+      "Kozhikode"
+    ],
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-12/174-24%20M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-12/last_grade_servants__various__alappuzha__ernakulam__koz-2.pdf"
+  },
+  "exclude": {
+    "16": "outside the LGS syllabus",
+    "17": "outdated (asks for a current office-holder)",
+    "20": "outside the LGS syllabus",
+    "36": "outdated (asks for a current office-holder)",
+    "41": "outdated (asks for a current office-holder)",
+    "45": "outside the LGS syllabus",
+    "47": "outside the LGS syllabus",
+    "50": "outside the LGS syllabus",
+    "55": "option text garbled",
+    "80": "outdated (asks for a current office-holder)",
+    "83": "maths not readable",
+    "93": "maths not readable",
+    "100": "maths not readable"
+  },
+  "fixes": {
+    "73": {
+      "question": "താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന തിരഞ്ഞെടുത്ത് എഴുതുക.\ni. ഇൻസുലിൻ കൂടുന്ന അവസ്ഥയാണ് പ്രമേഹത്തിന് കാരണം.\nii. മസ്തിഷ്കത്തിലെ രക്തക്കുഴലുകൾ പൊട്ടി രക്തപ്രവാഹം തടസ്സപ്പെടുന്ന അവസ്ഥയാണ് പക്ഷാഘാതം.\niii. അനിയന്ത്രിതമായ കോശവിഭജനം വഴി കോശങ്ങൾ പെരുകി ഇതരകലകളിലേക്ക് വ്യാപിക്കുന്നതാണ് ക്യാൻസർ.\niv. കരളിൽ ഗ്ലൂക്കോസ് അടിഞ്ഞു കൂടുന്നതാണ് ഫാറ്റിലിവർ."
+    },
+    "91": {
+      "question": "2ⁿ⁺¹ = 32 ആയാൽ n ="
+    }
+  },
+  "factCheck": {
+    "23": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The UN General Assembly proclaimed 25 May as World Football Day (resolution 78/281, 2024).",
+      "sources": [
+        "https://www.un.org/en/observances/football-day"
+      ]
+    },
+    "24": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Odia writer Pratibha Ray received the ONV Literary Award for 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/O._N._V._Literary_Award",
+        "https://inkl.com/news/onv-literary-award-for-pratibha-ray"
+      ]
+    },
+    "39": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Kerala's first Olympics-model school sports meet was held in Kochi, Ernakulam, 4–11 November 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2024_Kerala_School_Sports_Meet",
+        "https://www.onmanorama.com/sports/other-sports/2024/11/04/kerala-school-sports-modelled-on-olympics-begins-kochi.html"
+      ]
+    },
+    "40": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "KATHIR is the Kerala Agriculture Department's single app and portal for farmer services.",
+      "sources": [
+        "https://thesouthfirst.com/news/kathir-transforming-keralas-agriculture-through-technology"
+      ]
+    },
+    "42": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Neeraj Chopra's silver-winning throw at Paris 2024 was 89.45 m.",
+      "sources": [
+        "https://outlookindia.com/sports/paris-olympic-games-2024-final-medal-tally-usa-first-china-second-with-40-gold-medals-each-india-ends-in-71-rank-behind-pakistan"
+      ]
+    },
+    "43": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "In the UNDP Human Development Report 2023-24 (HDI 2022), India ranked 134 of 193.",
+      "sources": [
+        "https://www.undp.org/india/press-releases/india-shows-progress-human-development-index-ranks-134-out-193-countries"
+      ]
+    },
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "“800” (2023) is the biopic of Sri Lankan spinner Muttiah Muralitharan.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/800_(film)"
+      ]
+    },
+    "52": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Brazil held the G20 presidency in 2024 and hosted the Rio de Janeiro summit.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
+      ]
+    },
+    "58": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2023 Nobel Prize in Physiology or Medicine (Karikó and Weissman) was for discoveries that enabled mRNA vaccines against COVID-19.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/medicine/2023/summary/"
+      ]
+    },
+    "66": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Chandrayaan-3 landed near the Moon's south pole on 23 August 2023.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chandrayaan-3"
+      ]
+    },
+    "77": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Harmanpreet Singh captained India's hockey team at Paris 2024.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harmanpreet_Singh"
+      ]
+    },
+    "78": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Aattam won Best Feature Film at the 70th National Film Awards (announced 16 August 2024).",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2045960"
+      ]
+    }
+  },
+  "topics": {
+    "1": "kerala-renaissance",
+    "2": "india-history",
+    "3": "india-history",
+    "4": "india-history",
+    "5": "india-history",
+    "8": "civics",
+    "9": "civics",
+    "10": "civics",
+    "12": "kerala-renaissance",
+    "13": "kerala",
+    "14": "kerala-renaissance",
+    "15": "kerala-renaissance",
+    "18": "india-history",
+    "19": "india-geography",
+    "21": "india-history",
+    "22": "india-history",
+    "23": "current-affairs",
+    "24": "current-affairs",
+    "25": "india-geography",
+    "26": "india-geography",
+    "28": "india-geography",
+    "30": "kerala",
+    "31": "kerala",
+    "32": "kerala",
+    "33": "kerala",
+    "34": "kerala",
+    "35": "kerala",
+    "37": "kerala",
+    "38": "kerala",
+    "39": "current-affairs",
+    "40": "current-affairs",
+    "42": "current-affairs",
+    "43": "current-affairs",
+    "44": "physical-science",
+    "46": "civics",
+    "48": "india-history",
+    "49": "current-affairs",
+    "51": "kerala",
+    "52": "current-affairs",
+    "53": "natural-science",
+    "54": "natural-science",
+    "56": "natural-science",
+    "57": "natural-science",
+    "58": "current-affairs",
+    "59": "natural-science",
+    "60": "physical-science",
+    "61": "physical-science",
+    "62": "physical-science",
+    "63": "physical-science",
+    "65": "physical-science",
+    "66": "current-affairs",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "natural-science",
+    "72": "natural-science",
+    "73": "natural-science",
+    "74": "natural-science",
+    "75": "natural-science",
+    "76": "natural-science",
+    "77": "current-affairs",
+    "78": "current-affairs",
+    "79": "natural-science",
+    "84": "arithmetic",
+    "85": "arithmetic",
+    "86": "arithmetic",
+    "87": "arithmetic",
+    "88": "arithmetic",
+    "89": "mental-ability",
+    "90": "mental-ability",
+    "91": "arithmetic",
+    "92": "mental-ability",
+    "94": "mental-ability",
+    "96": "arithmetic",
+    "97": "mental-ability",
+    "98": "mental-ability",
+    "99": "mental-ability"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Beat Forest Officer – Forest, 24 February 2024 (Question Code 027/2024)",
+  "idPrefix": "bfo-2024-027",
+  "source": {
+    "type": "pyq",
+    "exam": "Beat Forest Officer",
+    "paperCode": "027/2024",
+    "date": "2024-02-24",
+    "districts": [],
+    "booklet": "A",
+    "keyType": "final",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-02/qp__bfo__malayalam.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-04/BFO%20MAL.pdf"
+  },
+  "exclude": {
+    "27": "outdated (asks for the current UPSC chairman)",
+    "50": "premise unclear on fact check",
+    "51": "expression not readable",
+    "52": "exponents not readable",
+    "60": "exponent not readable",
+    "82": "forest-department topic outside the LDC syllabus",
+    "83": "forest-department topic outside the LDC syllabus",
+    "84": "forest-department topic outside the LDC syllabus",
+    "85": "forest-department topic outside the LDC syllabus",
+    "86": "forest-department topic outside the LDC syllabus",
+    "89": "forest-department topic outside the LDC syllabus",
+    "90": "forest-department topic outside the LDC syllabus",
+    "94": "forest-department topic outside the LDC syllabus",
+    "95": "forest-department topic outside the LDC syllabus",
+    "96": "forest-department topic outside the LDC syllabus",
+    "97": "forest-department topic outside the LDC syllabus",
+    "98": "forest-department topic outside the LDC syllabus"
+  },
+  "fixes": {
+    "5": { "question": "ഗാന്ധിജി നയിച്ച സമരങ്ങൾ താഴെ നൽകിയിരിക്കുന്നു.\n1) നിസ്സഹകരണ പ്രസ്ഥാനം 2) ഖേദ സത്യാഗ്രഹം\n3) ചമ്പാരൻ സത്യാഗ്രഹം 4) സിവിൽ നിയമലംഘന പ്രസ്ഥാനം\nശരിയായ ക്രമം തിരഞ്ഞെടുക്കുക." },
+    "24": { "question": "താഴെപ്പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏത് ?\n(a) ഭരണഘടനാ നിർമ്മാണ സമിതിയുടെ ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന് നടന്നു.\n(b) ആദ്യ സമ്മേളനത്തിൽ പങ്കെടുത്തവരുടെ എണ്ണം 207.\n(c) ആദ്യ സമ്മേളനത്തിൽ പങ്കെടുത്ത വനിതകൾ 7." },
+    "41": { "question": "ഒരു തടാക പ്രതലത്തിൽ നിന്ന് 10 മീറ്റർ ആഴത്തിൽ നീന്തുന്ന ഒരാളിൽ അനുഭവപ്പെടുന്ന മർദ്ദം എത്രയാണ് ?\n(g = 10 m/s², അന്തരീക്ഷമർദ്ദം = 1 atm, സാന്ദ്രത = 10³ kg/m³)" },
+    "68": { "question": "What does the idiom in this sentence mean?\nHis speech has taken the wind out of my sails." },
+    "69": { "question": "Change into indirect speech:\nThey said, “Let us come in.”" }
+  },
+  "factCheck": {
+    "6": {
+      "status": "verified", "checkedOn": "2026-12-06",
+      "note": "Vakkom Abdul Khader Moulavi was born on 28 December 1873, so 2023 was his 150th birth anniversary year.",
+      "sources": ["https://en.wikipedia.org/wiki/Vakkom_Moulavi", "https://vmft.org/ereports/celebrating-the-svadesabhimani-and-the-150th-birth-anniversary-of-vakkom-moulavi-on-the-eve-of-national-press-day/"]
+    },
+    "12": {
+      "status": "verified", "checkedOn": "2026-12-06",
+      "note": "Cyclone Michaung brought the early-December 2023 floods to Chennai.",
+      "sources": ["https://en.wikipedia.org/wiki/Cyclone_Michaung", "https://www.aljazeera.com/news/2023/12/5/cyclone-michaung-makes-landfall-in-indias-south-nine-killed-in-floods"]
+    },
+    "25": {
+      "status": "verified", "checkedOn": "2026-12-06",
+      "note": "Justice Fathima Beevi joined the Supreme Court in 1989 (not 1988) and died on 23 November 2023 (not 22), so (i) and (iv) are wrong; she was an NHRC member and the first Muslim woman judge of the Kerala High Court, so the key (ii, iii) holds.",
+      "sources": ["https://en.wikipedia.org/wiki/Fathima_Beevi", "https://www.onmanorama.com/news/kerala/2023/11/23/justice-fathima-beevi-first-female-judge-at-supreme-court-dies.html"]
+    },
+    "36": {
+      "status": "verified", "checkedOn": "2026-12-06",
+      "note": "Cheruthana Grama Panchayat (Alappuzha) ranked first in the Child-Friendly Panchayat theme of the National Panchayat Awards 2023.",
+      "sources": ["https://cheruthanapanchayat.lsgkerala.gov.in/en/paragraph/14", "https://keralakaumudi.com/web-news/en/2023/04/NMAN0405213/1.html"]
+    },
+    "37": {
+      "status": "verified", "checkedOn": "2026-12-06",
+      "note": "The 2023 Nobel Prize in Physiology or Medicine went to Katalin Karikó and Drew Weissman.",
+      "sources": ["https://www.nobelprize.org/prizes/medicine/2023/summary/"]
+    }
+  },
+  "topics": {
+    "1": "history", "2": "history", "3": "history", "5": "history",
+    "4": "geography", "7": "geography", "8": "geography", "9": "geography", "11": "geography", "81": "geography", "88": "geography", "91": "geography", "92": "geography", "93": "geography",
+    "6": "current-affairs", "12": "current-affairs", "25": "current-affairs", "36": "current-affairs", "37": "current-affairs",
+    "13": "economics", "14": "economics", "15": "economics", "16": "economics", "17": "economics", "18": "economics",
+    "19": "constitution", "20": "constitution", "21": "constitution", "22": "constitution", "23": "constitution", "24": "constitution", "26": "constitution", "28": "constitution",
+    "29": "kerala-governance", "31": "kerala-governance",
+    "30": "important-acts",
+    "32": "biology-health", "33": "biology-health", "34": "biology-health", "35": "biology-health", "87": "biology-health",
+    "38": "physics", "40": "physics", "41": "physics",
+    "42": "chemistry", "43": "chemistry", "44": "chemistry", "45": "chemistry",
+    "46": "arts-culture", "47": "arts-culture", "48": "arts-culture", "49": "arts-culture",
+    "53": "maths-reasoning", "54": "maths-reasoning", "55": "maths-reasoning", "56": "maths-reasoning", "57": "maths-reasoning", "58": "maths-reasoning", "59": "maths-reasoning",
+    "61": "english", "62": "english", "63": "english", "64": "english", "65": "english", "67": "english", "68": "english", "69": "english", "70": "english",
+    "71": "malayalam", "72": "malayalam", "73": "malayalam", "74": "malayalam", "75": "malayalam", "76": "malayalam", "77": "malayalam", "78": "malayalam", "79": "malayalam", "80": "malayalam",
+    "99": "computer", "100": "computer"
+  }
+}

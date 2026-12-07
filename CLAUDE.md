@@ -1,0 +1,307 @@
+# CLAUDE.md — LUME Learning
+
+> **Status (2026-12-07):** Plan approved with changes. Phase 1 is built: home (hero + Kerala PSC exam list), topic picker and the practice quiz, shared by every exam with a bank (`src/data/banks.js`). **Live exams:** LDC (**491 PYQs**: 176 from two LDC papers, 315 LDC-syllabus questions from four other PSC exams) , LGS (**541 PYQs**: 326 from four 2024 LGS papers, 215 LGS-syllabus questions reused from the LDC bank) and the 10th Level Preliminary Exam (**900 PYQs**: 359 from four SSLC-level prelim papers, 2024–26, plus the whole LGS bank reused), Village Field Assistant (**771 PYQs**: 366 from four VFA papers, 2023–26, plus the rest of the LDC bank reused), Beat Forest Officer (**759 PYQs**: 374 from four BFO papers, 2023–26, plus 385 BFO-syllabus questions from the LDC bank) and Firefighter (Fireman) (**1,412 PYQs**: 551 from six Fireman / Fire & Rescue Officer papers, 2022–25, plus 861 Fireman-syllabus questions from the LDC, VFA and BFO banks). Exams are being added one at a time, in `exams.js` order, each after the client approves the previous one; next is the 12th Level Preliminary Exam (the first 12th-level exam in `exams.js`), once the client approves Fireman. More papers are needed (see §7).
+
+## 1. Project overview
+
+**Client:** LUME Learning, an online learning platform
+**Product:** Practice for **PYQs (previous year questions)** of Kerala PSC exams
+**Audience:** Kerala PSC aspirants. Mostly students and working adults who study on their phones in short sessions.
+**Scope now:** **LD Clerk (LDC)**, **LGS**, the **10th Level Preliminary Exam**, **Village Field Assistant (VFA)**, **Beat Forest Officer (BFO)** and **Firefighter (Fireman)** are live. Every other exam is listed as "Coming soon" and is not clickable.
+**Look:** Modern, minimal, calm. Lots of white space, brand blue with a yellow highlight, clear type. Motion is smooth and quiet.
+
+### Brand
+- Logo supplied by the client: `public/brand/lume-logo-original.jpg`.
+- `public/brand/lume-logo.png` (full logo, transparent background) is used in the navbar.
+- `public/brand/lume-mark.png` (the "L" with fanned pages) is used for the favicon and footer.
+- Never redraw, recolour or stretch the logo.
+
+---
+
+## 2. Tech stack
+
+| Tool | Version | Purpose |
+|---|---|---|
+| React | 19 | UI |
+| React Router | 7 (`react-router-dom`) | Pages |
+| Vite | 8 | Dev server and build |
+| Tailwind CSS | 4 (`@tailwindcss/vite`) | Styling; tokens in `src/styles/index.css` `@theme` |
+| GSAP | 3.15 (`gsap`, `@gsap/react`) | All animation. Plugins: ScrollTrigger, SplitText |
+| Lenis | 1.3 (`lenis`) | Smooth scrolling, driven by the GSAP ticker |
+| Language | JavaScript (JSX) | |
+
+```
+npm install
+npm run dev       # http://localhost:5173
+npm run build
+npm run preview
+```
+
+---
+
+## 3. Folder structure
+
+```
+public/brand/                  logo files (see §1)
+scripts/pyq/                   PDF → question module pipeline (own package.json; see its README and §7)
+src/
+  main.jsx                     BrowserRouter + App
+  App.jsx                      routes, Lenis start, scroll reset on route change
+  styles/index.css             Tailwind import, @theme tokens, base styles
+  lib/
+    gsap.js                    registers plugins once; exports gsap, ScrollTrigger, SplitText, useGSAP, prefersReducedMotion
+    lenis.js                   startLenis / stopLenis / getLenis / scrollToTarget
+    questionBank.js            filters the bank (current-affairs rule), counts, source labels
+    quizQueue.js               shuffle, requeue (wrong answers), displayOptions
+    glitter.js                 glitterBurst(el) — the 1-second correct-answer effect
+  data/
+    exams.js                   Kerala PSC exam list, grouped by level; status "live" | "soon"
+    banks.js                   one entry per exam with a question bank (name, short, syllabusRef, topics, papers);
+                               an exam opens at /exams/<id> only if it is "live" AND in banks.js
+    <exam>/topics.js, <exam>/questions.js   per-exam syllabus topics and paper list (ldc/ is the first)
+    ldc/topics.js              LDC syllabus topics + marks (official syllabus 503/2023, 504/2023)
+    ldc/questions.js           imports each paper from ldc/pyq/ and lists them in `papers` (kind "ldc" | "other")
+    ldc/pyq/<exam>-YYYY-NNN.js one generated module per official paper (schema in §7), e.g. ldc-2023-034, pc-2023-127
+  components/
+    layout/  Navbar.jsx, Footer.jsx
+    sections/ Hero.jsx, ExamList.jsx
+    ui/      Button.jsx, Container.jsx, SectionHeading.jsx
+    quiz/    PreviewNotice.jsx (which papers the questions come from), SessionSummary.jsx
+  pages/
+    Home.jsx                   /            Hero + ExamList
+    TopicSelect.jsx            /exams/:examId   topic picker
+    Practice.jsx               /exams/:examId/practice/:topicId   (topicId "all" = mixed)
+```
+
+**Rule:** All copy lists and questions live in `src/data/`. Components handle layout, state and animation.
+
+---
+
+## 4. Design system
+
+### Colours (`@theme` tokens, sampled from the logo)
+| Token | Value | Use |
+|---|---|---|
+| `bg` | `#F6F7F7` | Page background |
+| `surface` | `#FFFFFF` | Cards |
+| `ink` | `#0E1B24` | Headings, main text |
+| `muted` | `#5B6B76` | Body copy, captions |
+| `line` | `#E3E7EA` | Borders |
+| `brand` / `brand-deep` / `brand-soft` | `#045E89` / `#03476A` / `#E7F0F5` | Logo blue: buttons, live cards, links |
+| `lume` / `lume-soft` | `#E8CF1F` / `#FBF3C4` | Logo yellow: small highlights, marks badges, glow |
+| `correct` / `correct-soft` | `#1F9D6B` / `#DCF3E8` | Correct answer / correct answer shown after a wrong pick |
+| `wrong` / `wrong-soft` | `#D9473F` / `#FBE4E2` | Wrong answer |
+
+Green and red appear **only** for answer feedback.
+
+### Typography
+- Headings: `Geist` 600, letter-spacing −0.02em
+- Body: `Inter` 400/500
+- Malayalam: `Noto Sans Malayalam` (fallback in both stacks). Any Malayalam text gets `lang="ml"` (taller line-height).
+
+### Layout
+- Max width 1200px (practice page 760px), 16px side gutter on mobile
+- Radius tokens: `--radius-chip` 12px, `--radius-card` 20px, `--radius-panel` 28px
+- One soft shadow: `shadow-soft`
+- Mobile-first; no horizontal scroll at 375px
+
+---
+
+## 5. Animation rules (GSAP + Lenis)
+
+1. Plugins are registered once in `lib/gsap.js`. Import GSAP only from there.
+2. Lenis runs on `gsap.ticker`, and `lenis.on('scroll', ScrollTrigger.update)`. It is off when reduced motion is set.
+3. All GSAP code goes inside `useGSAP(() => …, { scope: ref })`. Use `gsap.matchMedia()` with `(prefers-reduced-motion: no-preference)` for anything decorative.
+4. Animate `transform` and `opacity` only (SplitText masks use `overflow: clip`).
+5. Set start states in GSAP (`from`, `fromTo`, `set`), never in CSS, so content shows without JS.
+6. Eases: `power3.out` default, `expo.out` for big reveals. Scrubbed motion: `ease: "none"`, `scrub: 0.6`.
+
+### Animation per component
+| Component | Animation |
+|---|---|
+| `Navbar` | Fades down on load. Hides when scrolling down past 160px, returns when scrolling up (`quickTo` on `yPercent`). Frosted background after 40px. |
+| `Hero` | Eyebrow fades in → headline lines slide up out of masks (SplitText) → subline and buttons rise → yellow glow grows and then pulses slowly → three question cards rise in. Cards drift up at different speeds on scroll (scrub). |
+| `SectionHeading` | Shared "Lume reveal": eyebrow fades, title lines slide up from masks, subtitle rises. Triggers at `top 85%`, once. |
+| `ExamList` | Exam cards reveal in batches (`ScrollTrigger.batch`): fade + rise + scale 0.97 → 1. Live card lifts on hover. |
+| `TopicSelect` | "All topics" panel rises in; topic cards reveal in batches. |
+| `Practice` | Each new question card slides in from the right; options rise in with a stagger. Progress bar grows with `scaleX`. |
+| Correct answer | Option turns green with a ✓, pulses (scale 1.03), and **glitter bursts out of it for 1 second** (`glitterBurst`: 34 yellow/green/blue stars and dots). Then the next question loads. |
+| Wrong answer | Picked option turns red and shakes. Correct option turns light green. **No popup:** after 1.8 s the next question loads on its own (`WRONG_PAUSE_MS`). |
+| `SessionSummary` | Items rise in with a stagger; the "right the first time" number counts up. |
+
+Reduced motion: no glitter, shake, slide or Lenis. Colours still show.
+
+---
+
+## 6. Practice rules (LDC)
+
+1. Home → exam list. Only LDC is clickable.
+2. LDC → topic picker. Topics and marks follow the official syllabus (Cat. 503/2023, 504/2023). There is also "All topics, mixed".
+3. Every question has 4 options. Options are shuffled each time a question is shown, unless the question has `fixedOrder: true`.
+4. **Correct:** green + glitter for 1 second, then the next question.
+5. **Wrong:** clicked option red, correct option light green for 1.8 seconds, then the next question. No popup (removed at the client's request). Screen readers hear the correct answer through the status line.
+6. **Wrong questions come back:** a missed question is put back into the queue 3–5 questions later (random, `quizQueue.requeue`). It keeps coming back until it is answered correctly. If fewer questions remain, it goes to the end.
+7. The session ends when every question has been answered correctly once. The summary shows "right the first time", "needed another try" and a revise list.
+8. Keyboard: 1–4 or A–D to answer.
+
+### LDC syllabus topics (official, total 100 marks)
+History 5 · Geography 5 · Economics 5 · Indian Constitution 5 · Kerala: Governance & Administration 5 · Biology & Public Health 6 · Physics 3 · Chemistry 3 · Arts, Sports, Literature & Culture 5 · Computer Basics 3 · Important Acts 5 · **Current Affairs 20** · Simple Arithmetic, Mental Ability & Reasoning 10 · General English 10 · Regional Language (Malayalam) 10.
+
+---
+
+## 7. Question bank
+
+### Schema (`src/data/ldc/pyq/*.js`)
+```js
+{
+  id: "ldc-2023-034-q023",          // <exam prefix>-<year>-<paper no.>-q<question no.> (ldc, vfa, pc, fro, bfo …)
+  // question text may contain "\n" for numbered statements; the UI uses whitespace-pre-line
+  topic: "history",                 // a topic id from topics.js
+  lang: "ml",                       // "ml" | "en"
+  question: "…",
+  options: ["…", "…", "…", "…"],    // exactly 4
+  answer: 2,                        // index of the correct option
+  fixedOrder: false,                // true if options must not be shuffled
+  source: {
+    type: "pyq",                    // "pyq" | "sample"
+    exam: "LDC",                    // shown in the question badge: "<exam> <year> · <paperCode> · Q<qNo>"
+    category: "503/2023", paperCode: "109/2024", date: "2024-08-17",
+    districts: ["Kollam", "Kannur"], booklet: "A", qNo: 23,
+    keyType: "final",               // "final" | "provisional"
+    paperUrl: "<official question paper PDF>",
+    keyUrl: "<official Kerala PSC answer key PDF>"
+  },
+  factCheck: { status: "verified", checkedOn: "YYYY-MM-DD", note: "…", sources: ["…"] } // required for current affairs
+}
+```
+
+### Collection rules
+- Collect LDC papers from **2010 onwards**.
+- **Other PSC exams** from the same period may be used too, but only their questions that fall under an LDC syllabus topic. Exam-specific sections (police law, forestry, fire service, first aid technique …) and "current holder of post X" questions are left out. These papers are `kind: "other"` in `questions.js`; their questions are labelled with their own exam name, never as LDC.
+- Each answer must match the **official Kerala PSC answer key** for the same booklet code: the final key where the PSC published one, otherwise the provisional key (recorded in `keyType`). Questions the PSC deleted ("X") are left out.
+- Also left out: questions whose maths symbols or fractions don't survive text extraction, and questions that need a picture or an underlined word. Each module's header lists what was left out and why.
+- Process with `scripts/pyq/` (see its README). It converts the PSC's legacy ASCII Malayalam font to Unicode. Every paper is reviewed by hand against the PDF; per-paper topic maps, text fixes and exclusions live in `scripts/pyq/papers/<code>.config.json`.
+- **Current affairs:** only from the newest papers (2024 onwards), and only after a fact check. `questionBank.js` hides any current-affairs question without `factCheck.status: "verified"`, and any current-affairs PYQ dated before 2024.
+- The 60 preview sample questions were removed once real PYQs arrived. If samples are ever used again (`source.type: "sample"`) they are labelled "Sample question". Never label a sample as a PYQ.
+
+### Where the data stands (2026-12-06)
+- **Loaded: 491 PYQs** from six official papers (booklet A).
+  - LDC papers (provisional keys; no final keys found on keralapsc.gov.in):
+    - `ldc-2017-069.js`: LD Clerk, Thiruvananthapuram & Malappuram, 17 Jun 2017 (069/2017). 88 of 100.
+    - `ldc-2023-034.js`: Jr Assistant / Clerk / LDC, SSLC-level Main Exam, 6 May 2023 (034/2023). 88 of 100.
+  - Other PSC exams, LDC-syllabus questions only (final keys):
+    - `vfa-2023-036.js`: Village Field Assistant etc., SSLC-level Main Exam, 11 May 2023 (036/2023). 86 of 100.
+    - `pc-2023-127.js`: Police Constable (APB), 22 Jul 2023 (127/2023). 71 of 100 (police law, IPC/CrPC/Evidence Act left out).
+    - `fro-2023-244.js`: Fire & Rescue Officer (Trainee), 23 Dec 2023 (244/2023). 78 of 100 (fire-service / first-aid section left out).
+    - `bfo-2024-027.js`: Beat Forest Officer, 24 Feb 2024 (027/2024). 80 of 100 (forestry section left out).
+- **Current Affairs has 5 questions**, all from 027/2024, each fact-checked (sources in each question's `factCheck`).
+- All configs: `scripts/pyq/papers/*.config.json`. Ordinals are written "44-ആം" (a vowel sign after a hyphen renders as a dotted circle); `build.mjs` does this.
+- More candidate papers on `keralapsc.gov.in/index.php/answerkey_omrexams` (paper + key, text layer): LDC prelims 106/2022, 202/2023, 224/2023, 233/2023, 013/2024, 044/2024; 10th/+2/degree-level common prelims 2021–2025; LGS; Office Attendant; CEO. Some 2024–25 papers (170/2024 LGS, 017/2025 10th prelims) use font encodings `convert.mjs` does not handle yet.
+- The 2014–2016 "previous question papers" page holds scans only (needs OCR).
+- Arithmetic is thin because many fraction/exponent questions don't extract cleanly.
+- The official LDC 2024 papers are category 503/2023, Malayalam medium: 094/2024 (27 Jul), 109/2024 (17 Aug, Kollam & Kannur), 117/2024 (31 Aug, Pathanamthitta/Thrissur/Kasaragod), 128/2024 (28 Sep, Kottayam & Kozhikode), 133/2024 (5 Oct, Ernakulam & Wayanad), 140/2024 (19 Oct, Idukki & Malappuram).
+- keralapsc.gov.in publishes the **final answer keys** for these papers (the text can be extracted), but **not the question booklets**. The question text is available only as third-party Google Drive PDFs (pscpdfbanks.in), which are likely scans, so Malayalam OCR and manual checking are needed.
+- Papers from 2011 to 2021 mostly have the same problem: 2011–2014 booklets were not found on the official site; 117/2021 is a scan (needs OCR); for 095/2017 only the key was found.
+- Next steps: the client supplies the missing booklets as PDFs → run `scripts/pyq` (OCR first if scanned) → match to the official key → fact-check current affairs (2024+ papers only) → add the module to `questions.js`.
+
+### LGS (Last Grade Servants), added 2026-12-07
+- Topics: `src/data/lgs/topics.js`, from the official detailed syllabus (Cat. 66/2022): 10 topics × 10 marks in three parts (GK, current affairs & Kerala renaissance · general science · arithmetic & mental ability). LGS has no English or Malayalam language section.
+- **Loaded: 326 PYQs**, booklet A, final keys, all kind `"own"`:
+  - `lgs-2024-019.js`: University LGS main exam, 7 Feb 2024 (019/2024, Cat. 697/2022). 78 of 100. Its questions are labelled "University LGS".
+  - `lgs-2024-151.js`: LGS (Various), Kollam/Palakkad/Wayanad/Kasaragod, 2 Nov 2024 (151/2024, Cat. 535/2023). 90 of 100.
+  - `lgs-2024-165.js`: LGS (Various), Pathanamthitta/Idukki/Malappuram/Kannur, 23 Nov 2024 (165/2024). 80 of 100.
+  - `lgs-2024-174.js`: LGS (Various), Alappuzha/Ernakulam/Kozhikode, 7 Dec 2024 (174/2024). 78 of 100.
+- **Reused from the LDC bank: 215 questions** (`src/data/lgs/fromLdcBank.js`). Every LDC-bank question that fits the LGS syllabus is re-filed under an LGS topic by id. The question data is not copied; the papers become kind `"other"` and keep their own exam name in the badge. Not reused: ancient/medieval/world history, world and physical geography, local-body and court procedure, Kerala schemes, literature and arts, acts other than human rights / RTI, economics, computer, English, Malayalam, interest, geometry, progressions. When a paper is added to the LDC bank, check its questions against the LGS syllabus too and add the ones that fit to `fromLdcBank.js`. The reverse also applies: LGS papers may hold LDC-syllabus questions.
+- Total: **541**. Current Affairs: 53 (48 from LGS papers, fact-checked on 2026-12-07, plus the 5 from 027/2024 that were already fact-checked).
+- Left out (listed in each module header): questions about current office-holders, topics outside the LGS syllabus (economics, literature, sociology …), unreadable maths, PSC-deleted questions.
+- Not usable yet: 117/2025 (LGS 2025) uses a font encoding `convert.mjs` does not handle; 122/2021 is a scan (needs OCR). Newer 2026 papers (066/2026, 072/2026, 073/2026, 080/2026) are listed on the PSC answer-key page and could be added later.
+- Watch out: the 165/2024 and 174/2024 PDFs on the PSC site were easy to mix up; check the page footer ("165/24-M A") against the key before parsing.
+
+### 10th Level Preliminary Exam, added 2026-12-07
+- Exam id `10th-prelims`; data in `src/data/tenth/` (a folder name can't start with a digit in an import name).
+- Topics: `tenth/topics.js`. Kerala PSC's detailed syllabus for SSLC-level posts (Store Keeper / Attender Gr II, Cat. 377/2024 etc.) has the same sections and marks as the LGS syllabus, so the topic ids match `lgs/topics.js`.
+- **Own papers: 359 PYQs**, booklet A, final keys, badge "10th Prelims":
+  - `p10-2024-185.js`: Up to 10th Level Common Prelims, 28 Dec 2024 (185/2024, Cat. 134/2023 etc.). 93 of 100.
+  - `p10-2025-005.js`: same exam, 11 Jan 2025 (005/2025). 87 of 100.
+  - `p10-2026-066.js`: SSLC-level prelims for LGS, Storeman, LDC etc., 18 Jul 2026 (066/2026, Cat. 423/2025 etc.). 89 of 100.
+  - `p10-2026-073.js`: same exam, 1 Aug 2026 (073/2026). 90 of 100.
+- **Reused: the whole LGS bank (541)** as kind `"other"` (`tenth/questions.js`), because the syllabus is the same. New LGS questions therefore show up here too.
+- Current Affairs: 86 (33 from the four papers, fact-checked 2026-12-07, plus the 53 LGS ones).
+- Left out (listed in each module header): current office-holders, world geography / international organisations / ancient history, literature, arts and cinema, unreadable maths and isotope notation, two awards/schemes that could not be fact-checked (066 Q5 Odakkuzhal 2025; 005 Q59 "Koottu", which is Kerala Police's cyber-safety programme, not its de-addiction one).
+- Not usable yet: 072/2026 and 080/2026 (same Latin-extended font as 170/2024), 011/2025 (SHREE-MAL7, no text layer), 017/2025 (unsupported font). Older candidates on the PSC listing: 2022 series (053, 060, 068, 071, 076, 077/2022) and 2021 series (029–032, 084/2021).
+- Pipeline notes: `convert.mjs` now maps the newer font build's Þ (ച; Þÿ = ച്ച), î (ഞ്ഞ), ù (ഹ്മ), í (ഝ), Ý (ഞ), å (ൽക്ക). `build.mjs` also strips the footer form "05/25 A -4-".
+
+### Village Field Assistant, added 2026-12-07
+- Exam id `vfa`; data in `src/data/vfa/`.
+- Topics: Kerala PSC's detailed syllabus for VFA in the Revenue Department (Cat. 049/2024 and 571/2025) has exactly the LDC sections and marks, so `vfa/topics.js` reuses the LDC topic ids (`ldc/topics.js`).
+- **Own papers: 366 PYQs**, booklet A, badge "Village Field Assistant":
+  - `ldc/pyq/vfa-2023-036.js`: SSLC-level Main Exam, 11 May 2023 (036/2023). 86 of 100 (already in the LDC bank as "other"; "own" here).
+  - `vfa/pyq/vfa-2025-032.js`: VFA, Cat. 049/2024, 28 Apr 2025 (032/2025, final key). 89 of 100.
+  - `vfa/pyq/vfa-2026-085.js`: VFA, Cat. 571/2025, TVM/PTA/IDK/MLP/WYD, 19 Sep 2026 (085/2026, final key). 92 of 100.
+  - `vfa/pyq/vfa-2026-094.js`: VFA, Cat. 571/2025, KLM/EKM/PKD/KNR, 31 Oct 2026 (094/2026, **provisional** key; swap in the final key when the PSC publishes it). 99 of 100.
+- **Reused: the rest of the LDC bank (405)** as kind `"other"` (`vfa/questions.js`), because the syllabus is the same.
+- Current Affairs: 29 (24 from 032/2025, 085/2026 and 094/2026, fact-checked 2026-12-07, plus the 5 from 027/2024).
+- Left out (listed in each module header): current office-holders, chemical formulae whose subscripts were lost, unreadable maths, one Assertion–Reason layout, and three items that could not be fact-checked as worded (032 Q41 Men5CV "made by" Nigeria; 032 Q45 public-transport list with no year; 085 Q33 blockchain on Ente Bhoomi, which is only announced as a plan).
+- Not usable yet: 092/2026 (VFA, 17 Oct 2026, ALP/KTM/TSR/KKD/KZD, provisional key) uses embedded fonts g_d0_f3/g_d0_f4 with a different glyph order; `convert.mjs` output is garbled. The 2017 VFA papers (129, 134, 137/2017) have no PDF on the PSC site.
+- Not done: the new VFA papers fit the LDC syllabus and partly the LGS/10th syllabus; they are not yet added to the LDC bank or `lgs/fromLdcBank.js`.
+- Pipeline notes: configs may now list `joins` ("ലംഘി|ക്കുന്നതും") for words split across a PDF line break; `build.mjs` joins those without a space. Garbled ASCII table headers (e.g. "SqLYU" = രോഗം) and dropped en dashes ("ഇന്ത്യശ്രീലങ്ക") are fixed per question in `fixes`.
+
+### Beat Forest Officer, added 2026-12-07
+- Exam id `bfo`; data in `src/data/bfo/`.
+- Topics: `bfo/topics.js`, from Kerala PSC's detailed syllabus for Beat Forest Officer (Forest Department). Parts I–V reuse the LDC topic ids with BFO marks (Constitution 8, Kerala governance 3, Biology 4, Arts 4, Current Affairs 10 …); there is no Computer or Important Acts section. Part VI · Special Topics (20 marks): `forest` 6, `wildlife` 7, `forest-conservation` 5 (Indian Forest Act, Wildlife Protection Act, Forest Conservation Act, Projects Tiger/Elephant …), `it-act` 2 (IT Act 2000 sections 43–77B).
+- **Own papers: 374 PYQs**, booklet A, final keys, badge "Beat Forest Officer":
+  - `bfo-2023-035.js`: 9 May 2023 (035/2023, Cat. 303–305/2022, 556–563/2022). 89 of 100.
+  - `bfo-2024-027.js`: 24 Feb 2024 (027/2024, Cat. 226–234/2023). 92 of 100. Built from `027_2024_bfo.config.json` with BFO topics and the forestry section included; the LDC bank keeps its own 80-question `ldc/pyq/bfo-2024-027.js` (same ids).
+  - `bfo-2025-172.js`: 20 Dec 2025 (172/2025, Cat. 211–214/2025, 250–253/2025). 97 of 100.
+  - `bfo-2026-044.js`: 6 May 2026 (044/2026, Cat. 431–435/2025, 856–859/2025). 96 of 100.
+- **Reused: 385 questions** from the other LDC-bank papers as kind `"other"` (`bfo/questions.js` keeps only questions whose topic is in the BFO topic list, so LDC-bank Computer and Important Acts questions are dropped).
+- Current Affairs: 15 (5 each from 027/2024, 172/2025 and 044/2026, fact-checked; 035/2023 current affairs left out as pre-2024). RTI and wetland questions are filed under Kerala governance (the BFO syllabus lists commissions and wetland conservation there).
+- Left out (listed in each module header): current office-holders (NITI vice-chair, CIC, CJI, ECI national icon), 2023 current affairs, one underlined-word question, 044 Q18 (2025 Women's World Cup "most wickets": Kapp holds the all-time record, Deepti Sharma topped 2025), unreadable maths, PSC-deleted questions.
+- Not done: the GK, English and Malayalam questions of 035/2023, 172/2025 and 044/2026 fit the LDC syllabus but are not yet added to the LDC bank (or checked for `lgs/fromLdcBank.js`).
+- Not usable yet: 086/2022 (booklet download timed out twice) and 021/2022 (scan, needs OCR). The 2016–2018 English-medium BFO papers have no PDF links.
+- Pipeline notes: some 035/2023 text was set in a second font that `convert.mjs` garbles; those lines were retyped in `fixes` from the rendered page. To see a page, render it with pdfjs + `@napi-rs/canvas` using `disableFontFace: true` (the scratch `render.mjs`); the Read tool can't render PDFs here (no poppler), and the browser pane downloads PDFs instead of showing them. In 172/2025 and 044/2026 the glyph "Á" is "ത്ന".
+
+### Firefighter (Fireman), added 2026-12-07
+- Exam id `fireman`; data in `src/data/fireman/`. Kerala PSC now calls the post **Fire and Rescue Officer (Trainee)**; there is also **Woman Fire and Rescue Officer (Trainee)**, which has the same syllabus. Fire & Rescue Officer (Driver) is a different post and is not included.
+- Topics: `fireman/topics.js`, from Kerala PSC's detailed syllabus for Fire & Rescue Officer (Trainee) (`2025-01/Fireman Fire & Rescue.pdf`). Parts I–V are the same as BFO (LDC topic ids, same marks; no Computer or Important Acts). Part VI · Special Topics (20 marks): `fire` 9 (combustion, fire triangle, heat, flash/ignition point, MSDS, extinction methods, extinguishers, PASS), `first-aid` 9 (human body, CPR/AED, choking, wounds, bleeding, burns, fractures, snake bite), `it-act` 2.
+- **Own papers: 551 PYQs**, booklet A, final keys, modules in `fireman/pyq/` (ids `fro-<year>-<code>`):
+  - `fro-2022-018.js`: Fireman / Firewoman (Trainee), 13 Mar 2022 (018/2022). 84 of 100. Badge "Fireman".
+  - `fro-2023-048.js`: Fire & Rescue Officer (+2 Level Main 2022), 29 May 2023 (048/2023). 92 of 100. (The booklet shows "M" for the medium; the key's column A matches it.)
+  - `fro-2023-244.js`: Fire & Rescue Officer (Trainee), 23 Dec 2023 (244/2023). 88 of 100. Built from `244_2023_fireman.config.json` with the fire / first-aid section included; the LDC bank keeps its own 78-question `ldc/pyq/fro-2023-244.js` (same ids).
+  - `fro-2024-020.js`: Woman Fire & Rescue Officer, 10 Feb 2024 (020/2024). 95 of 100.
+  - `fro-2025-084.js`: Woman FRO / Fireman Gr II, 12 Jul 2025 (084/2025). 95 of 100.
+  - `fro-2025-167.js`: Woman FRO, 6 Dec 2025 (167/2025). 97 of 100.
+- **Reused: 861 questions** as kind `"other"` (`fireman/questions.js`): the LDC bank (except 244/2023), the VFA own papers (032/2025, 085/2026, 094/2026) and the BFO own papers (035/2023, 172/2025, 044/2026), keeping only questions whose topic is in the Fireman topic list (so LDC Computer / Acts and BFO forestry are dropped; BFO IT Act questions stay).
+- Current Affairs: 52 (13 from 020/2024, 084/2025 and 167/2025, fact-checked 2026-12-07, plus 39 reused). The 2022–23 papers' current affairs are left out (pre-2024).
+- Left out (listed in each module header): pre-2024 current affairs, office-holders (NSC chairman), dated rankings (wind power state, NITI 2021 index), MLA-constituency pairs, the number of constitutional amendments, unreadable maths/symbols, a Venn-diagram question, PSC-deleted questions.
+- Not usable yet: 063/2026 (Woman FRO, 4 Jul 2026) uses a font `convert.mjs` cannot read (empty text). Older papers (110/2017 English, 192/2015 key only) not used.
+- Pipeline notes: `build.mjs` configs may now list `replace` ([from, to] pairs applied to the whole paper, for glyphs `convert.mjs` leaves as ⟨…⟩: in 020/2024 ⟨†⟩ = പ്ല, ⟨‡⟩ = ബ്ല, ⟨ý⟩ = ബ്ദ, and its ഞ comes out as ഞ്ജ; in 048/2023 ⟨â⟩ = ര; in 084/2025 ⟨Á⟩ = ത്ന) and a per-question `fixes[n].fixedOrder`. Upper-case Roman list items ("II. …") now start a new line. The scratch config generator is `make_fireman_configs.mjs`; it also patches 018/2022 Q65, whose options parse.mjs missed. When rendering pages with `render.mjs`, the PDF page number equals the printed page number in these papers.
+- Not done: the GK, English and Malayalam questions of the new Fireman papers fit the LDC syllabus but are not yet added to the LDC bank (or checked for `lgs/fromLdcBank.js`).
+
+### Getting the PDFs
+- keralapsc.gov.in returns 403 to plain scripted downloads. With the client's permission, fetch the PDFs through the web-fetch agent instead. Do not spoof browser headers.
+- The saved files are listed in download order, not in the order of the URLs asked for. Tell paper from key by size (the booklet is the larger file) and check the page footer code before parsing.
+- Syllabus PDFs come back as compressed streams the agent can't read; run `scripts/pyq` `extract.mjs` on the saved file.
+- The answer-key listing (`/index.php/answerkey_omrexams?tid=All&page=N`) links each exam's question paper and key.
+
+---
+
+## 8. Coding conventions
+
+- Function components and hooks. One component per file.
+- Tailwind utilities with the `@theme` tokens; no hard-coded hex values in JSX (`glitter.js` particle colours are the one exception).
+- Sections are `<section aria-labelledby>`. Dialogs are `role="alertdialog"` with focus moved to the main button.
+- Accessible quiz: buttons for options, an `aria-live` status, and feedback given by text and icon as well as colour.
+- Call `ScrollTrigger.refresh()` after fonts load and after route changes (done in `App.jsx`).
+
+## 9. Do not
+
+- Do not add other animation libraries. GSAP only.
+- Do not invent PYQs, paper codes or answer keys, and do not label sample questions as PYQs.
+- Do not add current-affairs questions without a fact check, or from papers older than 2024.
+- Do not open other exams before their question bank exists. Keep them "Coming soon".
+- Do not alter the logo files.
+
+## 10. Planned next (from the original plan)
+
+The landing page sections still to build: StatsStrip, HowItWorks, Features, ExamCoverage marquee, ProgressShowcase, Testimonials, Pricing, FAQ, FinalCTA. Their animations stay as first planned. Stats and testimonials need real figures from the client.

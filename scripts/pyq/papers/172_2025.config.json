@@ -1,0 +1,228 @@
+{
+  "title": "Beat Forest Officer (Forest), 20 December 2025 (Question Code 172/2025)",
+  "idPrefix": "bfo-2025-172",
+  "joins": [
+    "അറിയ|പ്പെടുന്നു",
+    "നിക്ഷിപ്തമായി|രിക്കുന്നത്",
+    "ഉൾപ്പെട്ടി|രിക്കുന്നത്.",
+    "അംഗപരി|മിതർക്ക്",
+    "ശരി|യല്ലാത്തത്",
+    "ഓർബി|റ്റലുകളിൽ",
+    "പരിധി|യിൽ",
+    "വന്യ|ജീവി",
+    "നൽകിയി|രിക്കുന്നത്"
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Beat Forest Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "211–214/2025, 250–253/2025",
+    "paperCode": "172/2025",
+    "date": "2025-12-20",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-12/172-25M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-01/beat_forest_officer___final_key__malayalam_.pdf"
+  },
+  "exclude": {
+    "27": "outdated (asks who is the Election Commission's national icon now)"
+  },
+  "fixes": {
+    "17": {
+      "options": [
+        "NITI Aayog ഒരു ഭരണഘടനാ സ്ഥാപനമാണ്.",
+        "സഹകരണ ഫെഡറലിസം ഉൾക്കൊള്ളുന്നു.",
+        "പദ്ധതികളുടെ നിരീക്ഷണവും വിലയിരുത്തലും നടത്തുന്നു.",
+        "NITI Aayog ഊന്നൽ നൽകുന്നത് സാങ്കേതികവിദ്യയുടെ നവീകരണത്തിലൂടെയുള്ള പദ്ധതികൾക്കും സംരംഭങ്ങൾക്കും."
+      ]
+    },
+    "43": {
+      "options": [
+        "Li < Na < K < Rb ലോഹ ആരത്തിന്റെ ആരോഹണ ക്രമം",
+        "B < C < N < O അയോണീകരണ ഊർജ്ജത്തിന്റെ ആരോഹണക്രമം",
+        "I < Br < F < Cl ഇലക്ട്രോൺ ഗെയിൻ എൻതാൽപിയുടെ ആരോഹണക്രമം",
+        "Al³⁺ < Mg²⁺ < Na⁺ < F⁻ അയോണിക വലുപ്പത്തിന്റെ ആരോഹണക്രമം"
+      ]
+    },
+    "51": {
+      "question": "1 / (−2)⁻² ന്റെ വില",
+      "options": [
+        "1 / (−4)",
+        "4",
+        "1 / 4",
+        "–4"
+      ]
+    },
+    "55": {
+      "question": "x ഒരു പോസിറ്റീവ് രേഖീയ സംഖ്യ ആയാൽ 3ˣ + 3¹⁻ˣ ന്റെ ഏറ്റവും കുറഞ്ഞ വില",
+      "options": [
+        "0",
+        "1 / 3",
+        "3",
+        "2√3"
+      ]
+    },
+    "75": {
+      "options": [
+        "UNEP യുടെ പ്രഖ്യാപനം അനുസരിച്ച് 2024 ലെ ലോക പരിസ്ഥിതി സമ്മേളനത്തിന് ആതിഥ്യം വഹിച്ചത് സൗദി അറേബ്യയാണ്.",
+        "2021 മുതൽ 2030 വരെ UNEP പരിസ്ഥിതി പുന:സ്ഥാപന ദശാബ്ദമായി ആചരിക്കുന്നു.",
+        "1972 ലെ UN ജനറൽ അസംബ്ലി സമ്മേളനമാണ് ജൂൺ 5 പരിസ്ഥിതി ദിനമായി ആചരിക്കുവാൻ തീരുമാനിച്ചത്.",
+        "All of the above"
+      ]
+    },
+    "97": {
+      "options": [
+        "ശരിയായി പിടിക്കുക",
+        "വെളിച്ചമില്ലാതാക്കുക",
+        "വഴികാണിക്കുക",
+        "കഠിനപ്രയത്നം ചെയ്യുക"
+      ]
+    }
+  },
+  "factCheck": {
+    "4": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Sharm el-Sheikh Peace Summit on ending the Gaza war was held on 13 October 2025, co-chaired by US President Donald Trump and Egyptian President Abdel Fattah el-Sisi; the remaining living hostages were released and Palestinian prisoners freed the same day under the ceasefire deal, so (iii) is wrong.",
+      "sources": [
+        "https://www.pbs.org/newshour/world/watch-trump-meets-with-egypts-el-sisi-ahead-of-summit-on-gaza-ceasefire",
+        "https://m.washingtontimes.com/news/2025/oct/13/trump-signs-peace-documents-end-war-gaza-going-hold/"
+      ]
+    },
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2025 (49th) Vayalar Award went to E. Santhosh Kumar for the novel Thapomayiyude Achan, announced on 5 October 2025.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2025/10/05/e-santosh-kumar-vayalar-award.html",
+        "https://www.deshabhimani.com/deshabhimani-english-/kerala-news/e-santhosh-kumar-vayalar-award-thapomayiyude-achan-58938"
+      ]
+    },
+    "18": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The theme of India's G20 Presidency (2023) was 'Vasudhaiva Kutumbakam – One Earth, One Family, One Future'.",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2023-09-09/vasudhaiva-kutumbakam-what-does-g20-theme-mean",
+        "https://theprint.in/india/indias-g20-presidency-theme-vasudhaiva-kutumbakam-global-road-map-for-inclusive-development-prez/1753465"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "CMS-03, a communication satellite of about 4,400 kg (India's heaviest launched from Indian soil to GTO), was launched on 2 November 2025 by LVM3-M5, the fifth operational flight of LVM3; so (i) and (iii) are right.",
+      "sources": [
+        "https://www.isro.gov.in/LVM3_M5_CMS_03_MISSION.html",
+        "https://www.businesstoday.in/india/story/cms-03-launch-india-enters-new-space-era-as-isro-successfully-places-4410-kg-satellite-in-orbit-500505-2025-11-02"
+      ]
+    },
+    "45": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2025 Nobel Prize in Chemistry went to Susumu Kitagawa, Richard Robson and Omar M. Yaghi; John M. Martinis shared the 2025 Physics prize.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
+        "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "geography",
+    "4": "current-affairs",
+    "5": "history",
+    "6": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "current-affairs",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "current-affairs",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "kerala-governance",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "28": "kerala-governance",
+    "29": "kerala-governance",
+    "30": "biology-health",
+    "31": "arts-culture",
+    "32": "geography",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "current-affairs",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "current-affairs",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "english",
+    "61": "forest-conservation",
+    "62": "forest-conservation",
+    "64": "wildlife",
+    "65": "forest",
+    "66": "forest",
+    "67": "wildlife",
+    "68": "wildlife",
+    "69": "wildlife",
+    "70": "wildlife",
+    "71": "forest",
+    "72": "forest-conservation",
+    "73": "forest",
+    "74": "wildlife",
+    "75": "forest",
+    "76": "forest-conservation",
+    "77": "wildlife",
+    "78": "wildlife",
+    "79": "it-act",
+    "80": "it-act",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

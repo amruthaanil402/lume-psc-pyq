@@ -1,0 +1,235 @@
+{
+  "title": "Last Grade Servants (Various) – Kollam, Palakkad, Wayanad, Kasaragod, 2 November 2024 (Question Code 151/2024)",
+  "idPrefix": "lgs-2024-151",
+  "source": {
+    "type": "pyq",
+    "exam": "LGS",
+    "category": "535/2023",
+    "booklet": "A",
+    "keyType": "final",
+    "paperCode": "151/2024",
+    "date": "2024-11-02",
+    "districts": [
+      "Kollam",
+      "Palakkad",
+      "Wayanad",
+      "Kasaragod"
+    ],
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-11/151-24M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-11/final_answer_key_154_2024m.pdf"
+  },
+  "exclude": {
+    "2": "outdated (asks for the current Chief Justice)",
+    "22": "outside the LGS syllabus",
+    "81": "maths not readable",
+    "87": "maths not readable",
+    "88": "maths not readable"
+  },
+  "fixes": {
+    "69": {
+      "question": "ജീവകം B₁₂-ന്റെ അപര്യാപ്തത മൂലമുണ്ടാകുന്ന രോഗം ഏത് ?"
+    }
+  },
+  "factCheck": {
+    "1": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Neeraj Chopra won silver in the men's javelin throw at Paris 2024.",
+      "sources": [
+        "https://outlookindia.com/sports/paris-olympic-games-2024-final-medal-tally-usa-first-china-second-with-40-gold-medals-each-india-ends-in-71-rank-behind-pakistan"
+      ]
+    },
+    "20": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "In NITI Aayog's SDG India Index 2023-24, Kerala and Uttarakhand shared the top rank with a score of 79.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2024/07/12/kerala-retains-top-rank-in-niti-aayog-sustainable-development-index.html",
+        "https://india.un.org/en/274382-india-making-progress-towards-sdgs-report-shows"
+      ]
+    },
+    "23": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The USA and China each won 40 gold medals at Paris 2024.",
+      "sources": [
+        "https://abcnews.go.com/Sports/wireStory/us-beats-china-olympic-medals-table-after-tie-112773188",
+        "https://outlookindia.com/sports/paris-olympic-games-2024-final-medal-tally-usa-first-china-second-with-40-gold-medals-each-india-ends-in-71-rank-behind-pakistan"
+      ]
+    },
+    "42": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Vidya Vahan is the Kerala Motor Vehicles Department app that lets parents track school buses.",
+      "sources": [
+        "https://keralakaumudi.com/en/news/kerala/general/parents-can-now-track-school-buses-from-home-mvd-introduces-‘vidya-vahan’-app-978100"
+      ]
+    },
+    "43": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Wayanad became the first district in India to give basic documents to all tribal people (ABCD campaign, 2023).",
+      "sources": [
+        "https://www.thenewsminute.com/kerala/wayanad-successfully-wraps-campaign-provide-basic-documents-all-tribal-persons-172306"
+      ]
+    },
+    "48": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "NewSpace India Limited (NSIL) is the commercial arm of ISRO under the Department of Space.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/NewSpace_India_Limited"
+      ]
+    },
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Tushar Deshpande (CSK) was the first Impact Player in IPL history, in the 2023 season opener.",
+      "sources": [
+        "https://scroll.in/field/1046630/ipl-2023-csks-tushar-deshpande-becomes-first-impact-player-substitute-to-be-brought-in"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Guruvayur Devaswom's Jnanappana Award for 2023 went to poet V. Madhusoodanan Nair.",
+      "sources": [
+        "https://currentaffairs.adda247.com/jnanappana-prize-for-2023-went-to-poet-v-madhusoodanan-nair/"
+      ]
+    },
+    "51": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Chandrayaan-3 was launched on 14 July 2023 on LVM3 from Sriharikota.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chandrayaan-3",
+        "https://www.space.com/chandrayaan-3-indian-moon-mission-rover"
+      ]
+    },
+    "52": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The judicial commission on the Tanur (Malappuram) boat accident of 7 May 2023 was headed by retired Justice V.K. Mohanan.",
+      "sources": [
+        "https://keralacm.gov.in/?p=2612",
+        "https://www.onmanorama.com/news/kerala/2023/05/10/kerala-boat-tragedy-malappuram-accident-judicial-commission-probe.html"
+      ]
+    },
+    "58": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Researchers at the MRC Laboratory of Molecular Biology, Cambridge, made an E. coli strain with a fully synthetic, recoded genome (Syn61).",
+      "sources": [
+        "https://www.nature.com/articles/s41586-019-1192-5"
+      ]
+    },
+    "59": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Neuralink, Elon Musk's company, implants a wireless brain chip so people can control computers by thought.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neuralink"
+      ]
+    },
+    "66": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Rashtriya Vigyan Puraskar (instituted 2023) honours scientists.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rashtriya_Vigyan_Puraskar"
+      ]
+    }
+  },
+  "topics": {
+    "1": "current-affairs",
+    "3": "india-history",
+    "4": "india-history",
+    "5": "india-history",
+    "6": "india-history",
+    "7": "india-history",
+    "8": "civics",
+    "9": "civics",
+    "10": "civics",
+    "11": "civics",
+    "12": "civics",
+    "13": "kerala-renaissance",
+    "14": "kerala-renaissance",
+    "15": "kerala-renaissance",
+    "16": "kerala-renaissance",
+    "20": "current-affairs",
+    "23": "current-affairs",
+    "24": "india-history",
+    "25": "india-geography",
+    "26": "india-geography",
+    "27": "india-geography",
+    "28": "india-geography",
+    "29": "india-geography",
+    "30": "kerala",
+    "31": "kerala",
+    "32": "kerala",
+    "33": "kerala",
+    "34": "kerala",
+    "35": "kerala",
+    "36": "kerala",
+    "37": "kerala",
+    "39": "kerala",
+    "40": "kerala",
+    "41": "kerala",
+    "42": "current-affairs",
+    "43": "current-affairs",
+    "44": "kerala",
+    "45": "kerala",
+    "46": "india-history",
+    "47": "kerala",
+    "48": "current-affairs",
+    "49": "current-affairs",
+    "50": "current-affairs",
+    "51": "current-affairs",
+    "52": "current-affairs",
+    "53": "natural-science",
+    "54": "natural-science",
+    "55": "natural-science",
+    "56": "natural-science",
+    "57": "natural-science",
+    "58": "current-affairs",
+    "59": "current-affairs",
+    "60": "physical-science",
+    "61": "physical-science",
+    "62": "physical-science",
+    "63": "physical-science",
+    "64": "physical-science",
+    "65": "kerala",
+    "66": "current-affairs",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "natural-science",
+    "72": "natural-science",
+    "73": "natural-science",
+    "74": "natural-science",
+    "75": "natural-science",
+    "76": "natural-science",
+    "77": "natural-science",
+    "78": "natural-science",
+    "79": "natural-science",
+    "80": "natural-science",
+    "82": "arithmetic",
+    "83": "arithmetic",
+    "84": "arithmetic",
+    "85": "arithmetic",
+    "86": "arithmetic",
+    "89": "arithmetic",
+    "90": "arithmetic",
+    "91": "mental-ability",
+    "92": "mental-ability",
+    "93": "arithmetic",
+    "94": "mental-ability",
+    "95": "mental-ability",
+    "96": "arithmetic",
+    "97": "mental-ability",
+    "98": "mental-ability",
+    "99": "mental-ability",
+    "100": "mental-ability"
+  }
+}

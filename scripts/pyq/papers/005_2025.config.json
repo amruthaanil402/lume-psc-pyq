@@ -1,0 +1,196 @@
+{
+  "title": "Up to 10th Level Common Preliminary Examination, 11 January 2025 (Question Code 005/2025)",
+  "idPrefix": "p10-2025-005",
+  "source": {
+    "type": "pyq",
+    "exam": "10th Prelims",
+    "booklet": "A",
+    "keyType": "final",
+    "districts": [],
+    "category": "134/2023 etc.",
+    "paperCode": "005/2025",
+    "date": "2025-01-11",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-01/05-25%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-02/finalkeyforomr05_25.pdf"
+  },
+  "exclude": {
+    "9": "outside the syllabus (international organisations)",
+    "26": "outside the syllabus (ancient history)",
+    "28": "outside the syllabus (literature)",
+    "46": "outside the syllabus (arts)",
+    "59": "could not be fact-checked (Koottu is Kerala Police's child cyber-safety programme; its digital de-addiction programme is D-DAD)",
+    "82": "maths not readable",
+    "83": "maths not readable",
+    "84": "maths not readable",
+    "87": "maths not readable",
+    "93": "maths not readable"
+  },
+  "fixes": {
+    "31": {
+      "question": "ഇന്ത്യൻ ഭരണഘടനയിലെ മൗലികാവകാശങ്ങളും അതുമായി ബന്ധപ്പെട്ട വകുപ്പുകളും ചുവടെ തന്നിരിക്കുന്നു. ചേരുംപടി ചേർക്കുക.\n1. സ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം\n2. സമത്വത്തിനുള്ള അവകാശം\n3. മതസ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം\n4. ചൂഷണത്തിനെതിരെയുള്ള അവകാശം\nA. 25 മുതൽ 28 വരെയുള്ള വകുപ്പുകൾ\nB. 23 മുതൽ 24 വരെയുള്ള വകുപ്പുകൾ\nC. 14 മുതൽ 18 വരെയുള്ള വകുപ്പുകൾ\nD. 19 മുതൽ 22 വരെയുള്ള വകുപ്പുകൾ"
+    }
+  },
+  "factCheck": {
+    "17": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 16th BRICS summit was held in Kazan, Russia, 22–24 October 2024.",
+      "sources": [
+        "https://www.ndb.int/event/ndb-at-the-16th-brics-summit/",
+        "https://epthinktank.eu/2024/11/08/outcome-of-the-16th-brics-summit-in-kazan-russia/"
+      ]
+    },
+    "21": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "From 29 October 2024 AB PM-JAY covers all senior citizens aged 70 and above, irrespective of income (Cabinet approval 11 September 2024).",
+      "sources": [
+        "https://pmindia.gov.in/en/news_updates/cabinet-approves-health-coverage-to-all-senior-citizens-of-the-age-70-years-and-above-irrespective-of-income-under-ayushman-bharat-pradhan-mantri-jan-arogya-yojana-ab-pm-jay/",
+        "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2099545"
+      ]
+    },
+    "23": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Lunch Bell is Kudumbashree's office lunch-delivery project, launched in Thiruvananthapuram in March 2024 by the Kerala government.",
+      "sources": [
+        "https://lsgkerala.gov.in/en/kudumbashree/news/kudumbashrees-lunch-bell-project-launched-en",
+        "https://etvbharat.com/en/!offbeat/kerala-kudumbashree-lunch-bell-project-meals-enn24032601123"
+      ]
+    },
+    "30": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Telangana's Maha Lakshmi scheme gives women free travel on TGSRTC buses from 9 December 2023.",
+      "sources": [
+        "https://telanganatoday.com/maha-lakshmi-scheme-ts-govt-issues-go-allowing-free-travel-for-women-on-tsrtc",
+        "https://www.thenewsminute.com/amp/story/telangana/telanganas-maha-lakshmi-free-bus-transport-scheme-to-be-launched-on-dec-9"
+      ]
+    },
+    "44": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Kerala goalkeeper P.R. Sreejesh was part of India's bronze-winning hockey team at Paris 2024.",
+      "sources": [
+        "https://olympics.com/en/news/sreejeshpr-sreejesh-india-paris-2024-olympics-hockey-bronze-medal-retire-reaction",
+        "https://www.onmanorama.com/sports/other-sports/2024/08/08/sreejesh-becomes-first-keralite-to-win-two-olympic-medals-in-his-final-game.html"
+      ]
+    },
+    "52": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2024 Nobel Peace Prize went to Nihon Hidankyo.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/peace/2024/summary/"
+      ]
+    },
+    "53": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Karichal Chundan (Pallathuruthy Boat Club) won the 70th Nehru Trophy Boat Race on 28 September 2024.",
+      "sources": [
+        "https://www.onmanorama.com/travel/travel-news/2024/09/28/who-won-nehru-trophy-boat-race-final-2024.html",
+        "https://www.lokmattimes.com/national/70th-nehru-boat-race-kariachal-beats-veeyapuram-in-a-nail-biting-finish"
+      ]
+    },
+    "55": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The first Kho Kho World Cup was held in New Delhi, India, 13–19 January 2025.",
+      "sources": [
+        "https://www.newsonair.gov.in/1st-edition-of-kho-kho-world-cup-begins-in-delhi",
+        "https://en.wikipedia.org/wiki/Kho_Kho_World_Cup"
+      ]
+    }
+  },
+  "topics": {
+    "1": "kerala",
+    "2": "india-geography",
+    "3": "kerala-renaissance",
+    "5": "kerala-renaissance",
+    "6": "india-history",
+    "7": "kerala",
+    "8": "india-history",
+    "10": "india-history",
+    "11": "india-geography",
+    "12": "india-geography",
+    "13": "india-geography",
+    "14": "physical-science",
+    "15": "india-geography",
+    "16": "india-geography",
+    "17": "current-affairs",
+    "18": "india-geography",
+    "20": "natural-science",
+    "21": "current-affairs",
+    "22": "natural-science",
+    "23": "current-affairs",
+    "24": "india-history",
+    "25": "kerala-renaissance",
+    "27": "india-history",
+    "29": "india-history",
+    "30": "current-affairs",
+    "31": "civics",
+    "32": "civics",
+    "33": "civics",
+    "34": "civics",
+    "35": "civics",
+    "36": "india-history",
+    "37": "india-history",
+    "38": "civics",
+    "39": "civics",
+    "40": "india-history",
+    "41": "kerala",
+    "42": "kerala",
+    "43": "kerala",
+    "44": "current-affairs",
+    "45": "kerala",
+    "47": "kerala",
+    "48": "kerala",
+    "49": "kerala",
+    "50": "kerala",
+    "51": "kerala-renaissance",
+    "52": "current-affairs",
+    "53": "current-affairs",
+    "54": "kerala-renaissance",
+    "55": "current-affairs",
+    "56": "kerala-renaissance",
+    "57": "kerala-renaissance",
+    "58": "kerala-renaissance",
+    "60": "kerala-renaissance",
+    "61": "natural-science",
+    "62": "natural-science",
+    "63": "natural-science",
+    "64": "natural-science",
+    "65": "natural-science",
+    "66": "natural-science",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "physical-science",
+    "72": "physical-science",
+    "73": "physical-science",
+    "74": "physical-science",
+    "75": "physical-science",
+    "76": "physical-science",
+    "77": "physical-science",
+    "78": "physical-science",
+    "79": "physical-science",
+    "80": "physical-science",
+    "81": "arithmetic",
+    "85": "arithmetic",
+    "86": "arithmetic",
+    "88": "arithmetic",
+    "89": "arithmetic",
+    "90": "arithmetic",
+    "91": "mental-ability",
+    "92": "mental-ability",
+    "94": "mental-ability",
+    "95": "mental-ability",
+    "96": "mental-ability",
+    "97": "mental-ability",
+    "98": "mental-ability",
+    "99": "mental-ability",
+    "100": "mental-ability"
+  }
+}

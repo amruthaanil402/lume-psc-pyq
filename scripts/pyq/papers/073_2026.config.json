@@ -1,0 +1,288 @@
+{
+  "title": "LGS, Storeman, LDC etc. – SSLC-level Preliminary Examination, 1 August 2026 (Question Code 073/2026)",
+  "idPrefix": "p10-2026-073",
+  "source": {
+    "type": "pyq",
+    "exam": "10th Prelims",
+    "booklet": "A",
+    "keyType": "final",
+    "districts": [],
+    "category": "423/2025 etc.",
+    "paperCode": "073/2026",
+    "date": "2026-08-01",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-08/73-26-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_lgs_m__.pdf"
+  },
+  "exclude": {
+    "45": "outdated (asks for a current office-holder)",
+    "46": "outdated (asks for a current office-holder)",
+    "72": "isotope notation not readable",
+    "82": "maths not readable",
+    "83": "maths not readable",
+    "84": "maths not readable",
+    "85": "maths not readable",
+    "92": "maths not readable"
+  },
+  "fixes": {
+    "56": {
+      "question": "താഴെ തന്നിരിക്കുന്നവയിൽ ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തുക.\ni. സി. കേശവൻ, ടി. എം. വർഗ്ഗീസ്, എൻ. വി. ജോസഫ്, പി. കെ. കുഞ്ഞ് എന്നിവരുടെ നേതൃത്വത്തിൽ അഖില തിരുവിതാംകൂർ സംയുക്ത രാഷ്ട്രീയ സമിതി നിവർത്തന പ്രക്ഷോഭം ആരംഭിച്ചു.\nii. ശ്രീമൂലം പ്രജാസഭയിലേക്ക് സ്വത്തടിസ്ഥാനത്തിനു പകരം ജനസംഖ്യാടിസ്ഥാനത്തിൽ വോട്ടവകാശം ആവശ്യപ്പെട്ടായിരുന്നു സമരം സംഘടിപ്പിച്ചത്.\niii. ഉത്തരവാദ ഭരണം നേടുന്നതിനായി പട്ടം എ. താണുപിള്ള ആദ്യ പ്രസിഡന്റായി തിരുവിതാംകൂർ സ്റ്റേറ്റ് കോൺഗ്രസ് രൂപീകരിക്കപ്പെട്ടു."
+    },
+    "65": {
+      "options": [
+        "നൈട്രജൻ (N₂)",
+        "കാർബൺ ഡൈഓക്സയിഡ് (CO₂)",
+        "ഓക്സിജൻ (O₂)",
+        "ഹൈഡ്രജൻ (H₂)"
+      ]
+    },
+    "68": {
+      "options": [
+        "കാർബൺ ഡൈഓക്സയിഡ് (CO₂)",
+        "ക്ലോറോ ഫ്ലൂറോ കാർബൺ (CFC)",
+        "മീഥൈൻ (CH₄)",
+        "സൾഫർ ഡൈഓക്സയിഡ് (SO₂)"
+      ]
+    },
+    "96": {
+      "question": "2ˣ⁺¹ = 1024 ആയാൽ x-ന്റെ വില എത്ര ?"
+    }
+  },
+  "factCheck": {
+    "1": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "PM SHRI (PM Schools for Rising India) is a centrally sponsored scheme approved by the Union Cabinet on 7 September 2022 to develop more than 14,500 schools. Statement iii (2023) is wrong, so i, ii and iv hold.",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=1857410",
+        "https://dsel.education.gov.in/pm-shri-schools"
+      ]
+    },
+    "2": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Padma awards 2026: V.S. Achuthanandan (Padma Vibhushan, posthumous), Mammootty and Vellappally Natesan (Padma Bhushan). M.T. Vasudevan Nair is not on the 2026 list.",
+      "sources": [
+        "https://www.thenewsminute.com/kerala/padma-awards-2026-vs-achuthanandan-mammootty-vellappally-natesan-among-recipients",
+        "https://www.onmanorama.com/news/kerala/2026/01/25/padma-awards-2026-malayali-awardees-list.amp.html"
+      ]
+    },
+    "4": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Sthree Suraksha pays ₹1,000 a month to women and transwomen aged 35–60 who are permanent residents of Kerala; the CM formally inaugurated it on 11 February 2026. All four statements hold.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2025/12/27/pension-for-unemployed-women-in-kerala-shree-suraksha-scheme-application.html",
+        "https://www.gktoday.in/sthree-suraksha-scheme-launched-in-kerala"
+      ]
+    },
+    "5": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Adoor Gopalakrishnan (2004) and Mohanlal (2023 award, conferred September 2025) are the Malayali winners of the Dadasaheb Phalke Award.",
+      "sources": [
+        "https://www.thenewsminute.com/kerala/mohanlal-to-receive-indias-top-cinema-honor-dadasaheb-phalke-award",
+        "https://www.onmanorama.com/news/kerala/2025/10/04/mohanlal-dadasaheb-phalke-felicitation-kerala.html"
+      ]
+    },
+    "6": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "VB-G RAM G = Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin), Act 36 of 2025, which replaces MGNREGA.",
+      "sources": [
+        "https://pib.gov.in/FactsheetDetails.aspx?Id=151136",
+        "https://www.indiacode.nic.in/bitstream/123456789/22478/1/a2025-36.pdf"
+      ]
+    },
+    "7": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Services beat Kerala 1-0 in the final of the 79th Santosh Trophy in Assam on 8 February 2026.",
+      "sources": [
+        "https://www.the-aiff.com/article/services-defeat-kerala-to-clinch-eighth-santosh-trophy-title",
+        "https://www.newsonair.gov.in/services-defeat-kerala-to-clinch-8th-santosh-trophy-title"
+      ]
+    },
+    "9": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Tamil poet-lyricist R. Vairamuthu was named for the 2025 (60th) Jnanpith Award in March 2026.",
+      "sources": [
+        "https://www.tribuneindia.com/news/india/tamil-poet-vairamuthu-wins-60th-jnanpith-award/",
+        "https://www.gktoday.in/r-vairamuthu-awarded-2025-jnanpith-honour"
+      ]
+    },
+    "10": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The India AI Impact Summit 2026 was held at Bharat Mandapam, New Delhi, 16–20 February 2026.",
+      "sources": [
+        "https://www.newsonair.gov.in/india-hosts-ai-impact-summit-2026-at-bharat-mandapam/",
+        "https://www.digit.in/news/general/india-ai-impact-summit-2026-date-time-venue-and-what-to-expect.html/amp/"
+      ]
+    },
+    "21": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The high-level committee on One Nation, One Election (notified 2 September 2023) was chaired by former President Ram Nath Kovind.",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2014497",
+        "https://www.newsonair.gov.in/centre-forms-committee-headed-by-ex-president-ram-nath-kovind-to-explore-possibility-of-one-nation-one-election"
+      ]
+    },
+    "23": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "India's BRICS 2026 logo, unveiled on 13 January 2026, is built around a lotus whose petals form hands joined in namaste.",
+      "sources": [
+        "https://www.tribuneindia.com/news/world/brics-2026-theme-logo-website-unveiled-eam-jaishankar-pushes-for-people-first-reformed-multilateralism/",
+        "https://thefederal.com/category/news/brics-india-2026-logo-launched-chairmanship-225241"
+      ]
+    },
+    "26": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "India holds the BRICS chairship in 2026 and hosts the 2026 summit.",
+      "sources": [
+        "https://www.tribuneindia.com/news/world/brics-2026-theme-logo-website-unveiled-eam-jaishankar-pushes-for-people-first-reformed-multilateralism/",
+        "https://thefederal.com/category/news/brics-india-2026-logo-launched-chairmanship-225241"
+      ]
+    },
+    "31": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Operation Toofan is Kerala Police's statewide anti-narcotics drive launched in June 2026.",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2026/06/06/operation-toofan-police-arrest-278-people-in-statewide-anti-drug-drive.html",
+        "https://theprint.in/india/kerala-police-seize-drugs-worth-over-rs-30-cr-under-operation-toofan-in-a-month/2975973/"
+      ]
+    },
+    "38": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 16th Kerala Legislative Assembly (elected May 2026) has 11 women MLAs.",
+      "sources": [
+        "https://www.theweek.in/news/india/2026/05/05/kerala-election-results-meet-the-11-women-mlas-of-16th-state-legislative-assembly.html",
+        "https://www.deccanchronicle.com/assembly-elections-2026/16th-kerala-assembly-to-have-11-women-mlas-1954613"
+      ]
+    },
+    "39": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "SIR is the Election Commission's Special Intensive Revision of electoral rolls (voter lists), begun in Bihar in June 2025 and extended nationwide.",
+      "sources": [
+        "https://www.newsonair.gov.in/election-commission-to-conduct-special-intensive-revision-sir-in-12-states-uts",
+        "https://www.theindiaforum.in/politics/explainer-what-special-intensive-revision-electoral-rolls"
+      ]
+    },
+    "40": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Cockroach Janta Party, a satirical online movement (not a registered party), was started by Abhijeet Dipke on 16 May 2026.",
+      "sources": [
+        "https://fortune.com/2026/05/21/indian-gen-zers-turn-online-parody-account-into-political-movement-the-cockroach-janta-party/",
+        "https://www.thestatesman.com/india/what-is-cjp-cockroach-janata-party-abhijeet-dipke-manifesto-1503596075.html"
+      ]
+    },
+    "60": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Operation Toofan, Kerala Police's anti-narcotics drive, began at the start of June 2026 (reports give 1 or 2 June).",
+      "sources": [
+        "https://www.onmanorama.com/news/kerala/2026/06/06/operation-toofan-police-arrest-278-people-in-statewide-anti-drug-drive.html",
+        "https://theprint.in/india/kerala-police-seize-drugs-worth-over-rs-30-cr-under-operation-toofan-in-a-month/2975973/"
+      ]
+    }
+  },
+  "topics": {
+    "1": "current-affairs",
+    "2": "current-affairs",
+    "3": "kerala-renaissance",
+    "4": "current-affairs",
+    "5": "current-affairs",
+    "6": "current-affairs",
+    "7": "current-affairs",
+    "8": "kerala-renaissance",
+    "9": "current-affairs",
+    "10": "current-affairs",
+    "11": "india-geography",
+    "12": "india-geography",
+    "13": "india-geography",
+    "14": "india-geography",
+    "15": "india-geography",
+    "16": "india-geography",
+    "17": "india-geography",
+    "18": "india-geography",
+    "19": "india-geography",
+    "20": "india-geography",
+    "21": "current-affairs",
+    "22": "india-history",
+    "23": "current-affairs",
+    "24": "india-history",
+    "25": "india-history",
+    "26": "current-affairs",
+    "27": "india-history",
+    "28": "india-history",
+    "29": "india-history",
+    "31": "current-affairs",
+    "32": "civics",
+    "33": "kerala-renaissance",
+    "34": "kerala-renaissance",
+    "35": "civics",
+    "36": "civics",
+    "37": "civics",
+    "38": "current-affairs",
+    "39": "current-affairs",
+    "40": "current-affairs",
+    "41": "kerala",
+    "42": "kerala",
+    "43": "kerala",
+    "44": "kerala",
+    "47": "kerala-renaissance",
+    "48": "kerala",
+    "49": "kerala",
+    "50": "kerala",
+    "51": "kerala-renaissance",
+    "52": "kerala-renaissance",
+    "54": "kerala-renaissance",
+    "55": "kerala-renaissance",
+    "56": "kerala-renaissance",
+    "57": "kerala-renaissance",
+    "58": "kerala-renaissance",
+    "59": "kerala-renaissance",
+    "60": "current-affairs",
+    "61": "natural-science",
+    "62": "natural-science",
+    "63": "natural-science",
+    "64": "natural-science",
+    "65": "natural-science",
+    "66": "natural-science",
+    "67": "natural-science",
+    "68": "natural-science",
+    "69": "natural-science",
+    "70": "natural-science",
+    "71": "physical-science",
+    "73": "physical-science",
+    "74": "physical-science",
+    "75": "physical-science",
+    "76": "physical-science",
+    "77": "physical-science",
+    "78": "physical-science",
+    "79": "physical-science",
+    "80": "physical-science",
+    "81": "arithmetic",
+    "86": "arithmetic",
+    "87": "arithmetic",
+    "88": "arithmetic",
+    "89": "arithmetic",
+    "90": "arithmetic",
+    "91": "mental-ability",
+    "93": "arithmetic",
+    "94": "arithmetic",
+    "95": "mental-ability",
+    "96": "arithmetic",
+    "97": "mental-ability",
+    "98": "mental-ability",
+    "99": "mental-ability",
+    "100": "arithmetic"
+  }
+}

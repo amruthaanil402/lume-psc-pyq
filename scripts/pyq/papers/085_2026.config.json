@@ -1,0 +1,251 @@
+{
+  "title": "Village Field Assistant (Revenue), Cat. 571/2025, TVM/PTA/IDK/MLP/WYD, 19 September 2026 (Question Code 085/2026)",
+  "idPrefix": "vfa-2026-085",
+  "source": {
+    "type": "pyq",
+    "exam": "Village Field Assistant",
+    "booklet": "A",
+    "category": "571/2025",
+    "paperCode": "085/2026",
+    "date": "2026-09-19",
+    "keyType": "final",
+    "districts": [
+      "Thiruvananthapuram",
+      "Pathanamthitta",
+      "Idukki",
+      "Malappuram",
+      "Wayanad"
+    ],
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/85-26-M%20%28A%29_0.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-10/finalkeyforomr___malayalam.pdf"
+  },
+  "exclude": {
+    "26": "outdated (asks for a current office-holder)",
+    "33": "could not be fact-checked (blockchain for land records is announced as a plan; no source confirms it is in use on Ente Bhoomi)",
+    "69": "outdated (asks for a current office-holder)",
+    "70": "outdated (asks for a current office-holder)",
+    "86": "layout not readable"
+  },
+  "fixes": {
+    "4": {
+      "question": "“രാഷ്ട്രപിതാവ്” എന്ന് ഗാന്ധിജിയെ ആദ്യമായി അഭിസംബോധന ചെയ്തത് ആര് ?"
+    },
+    "6": {
+      "question": "എണ്ണ ഷിപ്പിങ് റൂട്ടുകൾ കാരണം ഇറാൻ–അമേരിക്ക സംഘർഷങ്ങൾക്ക് തന്ത്രപരമായി പ്രധാനപ്പെട്ട മേഖല ഏതാണ് ?"
+    },
+    "24": {
+      "question": "“ഭരണഘടനയുടെ ജാതകം” എന്ന് ഇന്ത്യൻ ഭരണഘടനയുടെ ആമുഖത്തെ വിശേഷിപ്പിച്ചത് ആരാണ് ?"
+    },
+    "46": {
+      "question": "ഭൂഗുരുത്വ ത്വരണവുമായി (g) ബന്ധപ്പെട്ട് താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിശോധിക്കുക.\ni. ഭൂമിയുടെ ഉപരിതലത്തിൽ ‘g’ -യുടെ ഏകദേശ മൂല്യം 9.8 m/s² ആണ്.\nii. ഭൂമധ്യരേഖയിൽ നിന്ന് ധ്രുവങ്ങളിലേക്ക് പോകുന്തോറും ‘g’ -യുടെ മൂല്യം കുറയുന്നു.\niii. ഭൂമിയുടെ ഉപരിതലത്തിൽ നിന്നും താഴേക്ക് (ഉള്ളിലേക്ക്) പോകുന്തോറും ‘g’ -യുടെ മൂല്യം കുറയുന്നു.\niv. ഭൂകേന്ദ്രത്തിൽ ‘g’ -യുടെ മൂല്യം പൂജ്യം ആണ്.\nമുകളിൽ കൊടുത്ത പ്രസ്താവനകളിൽ ശരിയായത് ഏവ ?"
+    },
+    "49": {
+      "question": "H₃PO₄ (ഫോസ്ഫോറിക് ആസിഡ്) ന്റെ ബേസികത"
+    },
+    "51": {
+      "options": [
+        "ക്രിസ്പർ ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യ",
+        "മെറ്റൽ–ഓർഗാനിക് ഫ്രെയിംവർക്സ്",
+        "ലിഥിയം–അയൺ ബാറ്ററികൾ",
+        "ഗ്രീൻ ഫ്ലൂറസെന്റ് പ്രോട്ടീൻ"
+      ]
+    },
+    "52": {
+      "question": "കേരള കലാമണ്ഡലത്തെ സംബന്ധിച്ച് ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെ ?\ni. 2007 മുതലാണ് കല്പിത സർവ്വകലാശാലയായത്.\nii. 1975 -ൽ ഒരു ഗ്രാന്റ്–ഇൻ–എയ്ഡ് വിദ്യാഭ്യാസ സ്ഥാപനമായി.\niii. 1930 -ൽ സ്ഥാപിതമായി."
+    },
+    "56": {
+      "question": "“നമിക്കിലുയരാം, നടുകിൽത്തിന്നാം, നൽകുകിൽ നേടീടാം;\nനമുക്കു നാമേ പണിവതുനാകം നരകവുമതുപോലെ.”\nഏതു കവിതയിലെ വരികളാണിത് ?"
+    },
+    "58": {
+      "question": "72-ാമത് ദേശീയ ചലച്ചിത്ര അവാർഡുമായി ബന്ധപ്പെട്ട് ശരിയല്ലാത്ത പ്രസ്താവന ഏത് ?"
+    },
+    "60": {
+      "question": "ഒരു പ്രോഗ്രാം താഴെപ്പറയുന്ന നിർദ്ദേശങ്ങൾ നടപ്പിലാക്കുന്നു.\nINPUT N\nIF N > 0 GOTO L1\nPRINT “NEGATIVE”\nSTOP\nL1:\nIF N < 100 GOTO L2\nPRINT “LARGE”\nSTOP\nL2:\nPRINT “SMALL POSITIVE”\nSTOP\nN -ന്റെ ഇൻപുട്ട് മൂല്യം 120 ആണെങ്കിൽ, താഴെപ്പറയുന്നവയിൽ ഏത് പ്രസ്താവനയാണ് ശരി ?"
+    },
+    "61": {
+      "question": "സൈബർ ആക്രമണങ്ങളെ അവയുടെ സവിശേഷതകളുമായി പൊരുത്തപ്പെടുത്തുക.\n1. ഫിഷിംഗ് – a. നെറ്റ്‌വർക്ക് പാക്കറ്റുകൾ പിടിച്ചെടുക്കൽ\n2. സ്പൂഫിംഗ് – b. വ്യാജ ഇമെയിലുകളോ വെബ്സൈറ്റുകളോ\n3. സ്നിഫിംഗ് – c. രഹസ്യ വിവരങ്ങൾ നേരിട്ട് നിരീക്ഷിക്കൽ\n4. ഷോൾഡർ സർഫിംഗ് – d. വിശ്വസനീയമായ വ്യക്തി/സ്ഥാപനം എന്ന വ്യാജേന പ്രത്യക്ഷപ്പെടൽ\nശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക."
+    },
+    "71": {
+      "question": "5³ˣ⁻¹ ÷ 25 = 125 ആണെങ്കിൽ ‘x’ ന്റെ വില എത്ര ?"
+    },
+    "72": {
+      "question": "11³ + 12³ + 13³ + .... + 25³ ന്റെ തുക കാണുക."
+    },
+    "77": {
+      "options": [
+        "തെക്ക്–പടിഞ്ഞാറ്, 5 km",
+        "വടക്ക്–കിഴക്ക്, 5 km",
+        "തെക്ക്–കിഴക്ക്, 5 km",
+        "വടക്ക്–പടിഞ്ഞാറ്, 5 km"
+      ]
+    },
+    "78": {
+      "question": "21 സെന്റീമീറ്റർ നീളവും 8 സെന്റീമീറ്റർ പുറം വ്യാസവുമുള്ള ഒരു പൊള്ളയായ ഇരുമ്പ് പൈപ്പ് ഉണ്ട്. പൈപ്പിന്റെ കനം 1 സെന്റീമീറ്ററും, 1 ഘന സെന്റീമീറ്റർ (cm³) ഇരുമ്പിന്റെ ഭാരം 8 ഗ്രാമും ആണെങ്കിൽ പൈപ്പിന്റെ ആകെ ഭാരം എത്രയാണ് ?"
+    }
+  },
+  "factCheck": {
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "NOAA declared an El Niño in 2026; the El Niño before it was the 2023–24 event (ENSO-neutral from mid-2024, La Niña in late 2024–early 2025 and late 2025–early 2026).",
+      "sources": [
+        "https://www.metoffice.gov.uk/blog/2026/el-nino-declared-for-2026-as-pacific-warms",
+        "https://wmo.int/media/news/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
+      ]
+    },
+    "25": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Cockroach Janta Party (CJP) is a satirical, youth-led online movement founded by Abhijeet Dipke in May 2026; it is not a registered party.",
+      "sources": [
+        "https://www.deccanherald.com/india/voice-of-the-unemployed-whos-behind-the-cockroach-janata-party-with-1-lakh-members-in-3-days-4008230",
+        "https://www.khaleejtimes.com/world/asia/cockroach-janta-party-abhijeet-dipke-gen-z-indian-youths-sarcastic-response-to-lawmakers-remark"
+      ]
+    },
+    "30": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Kerala's pilot community-owned battery energy storage system (C-BESS) was unveiled in Perinjanam panchayat, Thrissur, in February 2026, described as India's first panchayat-level BESS.",
+      "sources": [
+        "https://theprint.in/india/kerala-unveils-pilot-community-owned-battery-storage-system-in-perinjanam/2865565",
+        "https://www.onmanorama.com/news/kerala/2026/08/20/this-kerala-panchayat-never-runs-out-of-power-set-to-be-1st-local-body-to-have-solar-storage-system.html"
+      ]
+    },
+    "42": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Mission Aagaman (18 July 2026) was the first orbital launch of Vikram-1, built by the Hyderabad start-up Skyroot Aerospace: India's first private orbital rocket launch.",
+      "sources": [
+        "https://dailypioneer.com/news/indias-private-space-era-takes-off-with-mission-aagaman",
+        "https://space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1"
+      ]
+    },
+    "51": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The 2025 Nobel Prize in Chemistry went to Kitagawa, Robson and Yaghi for the development of metal–organic frameworks.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
+        "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
+      ]
+    },
+    "57": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Slovenian referee Slavko Vinčić refereed the 2026 FIFA World Cup final (Spain v Argentina, 19 July 2026).",
+      "sources": [
+        "https://inside.fifa.com/news/slavko-vincic-world-cup-2026-final-referee-spain-argentina",
+        "https://www.ksat.com/sports/2026/07/17/slovenian-slavko-vincic-to-referee-world-cup-final-as-fifa-picks-a-european-for-argentina-spain-game/"
+      ]
+    },
+    "58": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "72nd National Film Awards (announced 18 July 2026, for 2024 films): Best Feature Film Article 370; Best Malayalam Film Feminichi Fathima. The feature film jury was chaired by Jayaraj; Aseem Sinha chaired the non-feature jury, so statement C is the wrong one.",
+      "sources": [
+        "https://ddnews.gov.in/en/72nd-national-film-awards-key-highlights/",
+        "https://www.onmanorama.com/entertainment/entertainment-news/2026/07/18/kerala-shines-at-72nd-national-film-awards-vaikom-vijayalakshmi-best-female-playback-singer-feminichi-fathima-best-malayalam-film-full-list-of-winners.html"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "geography",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "current-affairs",
+    "13": "economics",
+    "14": "geography",
+    "15": "geography",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "current-affairs",
+    "27": "kerala-governance",
+    "29": "biology-health",
+    "30": "current-affairs",
+    "31": "kerala-governance",
+    "32": "kerala-governance",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "biology-health",
+    "41": "biology-health",
+    "42": "current-affairs",
+    "43": "physics",
+    "44": "physics",
+    "45": "physics",
+    "46": "physics",
+    "47": "chemistry",
+    "48": "chemistry",
+    "49": "chemistry",
+    "50": "chemistry",
+    "51": "current-affairs",
+    "52": "arts-culture",
+    "53": "arts-culture",
+    "54": "arts-culture",
+    "55": "arts-culture",
+    "56": "arts-culture",
+    "57": "current-affairs",
+    "58": "current-affairs",
+    "59": "computer",
+    "60": "computer",
+    "61": "computer",
+    "62": "computer",
+    "63": "computer",
+    "64": "important-acts",
+    "65": "important-acts",
+    "66": "important-acts",
+    "67": "important-acts",
+    "68": "important-acts",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "74": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "78": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam"
+  },
+  "joins": [
+    "എന്നി|വയെ",
+    "യോജി|പ്പിച്ച്",
+    "കണ്ടുപി|ടിത്തത്തിന്റെ",
+    "ആയി|രിക്കും"
+  ]
+}

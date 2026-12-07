@@ -1,0 +1,71 @@
+// One entry per exam that has a question bank. An exam is clickable on the home page
+// only when it is listed here AND marked "live" in exams.js.
+import * as ldcTopics from "./ldc/topics";
+import { papers as ldcPapers } from "./ldc/questions";
+import * as lgsTopics from "./lgs/topics";
+import { papers as lgsPapers } from "./lgs/questions";
+import * as tenthTopics from "./tenth/topics";
+import { papers as tenthPapers } from "./tenth/questions";
+import * as vfaTopics from "./vfa/topics";
+import { papers as vfaPapers } from "./vfa/questions";
+import * as bfoTopics from "./bfo/topics";
+import { papers as bfoPapers } from "./bfo/questions";
+import * as firemanTopics from "./fireman/topics";
+import { papers as firemanPapers } from "./fireman/questions";
+
+export const banks = {
+  ldc: {
+    id: "ldc",
+    name: "LD Clerk",
+    short: "LDC",
+    syllabusRef: ldcTopics.SYLLABUS_REF,
+    topicGroups: ldcTopics.topicGroups,
+    topics: ldcTopics.topics,
+    papers: ldcPapers,
+  },
+  lgs: {
+    id: "lgs",
+    name: "Last Grade Servants",
+    short: "LGS",
+    syllabusRef: lgsTopics.SYLLABUS_REF,
+    topicGroups: lgsTopics.topicGroups,
+    topics: lgsTopics.topics,
+    papers: lgsPapers,
+  },
+  "10th-prelims": {
+    id: "10th-prelims",
+    name: "10th Level Preliminary Exam",
+    short: "10th Level",
+    syllabusRef: tenthTopics.SYLLABUS_REF,
+    topicGroups: tenthTopics.topicGroups,
+    topics: tenthTopics.topics,
+    papers: tenthPapers,
+  },
+  vfa: {
+    id: "vfa",
+    name: "Village Field Assistant",
+    short: "VFA",
+    syllabusRef: vfaTopics.SYLLABUS_REF,
+    topicGroups: vfaTopics.topicGroups,
+    topics: vfaTopics.topics,
+    papers: vfaPapers,
+  },
+  bfo: {
+    id: "bfo",
+    name: "Beat Forest Officer",
+    short: "BFO",
+    syllabusRef: bfoTopics.SYLLABUS_REF,
+    topicGroups: bfoTopics.topicGroups,
+    topics: bfoTopics.topics,
+    papers: bfoPapers,
+  },
+  fireman: {
+    id: "fireman",
+    name: "Firefighter (Fireman)",
+    short: "Fireman",
+    syllabusRef: firemanTopics.SYLLABUS_REF,
+    topicGroups: firemanTopics.topicGroups,
+    topics: firemanTopics.topics,
+    papers: firemanPapers,
+  },
+};

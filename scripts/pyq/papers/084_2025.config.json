@@ -1,0 +1,205 @@
+{
+  "title": "Woman Fire and Rescue Officer (Trainee), Fireman Grade II, 12 July 2025 (Question Code 084/2025)",
+  "idPrefix": "fro-2025-084",
+  "joins": [
+    "തന്നി|ട്ടുളളവയിൽ",
+    "ഒഴിവാക്കി|യിരിക്കുന്നു",
+    "മാതാപിതാ|ക്കളിൽ",
+    "അവശി|ഷ്ടാധികാരങ്ങളിൽപ്പെടുന്നത്.",
+    "ക്യാപ്റ്റനായി|രുന്ന",
+    "പ്രവർത്തിപ്പിക്കുന്ന|തിനുള്ള",
+    "ലഭിക്കുന്നതി|നായി",
+    "വിപരീ|താനുപാതത്തിലായിരിക്കും",
+    "വാതകരൂപത്തി|ലാകുന്ന"
+  ],
+  "replace": [
+    [
+      "⟨Á⟩",
+      "ത്ന"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Woman Fire & Rescue Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "341/2024, 471/2024, 477/2024",
+    "paperCode": "084/2025",
+    "date": "2025-07-12",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/84-25-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_woman_fire_and_rescue_officer_traine_malayala.pdf"
+  },
+  "exclude": {},
+  "fixes": {
+    "52": {
+      "question": "(16)² × (3²)⁴ ÷ [9³ × (4²)³] = ?",
+      "options": [
+        "9/16",
+        "16/9",
+        "5/4",
+        "4/5"
+      ]
+    },
+    "55": {
+      "question": "x − 1/x = 2 ആയാൽ x² + 1/x² = ?"
+    },
+    "81": {
+      "options": [
+        "ആശ്ചാദനം",
+        "ആച്ഛാദനം",
+        "അശ്ചാദനം",
+        "ആഛാദനം"
+      ]
+    },
+    "93": {
+      "question": "The word ‘DEPOSITION’ in legal context means\nIdentify the option which is closest in meaning to the word."
+    },
+    "96": {
+      "question": "One word substitute for ‘the killing of women and girls because of their gender’."
+    },
+    "99": {
+      "question": "Their discussion always ended in ‘disagreement’.\nPick out the antonym for the word in quotes."
+    },
+    "100": {
+      "question": "Even though I was a beginner in this field, there had been my friend to show me the ropes.\nIdentify the meaning of the idiom ‘to show me the ropes’."
+    }
+  },
+  "factCheck": {
+    "6": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Sweden became NATO's 32nd and newest member on 7 March 2024, after Finland (4 April 2023).",
+      "sources": [
+        "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+      ]
+    },
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "The Chenab rail bridge (Reasi district, between Bakkal and Kauri, on the Udhampur–Srinagar–Baramulla rail link) is 359 m high, the world's highest railway bridge, and 1,315 m long; Konkan Railway executed the project. It was inaugurated on 6 June 2025.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge",
+        "https://www.businesstoday.in/india/story/higher-than-the-eiffel-tower-built-at-rs-1486-crore-cost-worlds-highest-railway-bridge-over-chenab-inaugurated-479310-2025-06-06"
+      ]
+    },
+    "41": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "ISRO's SpaDeX (Space Docking Experiment) put two ~220 kg spacecraft into low Earth orbit on PSLV-C60 (30 December 2024) to demonstrate rendezvous, docking and undocking; docking succeeded on 16 January 2025.",
+      "sources": [
+        "https://www.isro.gov.in/ISRO_EN/mission_SpaDeX.html",
+        "https://www.space.com/space-exploration/launches-spacecraft/india-spadex-space-docking-satellites-launch"
+      ]
+    },
+    "47": {
+      "status": "verified",
+      "checkedOn": "2026-12-07",
+      "note": "Gayatri Chakravorty Spivak was named the 2025 Holberg Prize laureate on 13 March 2025.",
+      "sources": [
+        "https://news.columbia.edu/node/7922",
+        "https://scroll.in/latest/1080336/scroll_in"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "current-affairs",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "current-affairs",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "kerala-governance",
+    "27": "kerala-governance",
+    "28": "kerala-governance",
+    "29": "constitution",
+    "30": "kerala-governance",
+    "31": "kerala-governance",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "geography",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "current-affairs",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "46": "arts-culture",
+    "47": "current-affairs",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "fire",
+    "62": "fire",
+    "63": "fire",
+    "64": "fire",
+    "65": "fire",
+    "66": "fire",
+    "67": "fire",
+    "68": "fire",
+    "69": "fire",
+    "70": "first-aid",
+    "71": "first-aid",
+    "72": "first-aid",
+    "73": "first-aid",
+    "74": "first-aid",
+    "75": "first-aid",
+    "76": "first-aid",
+    "77": "first-aid",
+    "78": "first-aid",
+    "79": "it-act",
+    "80": "it-act",
+    "81": "malayalam",
+    "82": "malayalam",
+    "83": "malayalam",
+    "84": "malayalam",
+    "85": "malayalam",
+    "86": "malayalam",
+    "87": "malayalam",
+    "88": "malayalam",
+    "89": "malayalam",
+    "90": "malayalam",
+    "91": "english",
+    "92": "english",
+    "93": "english",
+    "94": "english",
+    "95": "english",
+    "96": "english",
+    "97": "english",
+    "98": "english",
+    "99": "english",
+    "100": "english"
+  }
+}

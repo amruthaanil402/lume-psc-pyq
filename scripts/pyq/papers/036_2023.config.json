@@ -1,0 +1,56 @@
+{
+  "title": "Cobbler / Village Field Assistant etc. – SSLC Level Main Examination 2022, 11 May 2023 (Question Code 036/2023)",
+  "idPrefix": "vfa-2023-036",
+  "source": {
+    "type": "pyq",
+    "exam": "Village Field Assistant",
+    "paperCode": "036/2023",
+    "date": "2023-05-11",
+    "districts": [],
+    "booklet": "A",
+    "keyType": "final",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-05/qp_36_23_m.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-07/036_2023_m.pdf"
+  },
+  "exclude": {
+    "10": "keyed answer does not fit the question",
+    "19": "current affairs from 2022",
+    "21": "current affairs",
+    "22": "current affairs from 2022",
+    "33": "current affairs from 2022",
+    "41": "current affairs from 2022",
+    "50": "outside the LDC syllabus",
+    "67": "layout not readable",
+    "69": "outdated (asks for the current chairperson)",
+    "76": "square-root sign not readable",
+    "95": "option not readable"
+  },
+  "fixes": {
+    "16": { "question": "ലിസ്റ്റ് 1-ലെ സാമ്പത്തിക പ്രവർത്തനങ്ങൾ ലിസ്റ്റ് 2-ലെ ഏതു വിഭാഗത്തിൽ ഉൾപ്പെടുന്നു ? ശരി ഉത്തരം എഴുതുക.\nലിസ്റ്റ് 1: i) ഗതാഗതം ii) മത്സ്യബന്ധനം iii) നിർമ്മാണം\nലിസ്റ്റ് 2: a) പ്രാഥമിക മേഖല b) ദ്വിതീയ മേഖല c) തൃതീയ മേഖല" },
+    "29": { "options": ["ഗവർണർ", "ചീഫ് സെക്രട്ടറി", "മുഖ്യമന്ത്രി", "പ്രതിപക്ഷ നേതാവ്"] },
+    "37": { "options": ["നവംബർ 14", "നവംബർ 16", "ആഗസ്റ്റ് 14", "ആഗസ്റ്റ് 16"] },
+    "47": { "question": "ലിതിയം (Li) ആറ്റത്തിലെ മൗലിക കണങ്ങളുടെ എണ്ണം." },
+    "54": { "question": "ഋഗ്വേദവും വാല്മീകി രാമായണവും വിവർത്തനം ചെയ്ത മലയാള കവി ആര് ?" },
+    "55": { "question": "“കപടലോകത്തിലെന്നുടെ കാപട്യം\nസകലരും കാണുന്നതാണെൻ പരാജയം”\nആരുടെ വരികളാണിവ ?" },
+    "65": { "question": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായ പ്രസ്താവന/പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക.\ni) പുതുക്കിയ ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019 – 2020 ജൂലൈ 20 മുതൽ പ്രാബല്യത്തിൽ വന്നു.\nii) ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019-ൽ മധ്യസ്ഥത തർക്ക പരിഹാര സംവിധാനത്തെ (Mediation) കുറിച്ച് പ്രതിപാദിക്കുന്നുണ്ട്.\niii) ഇ-കൊമേഴ്സ് പ്ലാറ്റ്ഫോമുകൾ നടത്തുന്ന അന്യായമായ വ്യാപാരം തടയുന്നതിനുള്ള വ്യവസ്ഥകൾ ഈ നിയമത്തിന്റെ (ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019) പരിധിയിൽ വരില്ല." },
+    "78": { "options": ["2π", "4π", "2√2 π", "4√2 π"] },
+    "79": { "question": "(√2)ⁿ = 1024 ആയാൽ n = ________" },
+    "80": { "options": ["2/3 ലി.", "3/2 ലി.", "1/2 ലി.", "2 ലി."] }
+  },
+  "topics": {
+    "1": "history", "2": "history", "3": "history", "4": "history", "5": "history", "6": "history",
+    "7": "geography", "8": "geography", "9": "geography", "11": "geography", "12": "geography", "17": "geography", "56": "geography",
+    "13": "economics", "14": "economics", "15": "economics", "16": "economics", "18": "economics",
+    "20": "constitution", "23": "constitution", "24": "constitution", "25": "constitution", "26": "constitution", "31": "constitution", "70": "constitution",
+    "27": "kerala-governance", "28": "kerala-governance", "29": "kerala-governance", "30": "kerala-governance", "32": "kerala-governance", "59": "kerala-governance",
+    "34": "biology-health", "35": "biology-health", "36": "biology-health", "37": "biology-health", "38": "biology-health", "39": "biology-health", "40": "biology-health",
+    "42": "physics", "43": "physics", "44": "physics", "45": "physics", "46": "physics", "51": "physics",
+    "47": "chemistry", "48": "chemistry", "49": "chemistry",
+    "52": "arts-culture", "53": "arts-culture", "54": "arts-culture", "55": "arts-culture", "57": "arts-culture", "58": "arts-culture",
+    "60": "computer", "61": "computer", "62": "computer", "63": "computer",
+    "64": "important-acts", "65": "important-acts", "66": "important-acts", "68": "important-acts",
+    "71": "maths-reasoning", "73": "maths-reasoning", "75": "maths-reasoning", "77": "maths-reasoning", "78": "maths-reasoning", "79": "maths-reasoning", "80": "maths-reasoning",
+    "81": "english", "82": "english", "83": "english", "84": "english", "85": "english", "86": "english", "88": "english", "89": "english", "90": "english",
+    "91": "malayalam", "92": "malayalam", "93": "malayalam", "94": "malayalam", "96": "malayalam", "97": "malayalam", "98": "malayalam", "99": "malayalam", "100": "malayalam"
+  }
+}
