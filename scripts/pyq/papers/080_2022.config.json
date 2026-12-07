@@ -1,0 +1,178 @@
+{
+  "title": "Common Preliminary Examination 2022 (Plus Two Level) Stage I, 6 August 2022 (Question Code 080/2022)",
+  "idPrefix": "p12-2022-080",
+  "replace": [
+    [
+      "ഞ്ജായ",
+      "ഞായ"
+    ],
+    [
+      "ലോകസഭയ]Sലക്കും",
+      "ലോകസഭയിലേക്കും"
+    ],
+    [
+      "7---ാം",
+      "7-ാം"
+    ],
+    [
+      "ഗാനരചയി താവുമാണ്",
+      "ഗാനരചയിതാവുമാണ്"
+    ]
+  ],
+  "joins": [
+    "പ്രമാണ|ങ്ങളാണെന്ന്",
+    "ഹൈക്കോടതി|കൾക്ക്",
+    "സാമ്പത്തി|കമായി",
+    "പദ്ധതി|യുടെ",
+    "കൃതി|യുടെ",
+    "നീലച്ചായ|മാണ്",
+    "വേഗത|യിലും",
+    "മുൻപായി|രുന്നെങ്കിൽ"
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "12th Prelims",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "Plus Two Level Common Preliminary Exam 2022, Stage I",
+    "paperCode": "080/2022",
+    "date": "2022-08-06",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-08/qp__cpe_plus2__stagei__mal.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-09/080_2022_m.pdf"
+  },
+  "exclude": {
+    "30": "current affairs from a paper older than 2024",
+    "33": "deleted by the PSC in the final key",
+    "42": "current affairs from a paper older than 2024",
+    "46": "current affairs from a paper older than 2024",
+    "47": "current affairs from a paper older than 2024",
+    "48": "current affairs from a paper older than 2024",
+    "49": "current affairs from a paper older than 2024",
+    "50": "current affairs from a paper older than 2024",
+    "97": "deleted by the PSC in the final key"
+  },
+  "fixes": {
+    "31": {
+      "question": "212°F (ഡിഗ്രി ഫാരൻഹൈറ്റ്) കെൽവിൻ സ്കെയിലിൽ എത്രയായിരിക്കും ?"
+    },
+    "52": {
+      "question": "(6/11 × 6/11 − 5/11 × 5/11) ÷ (6/11 − 5/11) = ?",
+      "options": [
+        "1",
+        "0",
+        "11",
+        "1/11"
+      ]
+    },
+    "58": {
+      "question": "(−1)¹⁵⁰ × √625 = ?"
+    },
+    "61": {
+      "options": [
+        "5/3 മണിക്കൂർ",
+        "15/8 മണിക്കൂർ",
+        "8/15 മണിക്കൂർ",
+        "2 മണിക്കൂർ"
+      ]
+    },
+    "100": {
+      "question": "താഴെ തന്നിട്ടുള്ളവയിൽ ചിഹ്നങ്ങൾ ശരിയായി ചേർത്ത വാക്യം ഏത് ?",
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "geography",
+    "2": "history",
+    "3": "history",
+    "4": "geography",
+    "5": "geography",
+    "6": "history",
+    "7": "history",
+    "8": "geography",
+    "9": "geography",
+    "10": "history",
+    "11": "civics",
+    "12": "civics",
+    "13": "civics",
+    "14": "history",
+    "15": "civics",
+    "16": "constitution",
+    "17": "constitution",
+    "18": "constitution",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "economics",
+    "22": "economics",
+    "23": "economics",
+    "24": "economics",
+    "25": "economics",
+    "26": "geography",
+    "27": "biology-health",
+    "28": "civics",
+    "29": "biology-health",
+    "31": "physical-science",
+    "32": "physical-science",
+    "34": "physical-science",
+    "35": "physical-science",
+    "36": "computer",
+    "37": "computer",
+    "38": "computer",
+    "39": "computer",
+    "40": "computer",
+    "41": "arts-culture",
+    "43": "arts-culture",
+    "44": "arts-culture",
+    "45": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

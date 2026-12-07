@@ -12,6 +12,8 @@ import * as bfoTopics from "./bfo/topics";
 import { papers as bfoPapers } from "./bfo/questions";
 import * as firemanTopics from "./fireman/topics";
 import { papers as firemanPapers } from "./fireman/questions";
+import * as twelfthTopics from "./twelfth/topics";
+import { papers as twelfthPapers } from "./twelfth/questions";
 
 export const banks = {
   ldc: {
@@ -67,5 +69,14 @@ export const banks = {
     topicGroups: firemanTopics.topicGroups,
     topics: firemanTopics.topics,
     papers: firemanPapers,
+  },
+  "12th-prelims": {
+    id: "12th-prelims",
+    name: "12th Level Preliminary Exam",
+    short: "12th Prelims",
+    syllabusRef: twelfthTopics.SYLLABUS_REF,
+    topicGroups: twelfthTopics.topicGroups,
+    topics: twelfthTopics.topics,
+    papers: twelfthPapers,
   },
 };

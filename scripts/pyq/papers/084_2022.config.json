@@ -1,0 +1,192 @@
+{
+  "title": "Common Preliminary Examination 2022 (Plus Two Level) Stage II, 27 August 2022 (Question Code 084/2022)",
+  "idPrefix": "p12-2022-084",
+  "replace": [
+    [
+      "ഞ്ജായ",
+      "ഞായ"
+    ],
+    [
+      "y്",
+      "ങ്"
+    ],
+    [
+      "⟨¸⟩ി",
+      "ഡി"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "12th Prelims",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "Plus Two Level Common Preliminary Exam 2022, Stage II",
+    "paperCode": "084/2022",
+    "date": "2022-08-27",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-08/084_2022_m_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-09/084_2022_m.pdf"
+  },
+  "exclude": {
+    "14": "answer disputed (the campaign ends 48 hours before the poll closes; the key gives 36 hours before it opens)",
+    "25": "deleted by the PSC in the final key",
+    "41": "current affairs from a paper older than 2024",
+    "42": "current affairs from a paper older than 2024",
+    "43": "current affairs from a paper older than 2024",
+    "44": "current affairs from a paper older than 2024",
+    "45": "current affairs from a paper older than 2024",
+    "82": "needs the underlined word",
+    "83": "needs the underlined word",
+    "84": "needs the underlined word",
+    "85": "deleted by the PSC in the final key"
+  },
+  "fixes": {
+    "13": {
+      "question": "ഇ‑ഗവേണൻസ് എന്നതുകൊണ്ട് ഉദ്ദേശിക്കുന്നതെന്ത്?"
+    },
+    "28": {
+      "question": "DDT പോലുള്ള കീടനാശിനികൾ സൃഷ്ടിക്കുന്ന പാരിസ്ഥിതിക‑ആരോഗ്യ പ്രശ്നങ്ങൾ പ്രതിപാദിക്കുന്ന സൈലന്റ് സ്പ്രിംഗ് എന്ന പുസ്തകം എഴുതിയത് :"
+    },
+    "30": {
+      "question": "ഇൻ‑സിറ്റു കൺസർവേഷൻ രീതിയിൽ ഉൾപ്പെടാത്തതേത്?"
+    },
+    "49": {
+      "question": "i. ചെറുകഥ - ഇന്നലെ ഇന്ന്\nii. പാശ്ചാത്യ സാഹിത്യദർശനം\niii. മനുഷ്യാ നീ മണ്ണാകുന്നു\niv. കൊടുങ്കാറ്റും കൊച്ചുവള്ളവും\nഇവയിൽ എം. അച്യുതന്റെ കൃതികൾ ഏവ?"
+    },
+    "53": {
+      "question": "(−1)¹²¹ × √576 = ?"
+    },
+    "65": {
+      "question": "(5/9 × 5/9 − 4/9 × 4/9) ÷ (5/9 − 4/9) = ?",
+      "options": [
+        "1",
+        "0",
+        "9",
+        "1/9"
+      ]
+    },
+    "66": {
+      "question": "മൂന്നു സഹോദരന്മാരുടെ വയസ്സുകൾ 3 : 5 : 7 എന്ന അംശബന്ധത്തിലാണ്. അവരുടെ ആകെ പ്രായം 90 ആണെങ്കിൽ ഇളയ സഹോദരന്റെ പ്രായം എത്ര?"
+    },
+    "68": {
+      "question": "(3 + 7) × 6 − 4 × (4 + 6) = ?"
+    },
+    "70": {
+      "question": "U, V യുടെ സഹോദരനാണ്. W, U ന്റെ സഹോദരിയാണ്. X, W ന്റെ പുത്രനാണ്. X ന്, V യോടുള്ള ബന്ധം എന്താണ്?",
+      "options": [
+        "പുത്രൻ",
+        "സഹോദരൻ",
+        "സഹോദരി",
+        "അനന്തരവൻ"
+      ]
+    },
+    "98": {
+      "options": [
+        "ഋതുക്കൾ",
+        "മനുഷ്യർ",
+        "വൈദ്യർ",
+        "ഭൃത്യർ"
+      ]
+    },
+    "100": {
+      "options": [
+        "I, II, III",
+        "III, IV",
+        "III, IV, I",
+        "II, IV"
+      ]
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "history",
+    "2": "geography",
+    "3": "arts-culture",
+    "4": "history",
+    "5": "geography",
+    "6": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "history",
+    "11": "civics",
+    "12": "civics",
+    "13": "civics",
+    "15": "civics",
+    "16": "constitution",
+    "17": "constitution",
+    "18": "constitution",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "economics",
+    "22": "economics",
+    "23": "economics",
+    "24": "economics",
+    "26": "biology-health",
+    "27": "biology-health",
+    "28": "biology-health",
+    "29": "biology-health",
+    "30": "biology-health",
+    "31": "physical-science",
+    "32": "physical-science",
+    "33": "physical-science",
+    "34": "physical-science",
+    "35": "physical-science",
+    "36": "computer",
+    "37": "computer",
+    "38": "computer",
+    "39": "computer",
+    "40": "computer",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}
