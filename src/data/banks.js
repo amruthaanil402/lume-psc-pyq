@@ -16,6 +16,8 @@ import * as twelfthTopics from "./twelfth/topics";
 import { papers as twelfthPapers } from "./twelfth/questions";
 import * as cpoTopics from "./cpo/topics";
 import { papers as cpoPapers } from "./cpo/questions";
+import * as ceoTopics from "./ceo/topics";
+import { papers as ceoPapers } from "./ceo/questions";
 
 export const banks = {
   ldc: {
@@ -89,5 +91,14 @@ export const banks = {
     topicGroups: cpoTopics.topicGroups,
     topics: cpoTopics.topics,
     papers: cpoPapers,
+  },
+  ceo: {
+    id: "ceo",
+    name: "Civil Excise Officer",
+    short: "CEO",
+    syllabusRef: ceoTopics.SYLLABUS_REF,
+    topicGroups: ceoTopics.topicGroups,
+    topics: ceoTopics.topics,
+    papers: ceoPapers,
   },
 };

@@ -1,0 +1,163 @@
+{
+  "title": "Women Civil Excise Officer (Trainee), 7 Feb 2026 (Question Code 011/2026)",
+  "idPrefix": "ceo-2026-011",
+  "source": {
+    "type": "pyq",
+    "exam": "Women Civil Excise Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "502/2023",
+    "paperCode": "011/2026",
+    "date": "2026-02-07",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-02/11-26-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-02/final_answer_key___malayalam_.pdf"
+  },
+  "exclude": {
+    "6": "could not be fact-checked as worded (statement about foreign chief guests at the 2025 Independence Day)",
+    "12": "could not be fact-checked (reports on the 2025 Global Hunger Index name Burundi and Yemen as the worst-ranked countries)",
+    "18": "outdated (asks for a current office-holder)",
+    "27": "outside the syllabus (US party symbols)",
+    "30": "could not be verified (the state youth arts and sports festival for ages 15–35 is Keralolsavam)",
+    "45": "wrong date in the question (Mission Sudarshan Chakra was announced in 2025, not 2005)",
+    "54": "exponent notation not readable as text",
+    "55": "needs the figure"
+  },
+  "fixes": {
+    "43": {
+      "options": [
+        "1.0 × 10⁻³ M",
+        "1.0 × 10⁻⁷ M",
+        "1.0 × 10³ M",
+        "1.0 × 10⁷ M"
+      ]
+    },
+    "44": {
+      "question": "താഴെ കൊടുത്തിരിക്കുന്ന ജോഡികളിൽ സമഇലക്ട്രോണിക വർഗങ്ങൾ ആയത് ഏതൊക്കെയാണ് ?\ni. Na⁺, K⁺\nii. Na⁺, F⁻\niii. O²⁻, Mg²⁺\niv. Ca²⁺, Al³⁺"
+    },
+    "52": {
+      "question": "ഒരു ചതുരത്തിന്റെ വിസ്തീർണ്ണം 100 cm² ആണ്. അതിന്റെ ഡയഗണലിൽ വരച്ചിരിക്കുന്ന വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്രയാണ് ?",
+      "options": [
+        "25π cm²",
+        "30π cm²",
+        "50π cm²",
+        "ഇവയൊന്നുമല്ല"
+      ]
+    },
+    "53": {
+      "options": [
+        "7/2",
+        "3/2",
+        "9/2",
+        "5/2"
+      ]
+    }
+  },
+  "factCheck": {
+    "47": {
+      "status": "verified",
+      "checkedOn": "2026-12-08",
+      "note": "India won its first Women's ODI World Cup on 2 Nov 2025, beating South Africa by 52 runs in Navi Mumbai, under captain Harmanpreet Kaur.",
+      "sources": [
+        "https://www.bcci.tv/articles/2025/news/55556283/history-made-magnificent-india-lift-maiden-icc-women-s-cricket-world-cup",
+        "https://www.aljazeera.com/sports/2025/11/2/indias-women-defeat-south-africa-to-seal-first-cricket-world-cup"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "28": "kerala-governance",
+    "29": "kerala-governance",
+    "31": "kerala-governance",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "physics",
+    "42": "chemistry",
+    "43": "chemistry",
+    "44": "chemistry",
+    "46": "arts-culture",
+    "47": "current-affairs",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "abkari",
+    "82": "anti-alcoholism",
+    "83": "abkari",
+    "84": "ndps",
+    "85": "ndps",
+    "86": "distillery",
+    "87": "distillery",
+    "88": "distillery",
+    "89": "abkari",
+    "90": "foreign-liquor",
+    "91": "foreign-liquor",
+    "92": "foreign-liquor",
+    "93": "cotpa",
+    "94": "cotpa",
+    "95": "cotpa",
+    "96": "anti-alcoholism",
+    "97": "anti-alcoholism",
+    "98": "anti-alcoholism",
+    "99": "it-act",
+    "100": "it-act"
+  }
+}

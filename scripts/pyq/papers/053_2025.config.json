@@ -1,0 +1,182 @@
+{
+  "title": "Civil Excise Officer (Trainee) / Women Civil Excise Officer, 17 May 2025 (Question Code 053/2025)",
+  "idPrefix": "ceo-2025-053",
+  "source": {
+    "type": "pyq",
+    "exam": "Civil Excise Officer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "092/2024, 455/2024, 515/2023, 557–561/2024 etc.",
+    "paperCode": "053/2025",
+    "date": "2025-05-17",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/53-25-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/final_answer_keycivil_excise_officer_malayalam-1.pdf"
+  },
+  "exclude": {
+    "6": "outdated (asks for a current office-holder)",
+    "27": "outdated (asks for a current office-holder)",
+    "90": "asks for the current licence fee, which changes by government order"
+  },
+  "fixes": {
+    "36": {
+      "question": "ഒരു നിശ്ചിത അളവിൽ CO₂ പോലുള്ള ഹരിതഗൃഹ വാതകങ്ങൾ പുറന്തള്ളാൻ അനുവദിക്കുന്ന ഒരു പെർമിറ്റാണ്"
+    },
+    "43": {
+      "question": "[Cu(NH₃)₆]Cl₃ എന്ന കോർഡിനേഷൻ സംയുക്തത്തിലെ കോപ്പറിന്റെ ഓക്സീകരണാവസ്ഥ എത്ര ?"
+    },
+    "44": {
+      "options": [
+        "H₂O",
+        "NH₃",
+        "CO₂",
+        "OH⁻"
+      ]
+    },
+    "51": {
+      "question": "(1 + 3 + 5 + ....... n പദങ്ങൾ) / (1 + 2 + 3 + ....... n പദങ്ങൾ) = 12/7 ആയാൽ n-ന്റെ വില എത്ര ?"
+    },
+    "53": {
+      "question": "(10ˣ × 4) / 5ˣ = 2⁸ ആയാൽ x-ന്റെ വില എത്ര ?"
+    },
+    "55": {
+      "question": "സാമാന്തരികം ABCD-ൽ AB, AD എന്നീ വശങ്ങളിലേക്കുള്ള ലംബങ്ങൾ യഥാക്രമം 5 cm, 20 cm ഉം ആണ്. സാമാന്തരികത്തിന്റെ വിസ്തീർണ്ണം 160 cm² ആയാൽ അതിന്റെ ചുറ്റളവ് എത്ര ?"
+    },
+    "69": {
+      "question": "Change into reported speech.\nHe said, “Will you listen to such an advice ?”"
+    },
+    "70": {
+      "question": "Expand “UPI”."
+    },
+    "81": {
+      "question": "അബ്കാരി നിയമ പ്രകാരം"
+    },
+    "91": {
+      "options": [
+        "35 UP",
+        "25 UP",
+        "30 UP",
+        "42 UP"
+      ]
+    }
+  },
+  "factCheck": {
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-08",
+      "note": "India won the ICC Champions Trophy in 2002 (shared), 2013 and 2025 (beat New Zealand in the 9 Mar 2025 final). Australia won it twice (2006, 2009), South Africa won the 1998 edition and New Zealand the 2000 edition, so statements 2 and 3 are wrong.",
+      "sources": [
+        "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final",
+        "https://www.skysports.com/cricket/news/12123/13324931/champions-trophy-2025-india-beat-new-zealand-by-four-wickets-in-tense-final-in-dubai"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-08",
+      "note": "Kirsty Coventry of Zimbabwe, a two-time Olympic swimming champion, was elected IOC President on 20 Mar 2025, the first woman and the first African in the post.",
+      "sources": [
+        "https://olympics.com/ioc/news/kirsty-coventry-elected-ioc-president-the-first-female-president-in-ioc-history",
+        "https://www.aljazeera.com/news/2025/3/20/kirsty-coventry-elected-as-first-woman-ioc-president"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "geography",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "constitution",
+    "26": "constitution",
+    "28": "economics",
+    "29": "kerala-governance",
+    "30": "kerala-governance",
+    "31": "kerala-governance",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "biology-health",
+    "35": "biology-health",
+    "36": "biology-health",
+    "37": "biology-health",
+    "38": "physics",
+    "39": "physics",
+    "40": "physics",
+    "41": "physics",
+    "42": "physics",
+    "43": "chemistry",
+    "44": "chemistry",
+    "45": "chemistry",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "history",
+    "49": "current-affairs",
+    "50": "current-affairs",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "abkari",
+    "82": "distillery",
+    "83": "ndps",
+    "84": "distillery",
+    "85": "ndps",
+    "86": "abkari",
+    "87": "abkari",
+    "88": "abkari",
+    "89": "distillery",
+    "91": "foreign-liquor",
+    "92": "foreign-liquor",
+    "93": "cotpa",
+    "94": "cotpa",
+    "95": "cotpa",
+    "96": "anti-alcoholism",
+    "97": "anti-alcoholism",
+    "98": "anti-alcoholism",
+    "99": "it-act",
+    "100": "it-act"
+  }
+}
