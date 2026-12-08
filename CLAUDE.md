@@ -1,13 +1,13 @@
 # CLAUDE.md — LUME Learning
 
-> **Status (2026-12-08):** Plan approved with changes. Phase 1 is built: home (hero + Kerala PSC exam list), topic picker and the practice quiz, shared by every exam with a bank (`src/data/banks.js`). **Live exams:** LDC (**491 PYQs**: 176 from two LDC papers, 315 LDC-syllabus questions from four other PSC exams) , LGS (**541 PYQs**: 326 from four 2024 LGS papers, 215 LGS-syllabus questions reused from the LDC bank) and the 10th Level Preliminary Exam (**900 PYQs**: 359 from four SSLC-level prelim papers, 2024–26, plus the whole LGS bank reused), Village Field Assistant (**771 PYQs**: 366 from four VFA papers, 2023–26, plus the rest of the LDC bank reused), Beat Forest Officer (**759 PYQs**: 374 from four BFO papers, 2023–26, plus 385 BFO-syllabus questions from the LDC bank), Firefighter (Fireman) (**1,412 PYQs**: 551 from six Fireman / Fire & Rescue Officer papers, 2022–25, plus 861 Fireman-syllabus questions from the LDC, VFA and BFO banks), the 12th Level Preliminary Exam (**1,542 PYQs**: 180 from two Plus Two level common prelim papers, 2022, plus 1,362 questions from the LDC, VFA, BFO and Fireman banks), Civil Police Officer (**1,576 PYQs**: 176 from two Police Constable papers, 2023 and 2026, plus 1,400 questions from the LDC, VFA, BFO, Fireman and 12th Prelims banks), Civil Excise Officer (**1,723 PYQs**: 182 from two Civil Excise Officer papers, 2025 and 2026, plus 1,541 questions from the LDC, VFA, BFO, Fireman, 12th Prelims and CPO banks), and LD Typist (**1,181 PYQs**: 277 from three LD Typist papers, 2023, plus 904 questions from the LDC, VFA, BFO, Fireman, 12th Prelims, CPO and CEO banks). Exams are being added one at a time, in `exams.js` order, each after the client approves the previous one; next is Village Extension Officer (the next 12th-level exam in `exams.js`), once the client approves LD Typist. More papers are needed (see §7).
+> **Status (2026-12-08):** Plan approved with changes. Phase 1 is built: home (hero + Kerala PSC exam list), topic picker and the practice quiz, shared by every exam with a bank (`src/data/banks.js`). **Live exams:** LDC (**491 PYQs**: 176 from two LDC papers, 315 LDC-syllabus questions from four other PSC exams) , LGS (**541 PYQs**: 326 from four 2024 LGS papers, 215 LGS-syllabus questions reused from the LDC bank) and the 10th Level Preliminary Exam (**900 PYQs**: 359 from four SSLC-level prelim papers, 2024–26, plus the whole LGS bank reused), Village Field Assistant (**771 PYQs**: 366 from four VFA papers, 2023–26, plus the rest of the LDC bank reused), Beat Forest Officer (**759 PYQs**: 374 from four BFO papers, 2023–26, plus 385 BFO-syllabus questions from the LDC bank), Firefighter (Fireman) (**1,412 PYQs**: 551 from six Fireman / Fire & Rescue Officer papers, 2022–25, plus 861 Fireman-syllabus questions from the LDC, VFA and BFO banks), the 12th Level Preliminary Exam (**1,542 PYQs**: 180 from two Plus Two level common prelim papers, 2022, plus 1,362 questions from the LDC, VFA, BFO and Fireman banks), Civil Police Officer (**1,576 PYQs**: 176 from two Police Constable papers, 2023 and 2026, plus 1,400 questions from the LDC, VFA, BFO, Fireman and 12th Prelims banks), Civil Excise Officer (**1,723 PYQs**: 182 from two Civil Excise Officer papers, 2025 and 2026, plus 1,541 questions from the LDC, VFA, BFO, Fireman, 12th Prelims and CPO banks), LD Typist (**1,181 PYQs**: 277 from three LD Typist papers, 2023, plus 904 questions from the LDC, VFA, BFO, Fireman, 12th Prelims, CPO and CEO banks), and Village Extension Officer (**2,002 PYQs**: 265 from three VEO papers, 2019 and 2021, plus 1,737 questions from the LDC, VFA, BFO, Fireman, CPO, CEO and LD Typist banks; topics follow the 2021 paper because the PSC has no published VEO syllabus). Exams are being added one at a time, in `exams.js` order, each after the client approves the previous one; next is the Degree Level Preliminary Exam (the first degree-level exam in `exams.js`), once the client approves VEO. More papers are needed (see §7).
 
 ## 1. Project overview
 
 **Client:** LUME Learning, an online learning platform
 **Product:** Practice for **PYQs (previous year questions)** of Kerala PSC exams
 **Audience:** Kerala PSC aspirants. Mostly students and working adults who study on their phones in short sessions.
-**Scope now:** **LD Clerk (LDC)**, **LGS**, the **10th Level Preliminary Exam**, **Village Field Assistant (VFA)**, **Beat Forest Officer (BFO)**, **Firefighter (Fireman)**, the **12th Level Preliminary Exam**, **Civil Police Officer (CPO)**, **Civil Excise Officer (CEO)** and **LD Typist** are live. Every other exam is listed as "Coming soon" and is not clickable.
+**Scope now:** **LD Clerk (LDC)**, **LGS**, the **10th Level Preliminary Exam**, **Village Field Assistant (VFA)**, **Beat Forest Officer (BFO)**, **Firefighter (Fireman)**, the **12th Level Preliminary Exam**, **Civil Police Officer (CPO)**, **Civil Excise Officer (CEO)**, **LD Typist** and **Village Extension Officer (VEO)** are live. Every other exam is listed as "Coming soon" and is not clickable.
 **Look:** Modern, minimal, calm. Lots of white space, brand blue with a yellow highlight, clear type. Motion is smooth and quiet.
 
 ### Brand
@@ -352,6 +352,27 @@ History 5 · Geography 5 · Economics 5 · Indian Constitution 5 · Kerala: Gove
   - In 004/2023 the converter garbles some letters, fixed per question: ഹ്ന comes out as ത്ര (Q93), ഝ as ഞ (Q87), ഞ as ഞ്ജ, and ഋ as ഊ.
   - Parse fixes: 004 Q2, Q61 and 148 Q53 are patched into `<code>.fixed.json` by the scratch `make_ldt_configs.mjs`, which also writes the configs.
   - PDF page number = printed page number in 004/2023.
+
+### Village Extension Officer, added 2026-12-08
+- Exam id `veo`; data in `src/data/veo/`. Kerala PSC calls the post **Village Extension Officer Gr II** (Rural Development).
+- **No official syllabus:** Kerala PSC has not published a detailed VEO syllabus (syllabus listing, 2021/2022 filters and site search checked 2026-12-08). With the client's approval the topics follow the layout of the 2021 VEO main exam (136/2021):
+  - Part I GK in the LDC sections (LDC topic ids, 50 questions), arithmetic 10, English 10, Malayalam 10, and Part V `rural-development` (Rural Development & Panchayati Raj) 20.
+  - Badges show how many questions each topic had in that paper (`marksNote`, e.g. "5 Qs in 2021 exam"), not official marks. Current Affairs says "Asked within GK".
+  - `banks.js` gives VEO a `syllabusNote`; `TopicSelect` shows it as the subtitle in place of the "official syllabus" line.
+- **Own papers: 265 PYQs**, booklet A, final keys, modules in `veo/pyq/`, badge "Village Extension Officer":
+  - `veo-2021-136.js`: VEO Gr II, SSLC Level Main Exam, 27 Dec 2021 (136/2021). 91 of 100.
+  - `veo-2019-071.js`: VEO Gr II, 14 Dec 2019 (071/2019). 87 of 100.
+  - `veo-2019-062.js`: VEO Gr II, 23 Nov 2019 (062/2019). 87 of 100.
+  - The 2019 papers have no rural-development section (maths 20, GK, English 20, Malayalam), so all 20 rural-development questions come from 136/2021.
+- **Reused: 1,737 questions** as kind `"other"` (`veo/questions.js`): the LDC bank (except its 127/2023, 244/2023 and 027/2024 builds), the VFA own papers (except 036/2023), and the BFO, Fireman, CPO, CEO and LD Typist own papers, keeping only questions whose topic is in the VEO list. The 12th Prelims papers are not reused (their `civics` and `physical-science` topics don't map onto the LDC ids one to one).
+- Current Affairs: 58, all reused and fact-checked. The 2019–21 papers' current affairs are left out (pre-2024).
+- Left out (listed in each module header): office-holders (NITI vice-chair, State CIC, RBI governor), a current award amount (071 Q68), pre-2024 current affairs, questions that need an underlined word, unreadable maths.
+- Not usable yet: 052/2019 (key only, no question paper found), 066/2019 (provisional key only). No VEO papers from 2022–26 were found on the PSC listing.
+- Pipeline notes:
+  - In 136/2021: ⟨†⟩ = പ്ല, ⟨‡⟩ = ബ്ല, ⟨ý⟩ = ബ്ദ, ⟨þ⟩ = സ്ല, ⟨œ⟩ = ്ധ (in `replace`), "ഇൻഡസ്രി്ടയൽ" = ഇൻഡസ്ട്രിയൽ, and ഞാ comes out as ഞ്ജാ.
+  - In 071/2019 ഝ comes out as ഞ (Q30 ഝാറിയ, fixed per question). 062 Q57's options were patched into `062_2019.fixed.json`.
+  - `build.mjs` also strips the 2019 page footer "62/2019-M A4".
+  - The scratch config generator is `make_veo_configs.mjs`.
 
 ### Getting the PDFs
 - keralapsc.gov.in returns 403 to plain scripted downloads. With the client's permission, fetch the PDFs through the web-fetch agent instead. Do not spoof browser headers.

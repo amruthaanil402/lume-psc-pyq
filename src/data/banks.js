@@ -20,6 +20,8 @@ import * as ceoTopics from "./ceo/topics";
 import { papers as ceoPapers } from "./ceo/questions";
 import * as typistTopics from "./typist/topics";
 import { papers as typistPapers } from "./typist/questions";
+import * as veoTopics from "./veo/topics";
+import { papers as veoPapers } from "./veo/questions";
 
 export const banks = {
   ldc: {
@@ -111,5 +113,15 @@ export const banks = {
     topicGroups: typistTopics.topicGroups,
     topics: typistTopics.topics,
     papers: typistPapers,
+  },
+  veo: {
+    id: "veo",
+    name: "Village Extension Officer",
+    short: "VEO",
+    syllabusRef: veoTopics.SYLLABUS_REF,
+    syllabusNote: veoTopics.SYLLABUS_NOTE,
+    topicGroups: veoTopics.topicGroups,
+    topics: veoTopics.topics,
+    papers: veoPapers,
   },
 };

@@ -16,6 +16,7 @@ const tidy = (s) =>
     .replace(/\s*SPACE FOR ROUGH WORK.*$/is, "")
     .replace(/\s*\d*\s*A?\s*\d{2,3}\/20\d\d\s*-\s*M\s*[AM]?\s*$/, "") // "036/2023-M A", "38/2023-M M"
     .replace(/\s*A\s*-\d+-\s*\d{2,3}\/\d{2}\s*[–-]\s*M\b/g, "") // page footer "A -4- 04/23 – M"
+    .replace(/\s*(?:\d{2,3}\/20\d\d-M\s*)+A\d{1,2}\s*$/, "") // page footer "62/2019-M A4"
     .replace(/\s*\d{2,3}\/\d{2}(?:-M)?\s*A\s*-\d+-.*$/s, "") // page footer "036/23-M A -4-" or "05/25 A -4-"
     .replace(/്്/g, "്")
     .replace(/yQ/g, "ങ്")

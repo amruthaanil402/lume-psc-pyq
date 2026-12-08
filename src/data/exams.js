@@ -23,7 +23,7 @@ export const examGroups = [
       { id: "cpo", name: "Civil Police Officer", ml: "സിവിൽ പോലീസ് ഓഫീസർ", status: "live" },
       { id: "ceo", name: "Civil Excise Officer", ml: "സിവിൽ എക്സൈസ് ഓഫീസർ", status: "live" },
       { id: "ld-typist", name: "LD Typist", ml: "എൽ.ഡി. ടൈപ്പിസ്റ്റ്", status: "live" },
-      { id: "veo", name: "Village Extension Officer (VEO)", ml: "വില്ലേജ് എക്സ്റ്റൻഷൻ ഓഫീസർ", status: "soon" },
+      { id: "veo", name: "Village Extension Officer (VEO)", ml: "വില്ലേജ് എക്സ്റ്റൻഷൻ ഓഫീസർ", status: "live" },
     ],
   },
   {
