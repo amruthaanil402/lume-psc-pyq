@@ -1,0 +1,191 @@
+{
+  "title": "LD Typist / Clerk Typist / Typist Clerk (NCC / Sainik Welfare and various), 19 Jan 2023 (Question Code 004/2023)",
+  "idPrefix": "ldt-2023-004",
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "LD Typist",
+    "category": "LD Typist / Clerk Typist / Typist Clerk, NCC / Sainik Welfare / various",
+    "paperCode": "004/2023",
+    "date": "2023-01-19",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-01/qp__ld_typist_clerk_typist__malayalam.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-02/004_2023_m.pdf"
+  },
+  "exclude": {
+    "8": "pre-2024 current affairs (first WHO-approved Covid-19 vaccine)",
+    "65": "needs the underlined segment",
+    "66": "needs the underlined idiom",
+    "85": "needs the underlined word",
+    "94": "needs the underlined word"
+  },
+  "fixes": {
+    "34": {
+      "options": [
+        "Insert → Hyperlink",
+        "Design → Hyperlink",
+        "Edit → Hyperlink",
+        "View → Hyperlink"
+      ]
+    },
+    "60": {
+      "question": "Whenever the shift key is pressed, the impressions of __________ characters will be got.",
+      "options": [
+        "Lower case",
+        "Upper case",
+        "Both (A) and (B)",
+        "None of these"
+      ],
+      "fixedOrder": true
+    },
+    "61": {
+      "question": "Read the passage and answer the question.\n\nThere exists in every language a rough and ready vocabulary for the expression and communication of the individual’s more private experiences. Anyone capable of speech can say, ‘ I’m frightened’, or ‘How pretty!’ and those who hear the words will have a crude but, for most practical purposes, a sufficiently vivid idea of what is being talked about. Bad literature (bad, that is to say, on the private level-for, as quasi-science and in relation to man’s more public experience, it may be quite good), bad literature hardly goes beyond the how pretty’s and I’m frightened’s of average everyday speech. In good literature-good, that is to say on the private level-the blunt imprecisions of conventional language give place to subtler and more penetrating forms of expression. The ambition of the literary artist is to speak about the ineffable, to communicate in words that words were never intended to convey. For all words are abstractions and stand for those aspects of a given class of experiences which are recognizably similar. The elements of experience which are unique, aberrant, other-than-average, remain outside the pale of common language. But it is precisely these elements of man’s more private experiences that the literary artist aspires to communicate. For this purpose common language is wholly inadequate. Every literary artist must therefore invent or borrow some kind of uncommon language capable of expressing, at least partially, those experiences which the vocabulary and syntax of ordinary speech so manifestly fail to convey.\n\nWhat is the meaning of the word ‘ineffable’ in the above passage ?"
+    },
+    "62": {
+      "question": "Read the passage and answer the question.\n\nThere exists in every language a rough and ready vocabulary for the expression and communication of the individual’s more private experiences. Anyone capable of speech can say, ‘ I’m frightened’, or ‘How pretty!’ and those who hear the words will have a crude but, for most practical purposes, a sufficiently vivid idea of what is being talked about. Bad literature (bad, that is to say, on the private level-for, as quasi-science and in relation to man’s more public experience, it may be quite good), bad literature hardly goes beyond the how pretty’s and I’m frightened’s of average everyday speech. In good literature-good, that is to say on the private level-the blunt imprecisions of conventional language give place to subtler and more penetrating forms of expression. The ambition of the literary artist is to speak about the ineffable, to communicate in words that words were never intended to convey. For all words are abstractions and stand for those aspects of a given class of experiences which are recognizably similar. The elements of experience which are unique, aberrant, other-than-average, remain outside the pale of common language. But it is precisely these elements of man’s more private experiences that the literary artist aspires to communicate. For this purpose common language is wholly inadequate. Every literary artist must therefore invent or borrow some kind of uncommon language capable of expressing, at least partially, those experiences which the vocabulary and syntax of ordinary speech so manifestly fail to convey.\n\nFind the antonym of the word ‘normal’ from the passage."
+    },
+    "63": {
+      "question": "Read the passage and answer the question.\n\nThere exists in every language a rough and ready vocabulary for the expression and communication of the individual’s more private experiences. Anyone capable of speech can say, ‘ I’m frightened’, or ‘How pretty!’ and those who hear the words will have a crude but, for most practical purposes, a sufficiently vivid idea of what is being talked about. Bad literature (bad, that is to say, on the private level-for, as quasi-science and in relation to man’s more public experience, it may be quite good), bad literature hardly goes beyond the how pretty’s and I’m frightened’s of average everyday speech. In good literature-good, that is to say on the private level-the blunt imprecisions of conventional language give place to subtler and more penetrating forms of expression. The ambition of the literary artist is to speak about the ineffable, to communicate in words that words were never intended to convey. For all words are abstractions and stand for those aspects of a given class of experiences which are recognizably similar. The elements of experience which are unique, aberrant, other-than-average, remain outside the pale of common language. But it is precisely these elements of man’s more private experiences that the literary artist aspires to communicate. For this purpose common language is wholly inadequate. Every literary artist must therefore invent or borrow some kind of uncommon language capable of expressing, at least partially, those experiences which the vocabulary and syntax of ordinary speech so manifestly fail to convey.\n\nWhat does the literary artist try to communicate ?"
+    },
+    "64": {
+      "question": "Read the passage and answer the question.\n\nThere exists in every language a rough and ready vocabulary for the expression and communication of the individual’s more private experiences. Anyone capable of speech can say, ‘ I’m frightened’, or ‘How pretty!’ and those who hear the words will have a crude but, for most practical purposes, a sufficiently vivid idea of what is being talked about. Bad literature (bad, that is to say, on the private level-for, as quasi-science and in relation to man’s more public experience, it may be quite good), bad literature hardly goes beyond the how pretty’s and I’m frightened’s of average everyday speech. In good literature-good, that is to say on the private level-the blunt imprecisions of conventional language give place to subtler and more penetrating forms of expression. The ambition of the literary artist is to speak about the ineffable, to communicate in words that words were never intended to convey. For all words are abstractions and stand for those aspects of a given class of experiences which are recognizably similar. The elements of experience which are unique, aberrant, other-than-average, remain outside the pale of common language. But it is precisely these elements of man’s more private experiences that the literary artist aspires to communicate. For this purpose common language is wholly inadequate. Every literary artist must therefore invent or borrow some kind of uncommon language capable of expressing, at least partially, those experiences which the vocabulary and syntax of ordinary speech so manifestly fail to convey.\n\nGood literature makes use of"
+    },
+    "87": {
+      "options": [
+        "കന്മഷം",
+        "ഝഷം",
+        "നികഷം",
+        "ബാണം"
+      ]
+    },
+    "91": {
+      "question": "‘Penny wise pound foolish’ – ഇതിനനുയോജ്യമായ മലയാള ചൊല്ല്."
+    },
+    "93": {
+      "options": [
+        "മദ്ധ്യാന്നം",
+        "മദ്ദ്യാഹ്നം",
+        "മദ്ധ്യാഹ്നം",
+        "മത്യാഹ്നം"
+      ]
+    },
+    "96": {
+      "options": [
+        "മനുഷ്യനെ സംബന്ധിച്ചത്",
+        "ഋഷിയെ സംബന്ധിച്ചത്",
+        "പുഷ്പത്തെ സംബന്ധിച്ചത്",
+        "ഹർഷത്തെ സംബന്ധിച്ചത്"
+      ]
+    },
+    "99": {
+      "options": [
+        "ഞാൻ മുൻപേ, ഞാൻ മുൻപേ",
+        "അഹങ്കാരം തൊട്ടുതീണ്ടാതെ",
+        "അതിയായ കഷ്ടപ്പാട്",
+        "അസംഭവ്യമായത്"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "economics",
+    "3": "geography",
+    "4": "geography",
+    "5": "economics",
+    "6": "history",
+    "7": "economics",
+    "9": "history",
+    "10": "history",
+    "11": "computer",
+    "12": "computer",
+    "13": "ms-excel",
+    "14": "powerpoint",
+    "15": "ms-word",
+    "16": "computer",
+    "17": "ms-excel",
+    "18": "ms-word",
+    "19": "powerpoint",
+    "20": "computer",
+    "21": "ms-excel",
+    "22": "powerpoint",
+    "23": "computer",
+    "24": "computer",
+    "25": "computer",
+    "26": "ms-excel",
+    "27": "powerpoint",
+    "28": "computer",
+    "29": "computer",
+    "30": "ms-excel",
+    "31": "computer",
+    "32": "ms-excel",
+    "33": "computer",
+    "34": "ms-word",
+    "35": "computer",
+    "36": "computer",
+    "37": "computer",
+    "38": "computer",
+    "39": "ms-excel",
+    "40": "computer",
+    "41": "computer",
+    "42": "powerpoint",
+    "43": "computer",
+    "44": "computer",
+    "45": "computer",
+    "46": "ms-excel",
+    "47": "computer",
+    "48": "computer",
+    "49": "computer",
+    "50": "computer",
+    "51": "typewriting",
+    "52": "typewriting",
+    "53": "typewriting",
+    "54": "typewriting",
+    "55": "typewriting",
+    "56": "typewriting",
+    "57": "typewriting",
+    "58": "typewriting",
+    "59": "typewriting",
+    "60": "typewriting",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "malayalam",
+    "82": "malayalam",
+    "83": "malayalam",
+    "84": "malayalam",
+    "85": "malayalam",
+    "86": "malayalam",
+    "87": "malayalam",
+    "88": "malayalam",
+    "89": "malayalam",
+    "90": "malayalam",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

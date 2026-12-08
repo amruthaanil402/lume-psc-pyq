@@ -11,7 +11,7 @@ function TopicCard({ examId, topic, count }) {
   const inner = (
     <>
       <div className="flex items-start justify-between gap-3">
-        <span className="rounded-full bg-lume-soft px-2.5 py-1 text-xs font-medium text-ink">{topic.marks} marks</span>
+        <span className="rounded-full bg-lume-soft px-2.5 py-1 text-xs font-medium text-ink">{topic.marks != null ? `${topic.marks} marks` : topic.marksNote}</span>
         <span className="text-sm text-muted">{disabled ? "Coming soon" : `${count} questions`}</span>
       </div>
       <div className="mt-6">
@@ -83,7 +83,7 @@ function TopicSelect({ bank }) {
         <SectionHeading
           as="h1"
           id="topics-title"
-          eyebrow={`${bank.name} · ${bank.short}`}
+          eyebrow={bank.short === bank.name ? bank.name : `${bank.name} · ${bank.short}`}
           title="Choose a topic"
           subtitle={`Topics follow the official syllabus (${bank.syllabusRef}). Marks show how much each topic carries in the 100-mark exam.`}
           onScroll={false}

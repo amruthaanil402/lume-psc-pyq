@@ -1,0 +1,180 @@
+{
+  "title": "LD Typist / Clerk Typist / Typist Clerk / Computer Assistant Gr II etc., 12 Aug 2023 (Question Code 148/2023)",
+  "idPrefix": "ldt-2023-148",
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "LD Typist",
+    "category": "779/2021, 780/2021, 491/2022, 694/2022 etc.",
+    "paperCode": "148/2023",
+    "date": "2023-08-12",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-08/148_2023_m_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-11/148_2023_m_slsx.pdf"
+  },
+  "exclude": {
+    "7": "pre-2024 current affairs (2023 metro FM radio)",
+    "62": "the final key (both true) conflicts with the passage, which says flowers attract insects"
+  },
+  "fixes": {
+    "3": {
+      "question": "Who have the title “Rao Sahib”?"
+    },
+    "53": {
+      "fixedOrder": true
+    },
+    "60": {
+      "options": [
+        "Permanent Index Number",
+        "Postal Index Number",
+        "Permanent Identification Number",
+        "None of the above"
+      ]
+    },
+    "61": {
+      "question": "Read the passage and answer the question.\n\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant’s DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\n\nWhich among the following statements is FALSE?"
+    },
+    "63": {
+      "question": "Read the passage and answer the question.\n\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant’s DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\n\nWhen the colour of some flowers fade in time, it :"
+    },
+    "64": {
+      "question": "Read the passage and answer the question.\n\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant’s DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\n\nAnthocyanins :"
+    },
+    "65": {
+      "question": "Read the passage and answer the question.\n\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant’s DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\n\nCarotene, Chlorophyll and Xanthophyll are :"
+    },
+    "67": {
+      "question": "‘The music band played a beautiful melody on the occasion’. Change the voice :"
+    },
+    "83": {
+      "question": "ഒറ്റപ്പദമാക്കുക – ഋഷിയെ സംബന്ധിച്ചത് :",
+      "options": [
+        "ഋഷ്യം",
+        "ഋഷിത്വം",
+        "ആർഷികം",
+        "ആർഷം"
+      ]
+    },
+    "90": {
+      "options": [
+        "നല്ല + നൂൽ",
+        "നല് + നൂൽ",
+        "നന്ന് + നൂൽ",
+        "നന് + നൂൽ"
+      ]
+    },
+    "96": {
+      "question": "“Make hay while the sun shines” – എന്ന ചൊല്ലിന് സമാനമായതേത് ?"
+    },
+    "99": {
+      "options": [
+        "മനസ്സിൽ ഒന്നു വിചാരിച്ചുകൊണ്ട് മറ്റൊന്ന് പറയരുത്",
+        "ഉച്ചയ്ക്ക് ഞാൻ ചോറ് ഉണ്ടു",
+        "അവൻ എല്ലാ ദിവസവും വരും",
+        "ഏകാധിപത്യത്തെ എതിർക്കുക തന്നെ വേണം"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "geography",
+    "6": "economics",
+    "8": "geography",
+    "9": "history",
+    "10": "history",
+    "11": "powerpoint",
+    "12": "ms-word",
+    "13": "ms-word",
+    "14": "computer",
+    "15": "ms-word",
+    "16": "ms-word",
+    "17": "ms-word",
+    "18": "ms-excel",
+    "19": "ms-excel",
+    "20": "ms-word",
+    "21": "ms-word",
+    "22": "ms-word",
+    "23": "ms-word",
+    "24": "ms-word",
+    "25": "ms-word",
+    "26": "ms-word",
+    "27": "ms-excel",
+    "28": "computer",
+    "29": "ms-excel",
+    "30": "ms-word",
+    "31": "ms-excel",
+    "32": "ms-excel",
+    "33": "powerpoint",
+    "34": "computer",
+    "35": "computer",
+    "36": "ms-excel",
+    "37": "ms-word",
+    "38": "ms-excel",
+    "39": "computer",
+    "40": "powerpoint",
+    "41": "computer",
+    "42": "computer",
+    "43": "powerpoint",
+    "44": "powerpoint",
+    "45": "computer",
+    "46": "computer",
+    "47": "powerpoint",
+    "48": "powerpoint",
+    "49": "ms-word",
+    "50": "ms-excel",
+    "51": "typewriting",
+    "52": "typewriting",
+    "53": "typewriting",
+    "54": "typewriting",
+    "55": "typewriting",
+    "56": "typewriting",
+    "57": "typewriting",
+    "58": "typewriting",
+    "59": "typewriting",
+    "60": "typewriting",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "malayalam",
+    "82": "malayalam",
+    "83": "malayalam",
+    "84": "malayalam",
+    "85": "malayalam",
+    "86": "malayalam",
+    "87": "malayalam",
+    "88": "malayalam",
+    "89": "malayalam",
+    "90": "malayalam",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

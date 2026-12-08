@@ -18,6 +18,8 @@ import * as cpoTopics from "./cpo/topics";
 import { papers as cpoPapers } from "./cpo/questions";
 import * as ceoTopics from "./ceo/topics";
 import { papers as ceoPapers } from "./ceo/questions";
+import * as typistTopics from "./typist/topics";
+import { papers as typistPapers } from "./typist/questions";
 
 export const banks = {
   ldc: {
@@ -100,5 +102,14 @@ export const banks = {
     topicGroups: ceoTopics.topicGroups,
     topics: ceoTopics.topics,
     papers: ceoPapers,
+  },
+  "ld-typist": {
+    id: "ld-typist",
+    name: "LD Typist",
+    short: "LD Typist",
+    syllabusRef: typistTopics.SYLLABUS_REF,
+    topicGroups: typistTopics.topicGroups,
+    topics: typistTopics.topics,
+    papers: typistPapers,
   },
 };

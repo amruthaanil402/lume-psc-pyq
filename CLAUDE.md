@@ -1,13 +1,13 @@
 # CLAUDE.md — LUME Learning
 
-> **Status (2026-12-08):** Plan approved with changes. Phase 1 is built: home (hero + Kerala PSC exam list), topic picker and the practice quiz, shared by every exam with a bank (`src/data/banks.js`). **Live exams:** LDC (**491 PYQs**: 176 from two LDC papers, 315 LDC-syllabus questions from four other PSC exams) , LGS (**541 PYQs**: 326 from four 2024 LGS papers, 215 LGS-syllabus questions reused from the LDC bank) and the 10th Level Preliminary Exam (**900 PYQs**: 359 from four SSLC-level prelim papers, 2024–26, plus the whole LGS bank reused), Village Field Assistant (**771 PYQs**: 366 from four VFA papers, 2023–26, plus the rest of the LDC bank reused), Beat Forest Officer (**759 PYQs**: 374 from four BFO papers, 2023–26, plus 385 BFO-syllabus questions from the LDC bank), Firefighter (Fireman) (**1,412 PYQs**: 551 from six Fireman / Fire & Rescue Officer papers, 2022–25, plus 861 Fireman-syllabus questions from the LDC, VFA and BFO banks), the 12th Level Preliminary Exam (**1,542 PYQs**: 180 from two Plus Two level common prelim papers, 2022, plus 1,362 questions from the LDC, VFA, BFO and Fireman banks), Civil Police Officer (**1,576 PYQs**: 176 from two Police Constable papers, 2023 and 2026, plus 1,400 questions from the LDC, VFA, BFO, Fireman and 12th Prelims banks), and Civil Excise Officer (**1,723 PYQs**: 182 from two Civil Excise Officer papers, 2025 and 2026, plus 1,541 questions from the LDC, VFA, BFO, Fireman, 12th Prelims and CPO banks). Exams are being added one at a time, in `exams.js` order, each after the client approves the previous one; next is LD Typist (the next 12th-level exam in `exams.js`), once the client approves Civil Excise Officer. More papers are needed (see §7).
+> **Status (2026-12-08):** Plan approved with changes. Phase 1 is built: home (hero + Kerala PSC exam list), topic picker and the practice quiz, shared by every exam with a bank (`src/data/banks.js`). **Live exams:** LDC (**491 PYQs**: 176 from two LDC papers, 315 LDC-syllabus questions from four other PSC exams) , LGS (**541 PYQs**: 326 from four 2024 LGS papers, 215 LGS-syllabus questions reused from the LDC bank) and the 10th Level Preliminary Exam (**900 PYQs**: 359 from four SSLC-level prelim papers, 2024–26, plus the whole LGS bank reused), Village Field Assistant (**771 PYQs**: 366 from four VFA papers, 2023–26, plus the rest of the LDC bank reused), Beat Forest Officer (**759 PYQs**: 374 from four BFO papers, 2023–26, plus 385 BFO-syllabus questions from the LDC bank), Firefighter (Fireman) (**1,412 PYQs**: 551 from six Fireman / Fire & Rescue Officer papers, 2022–25, plus 861 Fireman-syllabus questions from the LDC, VFA and BFO banks), the 12th Level Preliminary Exam (**1,542 PYQs**: 180 from two Plus Two level common prelim papers, 2022, plus 1,362 questions from the LDC, VFA, BFO and Fireman banks), Civil Police Officer (**1,576 PYQs**: 176 from two Police Constable papers, 2023 and 2026, plus 1,400 questions from the LDC, VFA, BFO, Fireman and 12th Prelims banks), Civil Excise Officer (**1,723 PYQs**: 182 from two Civil Excise Officer papers, 2025 and 2026, plus 1,541 questions from the LDC, VFA, BFO, Fireman, 12th Prelims and CPO banks), and LD Typist (**1,181 PYQs**: 277 from three LD Typist papers, 2023, plus 904 questions from the LDC, VFA, BFO, Fireman, 12th Prelims, CPO and CEO banks). Exams are being added one at a time, in `exams.js` order, each after the client approves the previous one; next is Village Extension Officer (the next 12th-level exam in `exams.js`), once the client approves LD Typist. More papers are needed (see §7).
 
 ## 1. Project overview
 
 **Client:** LUME Learning, an online learning platform
 **Product:** Practice for **PYQs (previous year questions)** of Kerala PSC exams
 **Audience:** Kerala PSC aspirants. Mostly students and working adults who study on their phones in short sessions.
-**Scope now:** **LD Clerk (LDC)**, **LGS**, the **10th Level Preliminary Exam**, **Village Field Assistant (VFA)**, **Beat Forest Officer (BFO)**, **Firefighter (Fireman)**, the **12th Level Preliminary Exam**, **Civil Police Officer (CPO)** and **Civil Excise Officer (CEO)** are live. Every other exam is listed as "Coming soon" and is not clickable.
+**Scope now:** **LD Clerk (LDC)**, **LGS**, the **10th Level Preliminary Exam**, **Village Field Assistant (VFA)**, **Beat Forest Officer (BFO)**, **Firefighter (Fireman)**, the **12th Level Preliminary Exam**, **Civil Police Officer (CPO)**, **Civil Excise Officer (CEO)** and **LD Typist** are live. Every other exam is listed as "Coming soon" and is not clickable.
 **Look:** Modern, minimal, calm. Lots of white space, brand blue with a yellow highlight, clear type. Motion is smooth and quiet.
 
 ### Brand
@@ -320,6 +320,38 @@ History 5 · Geography 5 · Economics 5 · Indian Constitution 5 · Kerala: Gove
 - Left out (listed in each module header): office-holders (053 Q6, Q27; 011 Q18), 053 Q90 (current licence fee), 011 Q6 (Independence Day statement that could not be fact-checked), 011 Q12 (GHI 2025 "worst country": sources name Burundi / Yemen, not the keyed answer), 011 Q27 (US party symbols, outside the syllabus), 011 Q30 (Keralolsavam vs Keraleeyam, wording disputable), 011 Q45 (dates Mission Sudarshan Chakra to 2005; it was announced in 2025), 011 Q54 (exponents lost), 011 Q55 (needs a figure).
 - Not usable yet: 025/2024 (CEO, 2024) uses a Unicode-mapped Shree-Mal font that `convert.mjs` garbles; 051/2026 uses SHREE-MALX-0501 as a CIDFontType2 whose glyphs come out as private-use code points with no glyph names (final key saved; the same font blocks VFA 092/2026, so a glyph-ID map for it would unlock both); 041/2023: only the key was found, no question paper on the listing.
 - Pipeline notes: in both papers the English capitals "I" and "U" can extract as lowercase (fixed per question, e.g. 053 Q69 "Will", Q70 "UPI"); chemical formulae, superscripts, fractions and units (CO₂, [Cu(NH₃)₆]Cl₃, 10⁻³ M, cm², 2⁸) were retyped from the rendered pages. PDF page number = printed page number. The scratch config generator is `make_ceo_configs.mjs`.
+
+### LD Typist, added 2026-12-08
+- Exam id `ld-typist`; data in `src/data/typist/`. Covers LD Typist, Clerk Typist, Typist Clerk, Junior Typist and Typist Gr II, which share one syllabus.
+- Topics: `typist/topics.js`, from the PSC's detailed syllabus for L D Typist / Computer Assistant / Stenographer / Instructor (Stenography) (`2025-08/LD_typist_.pdf`, Cat. 176/2024 etc.).
+  - The syllabus gives marks per part only: GK & current affairs 10, computer word processing 40, typewriting 10, regional language 20, English 20.
+  - Parts I and II are split into practice topics that show "Part of N marks" (`marksNote`; `TopicSelect` shows it when a topic has no `marks`):
+    - Part I: `history`, `geography`, `economics` (Economy & Planning), `current-affairs`.
+    - Part II: `computer` (Computer Basics, the LDC id), `ms-word`, `ms-excel`, `powerpoint`.
+  - Then `typewriting` 10, `malayalam` 20, `english` 20.
+- **Own papers: 277 PYQs**, booklet A, final keys, modules in `typist/pyq/` (ids `ldt-2023-<code>`), badge "LD Typist":
+  - `ldt-2023-004.js`: LD Typist / Clerk Typist / Typist Clerk (NCC / Sainik Welfare and various), 19 Jan 2023 (004/2023). 94 of 100.
+  - `ldt-2023-038.js`: Junior Typist / LD Typist / Typist Gr II, SSLC Level Main 2022, 16 May 2023 (038/2023). 94 of 100. Final key `2023-07/038_2023_m.pdf`; the provisional key had wrong answers (e.g. Q20 "Total" for word count).
+  - `ldt-2023-148.js`: LD Typist / Clerk Typist / Computer Assistant Gr II etc., 12 Aug 2023 (148/2023). 89 of 100. Final key `2023-11/148_2023_m_slsx.pdf`.
+- **Reused: 904 questions** as kind `"other"` (`typist/questions.js`):
+  - Sources: the LDC bank (except its 127/2023, 244/2023 and 027/2024 builds), plus the VFA, BFO, Fireman, 12th Prelims, CPO and CEO own papers.
+  - Only questions whose topic is in the LD Typist list are kept: history, geography, economics, current affairs, computer basics, English and Malayalam.
+- Current Affairs: 58, all reused and fact-checked. The 2023 papers' current affairs are left out (pre-2024).
+- Comprehension passages are kept: each passage question carries the passage in its own text ("Read the passage and answer the question." + passage + question).
+- Left out (listed in each module header):
+  - pre-2024 current affairs (004 Q8 Covid vaccine, 148 Q7 metro FM radio)
+  - questions that need an underlined word or segment (004 Q65, Q66, Q85, Q94)
+  - 148 Q62: the final key says both statements are true, but the passage says flowers attract insects
+  - PSC-deleted questions
+- Not usable yet:
+  - 108/2024 (Steno-Typist / Clerk Typist / Typist Gr II / LD Typist / Confidential Assistant, 13 Aug 2024): only the final keys (`2024-09/108-24M.pdf`) are on the site, no question paper.
+  - 50/2023/OL (Typist Clerk / LD Typist, Plus 2 level) was an online test with no paper.
+  - No 2025–26 Typist papers were found.
+- Pipeline notes:
+  - `build.mjs` now also strips the footers "A -4- 04/23 – M" and "38/2023-M M". The old footer regex's leading `\d*` can eat a numeric option D before the footer (038 Q43, fixed per question).
+  - In 004/2023 the converter garbles some letters, fixed per question: ഹ്ന comes out as ത്ര (Q93), ഝ as ഞ (Q87), ഞ as ഞ്ജ, and ഋ as ഊ.
+  - Parse fixes: 004 Q2, Q61 and 148 Q53 are patched into `<code>.fixed.json` by the scratch `make_ldt_configs.mjs`, which also writes the configs.
+  - PDF page number = printed page number in 004/2023.
 
 ### Getting the PDFs
 - keralapsc.gov.in returns 403 to plain scripted downloads. With the client's permission, fetch the PDFs through the web-fetch agent instead. Do not spoof browser headers.
