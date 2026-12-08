@@ -20,7 +20,7 @@ export const examGroups = [
     label: "12th level",
     exams: [
       { id: "12th-prelims", name: "12th Level Preliminary Exam", ml: "പ്ലസ് ടു തലം പ്രാഥമിക പരീക്ഷ", status: "live" },
-      { id: "cpo", name: "Civil Police Officer", ml: "സിവിൽ പോലീസ് ഓഫീസർ", status: "soon" },
+      { id: "cpo", name: "Civil Police Officer", ml: "സിവിൽ പോലീസ് ഓഫീസർ", status: "live" },
       { id: "ceo", name: "Civil Excise Officer", ml: "സിവിൽ എക്സൈസ് ഓഫീസർ", status: "soon" },
       { id: "ld-typist", name: "LD Typist", ml: "എൽ.ഡി. ടൈപ്പിസ്റ്റ്", status: "soon" },
       { id: "veo", name: "Village Extension Officer (VEO)", ml: "വില്ലേജ് എക്സ്റ്റൻഷൻ ഓഫീസർ", status: "soon" },

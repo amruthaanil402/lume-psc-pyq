@@ -14,6 +14,8 @@ import * as firemanTopics from "./fireman/topics";
 import { papers as firemanPapers } from "./fireman/questions";
 import * as twelfthTopics from "./twelfth/topics";
 import { papers as twelfthPapers } from "./twelfth/questions";
+import * as cpoTopics from "./cpo/topics";
+import { papers as cpoPapers } from "./cpo/questions";
 
 export const banks = {
   ldc: {
@@ -78,5 +80,14 @@ export const banks = {
     topicGroups: twelfthTopics.topicGroups,
     topics: twelfthTopics.topics,
     papers: twelfthPapers,
+  },
+  cpo: {
+    id: "cpo",
+    name: "Civil Police Officer",
+    short: "CPO",
+    syllabusRef: cpoTopics.SYLLABUS_REF,
+    topicGroups: cpoTopics.topicGroups,
+    topics: cpoTopics.topics,
+    papers: cpoPapers,
   },
 };
