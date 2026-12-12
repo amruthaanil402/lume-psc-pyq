@@ -35,7 +35,7 @@ export const examGroups = [
       { id: "university-assistant", name: "University Assistant", ml: "യൂണിവേഴ്സിറ്റി അസിസ്റ്റന്റ്", status: "live" },
       { id: "si", name: "Sub Inspector of Police", ml: "സബ് ഇൻസ്പെക്ടർ", status: "live" },
       { id: "kas", name: "Kerala Administrative Service (KAS)", ml: "കെ.എ.എസ്.", status: "soon" },
-      { id: "board-assistant", name: "Company / Corporation / Board Assistant", ml: "കമ്പനി/ബോർഡ് അസിസ്റ്റന്റ്", status: "soon" },
+      { id: "board-assistant", name: "Company / Corporation / Board Assistant", ml: "കമ്പനി/ബോർഡ് അസിസ്റ്റന്റ്", status: "live" },
     ],
   },
   {

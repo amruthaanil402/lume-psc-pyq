@@ -30,6 +30,8 @@ import * as univTopics from "./univ/topics";
 import { papers as univPapers } from "./univ/questions";
 import * as siTopics from "./si/topics";
 import { papers as siPapers } from "./si/questions";
+import * as boardTopics from "./board/topics";
+import { papers as boardPapers } from "./board/questions";
 
 export const banks = {
   ldc: {
@@ -166,5 +168,14 @@ export const banks = {
     topicGroups: siTopics.topicGroups,
     topics: siTopics.topics,
     papers: siPapers,
+  },
+  "board-assistant": {
+    id: "board-assistant",
+    name: "Company / Corporation / Board Assistant",
+    short: "Board Assistant",
+    syllabusRef: boardTopics.SYLLABUS_REF,
+    topicGroups: boardTopics.topicGroups,
+    topics: boardTopics.topics,
+    papers: boardPapers,
   },
 };
