@@ -70,14 +70,11 @@ export default function Hero() {
             and get the ones you miss again until you get them right.
           </p>
           <div className="hero-cta mt-9 flex flex-wrap gap-3">
-            <ButtonLink to="/exams/ldc">Start practising LDC</ButtonLink>
-            <ButtonLink to="/#exams" variant="secondary">
-              See all exams
-            </ButtonLink>
+            <ButtonLink to="/#exams">See all exams</ButtonLink>
           </div>
         </div>
 
-        <div className="relative mx-auto h-[360px] w-full max-w-[440px] sm:h-[420px]" aria-hidden="true">
+        <div className="relative mx-auto h-[360px] w-full max-w-[440px] opacity-75 sm:h-[420px]" aria-hidden="true">
           <div className="hero-glow absolute top-1/2 left-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-lume/40 blur-3xl" />
           <MiniCard className="top-2 left-6 w-[78%] rotate-[-7deg] opacity-70">
             <div className="h-3 w-24 rounded-full bg-line" />

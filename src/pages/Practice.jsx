@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { gsap, useGSAP, prefersReducedMotion } from "../lib/gsap";
 import Container from "../components/ui/Container";
-import PreviewNotice from "../components/quiz/PreviewNotice";
 import SessionSummary from "../components/quiz/SessionSummary";
 import { getBank, sourceLabel } from "../lib/questionBank";
 import { displayOptions, requeue, shuffle } from "../lib/quizQueue";
@@ -156,8 +155,6 @@ function Practice({ bank, topicId }) {
             {topic.ml}
           </span>
         </h1>
-
-        <PreviewNotice bank={bank} className="mt-5" />
 
         {pool.length === 0 ? (
           <div className="mt-8 rounded-[var(--radius-card)] border border-line bg-surface p-8 text-center">

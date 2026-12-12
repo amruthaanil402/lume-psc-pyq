@@ -73,7 +73,7 @@ src/
     layout/  Navbar.jsx, Footer.jsx
     sections/ Hero.jsx, ExamList.jsx
     ui/      Button.jsx, Container.jsx, SectionHeading.jsx
-    quiz/    PreviewNotice.jsx (which papers the questions come from), SessionSummary.jsx
+    quiz/    SessionSummary.jsx
   pages/
     Home.jsx                   /            Hero + ExamList
     TopicSelect.jsx            /exams/:examId   topic picker
@@ -126,8 +126,8 @@ Green and red appear **only** for answer feedback.
 ### Animation per component
 | Component | Animation |
 |---|---|
-| `Navbar` | Fades down on load. Hides when scrolling down past 160px, returns when scrolling up (`quickTo` on `yPercent`). Frosted background after 40px. |
-| `Hero` | Eyebrow fades in → headline lines slide up out of masks (SplitText) → subline and buttons rise → yellow glow grows and then pulses slowly → three question cards rise in. Cards drift up at different speeds on scroll (scrub). |
+| `Navbar` | Fades down on load. Stays pinned at the top (client request, 2026-12-08). Frosted background after 40px. Links: logo (home) and "Exams" (/#exams). |
+| `Hero` | Eyebrow fades in → headline lines slide up out of masks (SplitText) → subline and buttons rise → yellow glow grows and then pulses slowly → three question cards rise in (the card group sits at 75% opacity). Cards drift up at different speeds on scroll (scrub). One button, "See all exams": it glides to the exam list (Home scrolls on every /#exams navigation, keyed on `location.key`). |
 | `SectionHeading` | Shared "Lume reveal": eyebrow fades, title lines slide up from masks, subtitle rises. Triggers at `top 85%`, once. |
 | `ExamList` | Exam cards reveal in batches (`ScrollTrigger.batch`): fade + rise + scale 0.97 → 1. Live card lifts on hover. |
 | `TopicSelect` | "All topics" panel rises in; topic cards reveal in batches. |
@@ -358,7 +358,7 @@ History 5 · Geography 5 · Economics 5 · Indian Constitution 5 · Kerala: Gove
 - **No official syllabus:** Kerala PSC has not published a detailed VEO syllabus (syllabus listing, 2021/2022 filters and site search checked 2026-12-08). With the client's approval the topics follow the layout of the 2021 VEO main exam (136/2021):
   - Part I GK in the LDC sections (LDC topic ids, 50 questions), arithmetic 10, English 10, Malayalam 10, and Part V `rural-development` (Rural Development & Panchayati Raj) 20.
   - Badges show how many questions each topic had in that paper (`marksNote`, e.g. "5 Qs in 2021 exam"), not official marks. Current Affairs says "Asked within GK".
-  - `banks.js` gives VEO a `syllabusNote`; `TopicSelect` shows it as the subtitle in place of the "official syllabus" line.
+  - The topic page shows only the eyebrow and "Choose a topic" (the syllabus line and the paper-count notice were removed at the client's request, 2026-12-08), so the badges are the only hint that VEO topics follow the 2021 paper.
 - **Own papers: 265 PYQs**, booklet A, final keys, modules in `veo/pyq/`, badge "Village Extension Officer":
   - `veo-2021-136.js`: VEO Gr II, SSLC Level Main Exam, 27 Dec 2021 (136/2021). 91 of 100.
   - `veo-2019-071.js`: VEO Gr II, 14 Dec 2019 (071/2019). 87 of 100.

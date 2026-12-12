@@ -5,13 +5,15 @@ import ExamList from "../components/sections/ExamList";
 import { scrollToTarget } from "../lib/lenis";
 
 export default function Home() {
-  const { hash } = useLocation();
+  const { hash, key } = useLocation();
 
+  // "See all exams" and the navbar's "Exams" link go to /#exams. Each click is a new location key,
+  // so the page glides to the exam list every time, even when the hash is already #exams.
   useEffect(() => {
     if (!hash) return;
-    const id = setTimeout(() => scrollToTarget(hash), 50);
+    const id = setTimeout(() => scrollToTarget(hash, { duration: 1.2, offset: 0 }), 50);
     return () => clearTimeout(id);
-  }, [hash]);
+  }, [hash, key]);
 
   return (
     <>

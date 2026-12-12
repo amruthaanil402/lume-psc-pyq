@@ -14,9 +14,9 @@ export default function SectionHeading({ id, eyebrow, title, subtitle, as: Tag =
           defaults: { ease: "power3.out" },
           scrollTrigger: onScroll ? { trigger: ref.current, start: "top 85%", once: true } : undefined,
         });
-        tl.from(".sh-eyebrow", { y: 10, opacity: 0, duration: 0.5 })
-          .from(split.lines, { yPercent: 100, duration: 0.9, stagger: 0.06, ease: "expo.out" }, "-=0.25")
-          .from(".sh-sub", { y: 14, opacity: 0, duration: 0.6 }, "-=0.6");
+        if (eyebrow) tl.from(".sh-eyebrow", { y: 10, opacity: 0, duration: 0.5 });
+        tl.from(split.lines, { yPercent: 100, duration: 0.9, stagger: 0.06, ease: "expo.out" }, eyebrow ? "-=0.25" : 0);
+        if (subtitle) tl.from(".sh-sub", { y: 14, opacity: 0, duration: 0.6 }, "-=0.6");
         return () => split.revert();
       });
     },

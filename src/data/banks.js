@@ -119,7 +119,6 @@ export const banks = {
     name: "Village Extension Officer",
     short: "VEO",
     syllabusRef: veoTopics.SYLLABUS_REF,
-    syllabusNote: veoTopics.SYLLABUS_NOTE,
     topicGroups: veoTopics.topicGroups,
     topics: veoTopics.topics,
     papers: veoPapers,

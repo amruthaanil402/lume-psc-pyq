@@ -3,7 +3,6 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { gsap, ScrollTrigger, useGSAP } from "../lib/gsap";
 import Container from "../components/ui/Container";
 import SectionHeading from "../components/ui/SectionHeading";
-import PreviewNotice from "../components/quiz/PreviewNotice";
 import { getBank } from "../lib/questionBank";
 
 function TopicCard({ examId, topic, count }) {
@@ -85,14 +84,8 @@ function TopicSelect({ bank }) {
           id="topics-title"
           eyebrow={bank.short === bank.name ? bank.name : `${bank.name} · ${bank.short}`}
           title="Choose a topic"
-          subtitle={
-            bank.syllabusNote ??
-            `Topics follow the official syllabus (${bank.syllabusRef}). Marks show how much each topic carries in the 100-mark exam.`
-          }
           onScroll={false}
         />
-
-        <PreviewNotice bank={bank} className="mt-8" />
 
         <Link
           to={`/exams/${bank.id}/practice/all`}

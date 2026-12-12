@@ -6,9 +6,6 @@
 
 export const SYLLABUS_REF = "the 2021 VEO main exam, 136/2021";
 
-export const SYLLABUS_NOTE =
-  "Kerala PSC has not published a detailed syllabus for Village Extension Officer, so topics follow the 2021 VEO main exam (136/2021). Badges show how many questions each topic had in that paper.";
-
 export const topicGroups = [
   { id: "gk", label: "Part I · General Knowledge" },
   { id: "maths", label: "Part II · Arithmetic & Mental Ability" },
