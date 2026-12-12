@@ -1,0 +1,237 @@
+{
+  "title": "Common Preliminary Examination 2024, Degree Level, Stage II, 25 May 2024 (Question Code 047/2024)",
+  "idPrefix": "dlp-2024-047",
+  "replace": [
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨Á⟩",
+      "ത്ന"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ],
+    [
+      "( ",
+      "("
+    ],
+    [
+      "dr.",
+      "Dr."
+    ],
+    [
+      "CP (ml)",
+      "CP (ML)"
+    ],
+    [
+      "mPC",
+      "MPC"
+    ],
+    [
+      "GdP",
+      "GDP"
+    ],
+    [
+      "(row)",
+      "(ROW)"
+    ],
+    [
+      "lAN",
+      "LAN"
+    ],
+    [
+      "html",
+      "HTML"
+    ],
+    [
+      "(lHC)",
+      "(LHC)"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Degree Prelims",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "paperCode": "047/2024",
+    "date": "2024-05-25",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-06/final_answer_key_047_2024.pdf"
+  },
+  "exclude": {
+    "9": "outdated (asks for a current chief minister)",
+    "30": "outdated (asks about the latest census)",
+    "51": "fractions lost in text extraction",
+    "52": "fractions lost in text extraction",
+    "64": "needs the figure"
+  },
+  "fixes": {
+    "59": {
+      "question": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ DISCIPLINE എന്ന് എഴുതിയിരിക്കുന്നത് CHRBHOKHMD എന്നാണ്. ആ കോഡിൽ എങ്ങനെയാണ് EDUCATION എഴുതുന്നത് ?",
+      "options": [
+        "FEVDBUJPO",
+        "FCYBBSJNO",
+        "DCTBZSHNM",
+        "DCTBBSHNM"
+      ]
+    },
+    "76": {
+      "options": [
+        "Invigoration",
+        "Glorification",
+        "Inundation",
+        "Depression"
+      ]
+    },
+    "77": {
+      "options": [
+        "Scam : Clarity",
+        "Abatement : Significant",
+        "Dangerous : Adequate",
+        "Muddled : Unclear"
+      ]
+    },
+    "83": {
+      "question": "Identify the most suitable pair of words to complete the sentence.\nDespite being the _________ partner in the relationship, the franchiser does not always have all the ________"
+    },
+    "84": {
+      "question": "We are happy that our Chief Minister with the members of his cabinet _________ to be present at the function."
+    }
+  },
+  "factCheck": {
+    "15": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "NASA launched PACE (Plankton, Aerosol, Cloud, ocean Ecosystem) on a Falcon 9 from Cape Canaveral on 8 Feb 2024.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-launches-new-climate-mission-to-study-ocean-atmosphere"
+      ]
+    },
+    "39": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "The 2026 Winter Olympics were held in Milan and Cortina d'Ampezzo, Italy (6–22 Feb 2026).",
+      "sources": [
+        "https://www.olympics.com/en/olympic-games/milano-cortina-2026"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "COP28, the 2023 UN Climate Change Conference, was held in Dubai, UAE (30 Nov – 13 Dec 2023).",
+      "sources": [
+        "https://unfccc.int/cop28/5-key-takeaways",
+        "https://www.npr.org/2023/12/13/1218125835/climate-talks-end-on-a-first-ever-call-for-the-world-to-move-away-from-fossil-fu"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "11": "geography",
+    "12": "geography",
+    "13": "geography",
+    "14": "geography",
+    "15": "current-affairs",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "economics",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "25": "history",
+    "26": "civics",
+    "27": "civics",
+    "28": "civics",
+    "29": "civics",
+    "31": "geography",
+    "32": "history",
+    "33": "arts-culture",
+    "34": "arts-culture",
+    "35": "arts-culture",
+    "36": "arts-culture",
+    "37": "arts-culture",
+    "38": "history",
+    "39": "current-affairs",
+    "40": "arts-culture",
+    "41": "computer",
+    "42": "computer",
+    "43": "computer",
+    "44": "computer",
+    "45": "computer",
+    "46": "science-tech",
+    "47": "science-tech",
+    "48": "science-tech",
+    "49": "science-tech",
+    "50": "current-affairs",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

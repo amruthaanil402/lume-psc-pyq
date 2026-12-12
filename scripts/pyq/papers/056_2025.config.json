@@ -1,0 +1,159 @@
+{
+  "title": "Graduate Level Preliminary Examination (SI of Police, Range Forest Officer, Excise Inspector etc.), 24 May 2025 (Question Code 056/2025)",
+  "idPrefix": "dlp-2025-056",
+  "source": {
+    "type": "pyq",
+    "exam": "Degree Prelims",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "051/2024 etc.",
+    "paperCode": "056/2025",
+    "date": "2025-05-24",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/finalkeyforomr_56_25m.pdf"
+  },
+  "exclude": {
+    "60": "key disputable (5.25 m × 5.10 m needs 1,190 tiles of 15 cm, option A; the key says 'None of these')",
+    "62": "product lost in text extraction",
+    "67": "key disputable (the digit 8 is written 20 times in 1–100; the key gives 19, the count of numbers containing 8)",
+    "69": "fraction lost in text extraction",
+    "83": "needs the words in italics",
+    "85": "needs the underlined word",
+    "91": "with Q92–100, the Malayalam section: its pages have no readable text layer"
+  },
+  "fixes": {
+    "47": {
+      "question": "Newton’s law of universal gravitation states that every particle attracts every other particle in the universe with a force, F = G m₁m₂ / r². Here ‘G’ and ‘r’ are respectively",
+      "options": [
+        "Newtonian constant of gravitation (6.674 × 10⁻¹¹ m³ kg⁻¹ s⁻²) and distance between the centres of masses",
+        "Acceleration due to gravity, 9.8 m s⁻² and the distance between the particles",
+        "Gravitation constant (6.674 × 10⁻¹¹ m³ kg⁻¹ s⁻²) and the radius of the particle",
+        "Acceleration due to gravity, 9.8 m s⁻² and the product of radii of the particles"
+      ]
+    },
+    "63": {
+      "question": "If ABC and DEF are both 3-digit numbers such that A, B, C, D, E and F are distinct non-zero digits such that ABC + DEF = 1111, then what is the value of A + B + C + D + E + F?"
+    },
+    "90": {
+      "question": "The phenomenon of glowing sea water signifies changes in the marine environment. (Identify the plural of the word ‘phenomenon’ from the choices given.)"
+    }
+  },
+  "factCheck": {
+    "25": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "The UN theme for Human Rights Day, 10 Dec 2024, was “Our Rights, Our Future, Right Now”.",
+      "sources": [
+        "https://www.un.org/en/observances/human-rights-day",
+        "https://news.un.org/en/story/2024/12/1157986"
+      ]
+    },
+    "46": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "National Space Day (23 Aug) marks Chandrayaan-3's landing on the Moon on 23 Aug 2023, not the Mars Orbiter Mission. “Touching Lives while Touching the Moon: India's Space Saga” was the 2024 theme; the 2025 theme was “Aryabhatta to Gaganyaan: Ancient Wisdom to Infinite Possibilities”. So (i), (iii) and (v) are correct.",
+      "sources": [
+        "https://www.isro.gov.in/NSPD2025/aboutNSpD.html"
+      ]
+    },
+    "49": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "IUPAC's 2024 Top Ten Emerging Technologies in Chemistry include Active Adsorption, Aptamers, MXenes and Triboelectric Nanogenerators. Artificial muscles, photocatalytic hydrogen, aerogels, sodium-ion batteries, nanozymes and solar fuels are not on the 2024 list.",
+      "sources": [
+        "https://iupac.org/iupac-2024-top-ten-emerging-technologies/"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "11": "geography",
+    "12": "geography",
+    "13": "geography",
+    "14": "geography",
+    "15": "geography",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "economics",
+    "21": "civics",
+    "22": "civics",
+    "23": "constitution",
+    "24": "civics",
+    "25": "current-affairs",
+    "26": "constitution",
+    "27": "constitution",
+    "28": "constitution",
+    "30": "constitution",
+    "31": "arts-culture",
+    "32": "arts-culture",
+    "33": "history",
+    "34": "arts-culture",
+    "35": "arts-culture",
+    "36": "arts-culture",
+    "37": "arts-culture",
+    "38": "arts-culture",
+    "39": "arts-culture",
+    "40": "arts-culture",
+    "41": "computer",
+    "42": "computer",
+    "43": "computer",
+    "44": "computer",
+    "45": "computer",
+    "46": "current-affairs",
+    "47": "science-tech",
+    "48": "science-tech",
+    "49": "current-affairs",
+    "50": "science-tech",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english"
+  }
+}

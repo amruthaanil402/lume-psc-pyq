@@ -22,6 +22,8 @@ import * as typistTopics from "./typist/topics";
 import { papers as typistPapers } from "./typist/questions";
 import * as veoTopics from "./veo/topics";
 import { papers as veoPapers } from "./veo/questions";
+import * as degreeTopics from "./degree/topics";
+import { papers as degreePapers } from "./degree/questions";
 
 export const banks = {
   ldc: {
@@ -122,5 +124,14 @@ export const banks = {
     topicGroups: veoTopics.topicGroups,
     topics: veoTopics.topics,
     papers: veoPapers,
+  },
+  "degree-prelims": {
+    id: "degree-prelims",
+    name: "Degree Level Preliminary Exam",
+    short: "Degree Prelims",
+    syllabusRef: degreeTopics.SYLLABUS_REF,
+    topicGroups: degreeTopics.topicGroups,
+    topics: degreeTopics.topics,
+    papers: degreePapers,
   },
 };

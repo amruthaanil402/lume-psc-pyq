@@ -1,0 +1,201 @@
+{
+  "title": "Common Preliminary Examination 2024, Degree Level, Stage III, 15 Jun 2024 (Question Code 071/2024)",
+  "idPrefix": "dlp-2024-071",
+  "replace": [
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨Á⟩",
+      "ത്ന"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ],
+    [
+      "( ",
+      "("
+    ],
+    [
+      "നിയമം1986",
+      "നിയമം 1986"
+    ],
+    [
+      "1924- --ലെ",
+      "1924-ലെ"
+    ],
+    [
+      "ROm",
+      "ROM"
+    ],
+    [
+      "RAm",
+      "RAM"
+    ],
+    [
+      "ERd",
+      "ERD"
+    ],
+    [
+      "lBS",
+      "LBS"
+    ],
+    [
+      "3d പ്രി",
+      "3D പ്രി"
+    ],
+    [
+      "RIdE",
+      "RIDE"
+    ],
+    [
+      "dESK",
+      "DESK"
+    ],
+    [
+      "mary",
+      "Mary"
+    ],
+    [
+      "michelle",
+      "Michelle"
+    ],
+    [
+      "ഊഷി",
+      "ഋഷി"
+    ],
+    [
+      "ഇക്കണോമിഎ റിവ്യൂ",
+      "ഇക്കണോമി – എ റിവ്യൂ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Degree Prelims",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "paperCode": "071/2024",
+    "date": "2024-06-15",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-07/final_answer_key_071_2024m.pdf"
+  },
+  "exclude": {
+    "39": "printed wording is wrong (asks how India brought back the 'national standard' rather than its nationals)",
+    "40": "outdated (asks for the current Kerala Kalamandalam vice-chancellor)",
+    "55": "fractions lost in text extraction",
+    "58": "cube root lost in text extraction",
+    "65": "fractions lost in text extraction"
+  },
+  "fixes": {},
+  "factCheck": {
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "(i) True: a Nature paper (Feb 2024) reported a young ocean beneath the icy shell of Saturn's moon Mimas. (ii) True: UW–Madison researchers 3D-printed functional human brain tissue whose neurons form networks and communicate (Cell Stem Cell, Feb 2024). (iii) False: COP28 in Dubai ended on 13 Dec 2023, not 3 Dec.",
+      "sources": [
+        "https://www.qmul.ac.uk/news/latest-news/2024/se/mimas-surprise-tiny-moon-holds-young-ocean-beneath-icy-shell.html",
+        "https://www.waisman.wisc.edu/2024/02/01/uw-madison-researchers-first-to-3d-print-functional-human-brain-tissue/",
+        "https://www.npr.org/2023/12/13/1218125835/climate-talks-end-on-a-first-ever-call-for-the-world-to-move-away-from-fossil-fu"
+      ]
+    }
+  },
+  "topics": {
+    "3": "history",
+    "11": "geography",
+    "12": "geography",
+    "13": "geography",
+    "14": "geography",
+    "15": "geography",
+    "16": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "economics",
+    "21": "civics",
+    "24": "civics",
+    "25": "civics",
+    "26": "constitution",
+    "27": "constitution",
+    "29": "civics",
+    "30": "constitution",
+    "31": "arts-culture",
+    "32": "arts-culture",
+    "33": "arts-culture",
+    "34": "arts-culture",
+    "35": "arts-culture",
+    "36": "arts-culture",
+    "37": "arts-culture",
+    "38": "history",
+    "41": "computer",
+    "42": "computer",
+    "43": "computer",
+    "44": "computer",
+    "45": "computer",
+    "46": "science-tech",
+    "47": "science-tech",
+    "48": "science-tech",
+    "49": "science-tech",
+    "50": "current-affairs",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "english",
+    "72": "english",
+    "73": "english",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}
