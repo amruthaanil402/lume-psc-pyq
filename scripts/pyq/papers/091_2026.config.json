@@ -1,0 +1,243 @@
+{
+  "title": "Assistant (Universities in Kerala), 14 Oct 2026 (Question Code 091/2026)",
+  "idPrefix": "ua-2026-091",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "റെ⟨¸⟩ി",
+      "റെഡ്ഡി"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "University Assistant",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "454/2025",
+    "date": "2026-10-14",
+    "paperCode": "091/2026",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Malayalam.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-11/final_key_malayalam.pdf"
+  },
+  "exclude": {
+    "6": "current affairs that could not be fact-checked as worded (June–July 2026 Jantar Mantar protests)",
+    "25": "office-holders (members of state commissions)",
+    "35": "forecast changed: the key's 'until February 2027' was WMO's September 2026 outlook; its December 2026 update says at least March 2027",
+    "40": "chemical formulae lost their subscripts",
+    "49": "current affairs that could not be fact-checked (mSahajeevanam portal)",
+    "74": "roots or fractions lost in text extraction",
+    "75": "roots or fractions lost in text extraction",
+    "76": "roots or fractions lost in text extraction",
+    "80": "roots or fractions lost in text extraction"
+  },
+  "joins": [
+    "ഉണ്ടാ|യിട്ടുണ്ട്.",
+    "വിശദീ|കരിക്കുന്നത്",
+    "സംസ്ഥാന|ങ്ങളുടെയും",
+    "വർദ്ധി|പ്പിക്കാനാണ്",
+    "ന്യായാധി|പനാകരുത്.",
+    "പുറപ്പെടു|വിക്കുന്നതിനുമുള്ള",
+    "തത്വ|ങ്ങൾ",
+    "കവി|ഞ്ഞ്",
+    "കോടതി|യിലേക്ക്",
+    "അധികാരമാണുള്ള|തെന്ന്",
+    "മെറ്റബോളി|സത്തെ",
+    "അൽകാര|സിനെ",
+    "പ്രസ്താവന|കളിൽ",
+    "ഏതാണ്/ഏതൊക്കെ|യാണ്",
+    "സർവകലാ|ശാലകൾ"
+  ],
+  "fixes": {
+    "9": {
+      "fixedOrder": true,
+      "question": "താഴെ പറയുന്ന വാദവും കാരണവും പരിഗണിക്കുക.\nവാദം (A) : മിതശീതോഷ്ണ ഇലപൊഴിയും വനങ്ങൾ ശരത്കാലത്ത് ഇലകൾ പൊഴിക്കുന്നു.\nകാരണം (R) : മിതമായ മഴ ലഭിക്കുന്ന പ്രദേശങ്ങളിലാണ് ഈ വനങ്ങൾ കാണപ്പെടുന്നത്."
+    },
+    "21": {
+      "fixedOrder": true,
+      "question": "താഴെ പറയുന്ന വാദവും കാരണവും പരിഗണിക്കുക.\nവാദം (A) : ഇന്ത്യയുടെ രാഷ്ട്രപതി പാർലമെന്റിന്റെ ഏതെങ്കിലും ഒരു സഭയിലെയും അംഗമല്ല.\nകാരണം (R) : ഇന്ത്യൻ ഭരണഘടന പ്രകാരം പാർലമെന്റ് രാഷ്ട്രപതിയും പാർലമെന്റിന്റെ രണ്ട് സഭകളും ചേർന്നതാണ്."
+    },
+    "31": {
+      "fixedOrder": true
+    },
+    "58": {
+      "fixedOrder": true
+    },
+    "61": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {
+    "18": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 (VB-G RAM G) replaces MGNREGA and guarantees each rural household 125 days of unskilled wage employment in a financial year.",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2205734",
+        "https://www.newsonair.gov.in/president-murmu-assents-to-vb-g-ram-g-bill-2025"
+      ]
+    },
+    "39": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "ISRO's SpaDeX mission (launched 30 Dec 2024) achieved autonomous docking in January 2025 and undocking in March 2025, making India the fourth country to dock spacecraft.",
+      "sources": [
+        "https://www.isro.gov.in/mission_SpaDeX.html"
+      ]
+    },
+    "45": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "At the 2026 US Open, Ben Shelton beat defending champion Carlos Alcaraz in the quarter-final on 9 September 2026, in five sets.",
+      "sources": [
+        "https://www.atptour.com/en/news/alcaraz-shelton-us-open-2026-qf",
+        "https://www.aljazeera.com/sports/2026/9/9/ben-shelton-shocks-carlos-alcaraz-in-five-sets-to-win-us-open-quarterfinal"
+      ]
+    },
+    "50": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Ethiopian Prime Minister Abiy Ahmed Ali represented Ethiopia at the 18th BRICS Summit in New Delhi (12–13 Sep 2026) and held talks with PM Modi.",
+      "sources": [
+        "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-pm-of-the-federal-democratic-republic-of-ethiopia-on-the-sidelines-of-the-brics-summit-in-new-delhi/",
+        "https://allafrica.com/stories/202609140073.html"
+      ]
+    },
+    "54": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "NPCI was reported in 2026 to be building a framework (the Unified Agent Protocol) that lets registered AI agents make small UPI payments for users: agentic-AI-enabled digital payments.",
+      "sources": [
+        "https://www.outlookbusiness.com/economy/india-plans-ai-powered-upi-payments-framework-through-unified-agent-protocol",
+        "https://inc42.com/buzz/npci-to-launch-agentic-payments-on-upi-report/"
+      ]
+    },
+    "55": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Jago is the Ministry of Tribal Affairs' AI conversational assistant for information on tribal welfare schemes, launched in August 2026 at the National Conclave on Tribal Languages & Museums in Mysuru.",
+      "sources": [
+        "https://www.sanskritiias.com/current-affairs/national-conclave-on-tribal-languages-museums-2026-adi-vaani-platform-and-ai-bot-jago-launched",
+        "https://vajiramandravi.com/current-affairs/jago-ai-assistant/"
+      ]
+    },
+    "70": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Bangladesh joined the India-led International Big Cat Alliance as its 27th member in June 2026.",
+      "sources": [
+        "https://visionias.in/current-affairs/news-today/2026-06-25/environment/bangladesh-joined-the-international-big-cat-alliance-ibca-as-its-27th-member-country",
+        "https://www.gktoday.in/bangladesh-joins-international-big-cat-alliance/"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "4": "history",
+    "5": "history",
+    "7": "geography",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "constitution",
+    "20": "constitution",
+    "21": "constitution",
+    "22": "constitution",
+    "23": "constitution",
+    "24": "constitution",
+    "26": "kerala-governance",
+    "27": "constitution",
+    "28": "constitution",
+    "29": "constitution",
+    "30": "constitution",
+    "31": "biology-health",
+    "32": "biology-health",
+    "33": "biology-health",
+    "34": "economics",
+    "36": "physics",
+    "37": "physics",
+    "38": "physics",
+    "39": "physics",
+    "41": "chemistry",
+    "42": "chemistry",
+    "43": "physics",
+    "44": "arts-culture",
+    "45": "current-affairs",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "50": "current-affairs",
+    "51": "computer",
+    "52": "computer",
+    "53": "computer",
+    "54": "current-affairs",
+    "55": "current-affairs",
+    "56": "education",
+    "57": "education",
+    "58": "education",
+    "59": "education",
+    "60": "education",
+    "61": "education",
+    "62": "education",
+    "63": "education",
+    "64": "education",
+    "65": "education",
+    "66": "education",
+    "67": "education",
+    "68": "education",
+    "70": "current-affairs",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "74": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "78": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

@@ -26,6 +26,8 @@ import * as degreeTopics from "./degree/topics";
 import { papers as degreePapers } from "./degree/questions";
 import * as secasstTopics from "./secasst/topics";
 import { papers as secasstPapers } from "./secasst/questions";
+import * as univTopics from "./univ/topics";
+import { papers as univPapers } from "./univ/questions";
 
 export const banks = {
   ldc: {
@@ -144,5 +146,14 @@ export const banks = {
     topicGroups: secasstTopics.topicGroups,
     topics: secasstTopics.topics,
     papers: secasstPapers,
+  },
+  "university-assistant": {
+    id: "university-assistant",
+    name: "University Assistant",
+    short: "University Asst",
+    syllabusRef: univTopics.SYLLABUS_REF,
+    topicGroups: univTopics.topicGroups,
+    topics: univTopics.topics,
+    papers: univPapers,
   },
 };
