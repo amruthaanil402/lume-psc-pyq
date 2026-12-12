@@ -1,0 +1,189 @@
+{
+  "title": "L P School Teacher (Malayalam Medium), Education, Cat. 212/2023 etc., 20 Jul 2024 (Question Code 088/2024)",
+  "idPrefix": "lp-2024-088",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "⟨‰⟩",
+      "ബ്ബ"
+    ],
+    [
+      "⟨Û⟩",
+      "മ്ല"
+    ],
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "yQ",
+      "ങ്"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "LP School Teacher",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "212/2023",
+    "date": "2024-07-20",
+    "paperCode": "088/2024",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-07/88-24%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-08/88-24.pdf"
+  },
+  "exclude": {
+    "10": "deleted by the PSC in the final answer key",
+    "11": "deleted by the PSC in the final answer key",
+    "12": "asks for a current office-holder (ICHR chairman)",
+    "13": "deleted by the PSC in the final answer key",
+    "18": "could not be fact-checked as worded (first state to put the Preamble in school textbooks)",
+    "19": "dated ranking (women's representation in state assemblies)",
+    "26": "needs the figure (Wheatstone bridge)",
+    "45": "could not be fact-checked as worded (first export of bird's eye chilli)",
+    "46": "maths symbols, fractions or exponents were lost in text extraction",
+    "47": "maths symbols, fractions or exponents were lost in text extraction",
+    "49": "maths symbols, fractions or exponents were lost in text extraction"
+  },
+  "fixes": {
+    "17": {
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "Read the passage and answer the question.\n\nLike a good conversation, a good public speech is tuned to listeners. As you converse with people in social situations, you learn to monitor their reactions. If they look confused, you try to explain yourself more clearly. you may even give an example or tell a story. If they frown, you may replace an idea or present evidence that supports your views. If they smile or nod, you may feel you have the green light to develop your thoughts. If good conversations are interactive and audience centred, effective speeches are even more so.\n\nWhat should a speaker do if the listeners disagree with him/her ?"
+    },
+    "82": {
+      "question": "Read the passage and answer the question.\n\nLike a good conversation, a good public speech is tuned to listeners. As you converse with people in social situations, you learn to monitor their reactions. If they look confused, you try to explain yourself more clearly. you may even give an example or tell a story. If they frown, you may replace an idea or present evidence that supports your views. If they smile or nod, you may feel you have the green light to develop your thoughts. If good conversations are interactive and audience centred, effective speeches are even more so.\n\nWhat is the main theme of the passage ?"
+    },
+    "83": {
+      "question": "Read the passage and answer the question.\n\nLike a good conversation, a good public speech is tuned to listeners. As you converse with people in social situations, you learn to monitor their reactions. If they look confused, you try to explain yourself more clearly. you may even give an example or tell a story. If they frown, you may replace an idea or present evidence that supports your views. If they smile or nod, you may feel you have the green light to develop your thoughts. If good conversations are interactive and audience centred, effective speeches are even more so.\n\nThe term “green light” indicates that the speaker"
+    },
+    "100": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {
+    "27": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "ISRO launched XPoSat (X-ray Polarimeter Satellite), India's first polarimetry mission to study black holes and neutron stars, on PSLV-C58 on 1 January 2024.",
+      "sources": [
+        "ISRO, PSLV-C58 / XPoSat mission page (isro.gov.in)"
+      ]
+    },
+    "28": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Aditya-L1 sits at the Sun–Earth L1 point about 1.5 million km from Earth, carries seven payloads and observes the photosphere, chromosphere and corona; all three statements are correct.",
+      "sources": [
+        "ISRO, Aditya-L1 mission page (isro.gov.in)"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "14": "geography",
+    "15": "constitution",
+    "16": "geography",
+    "17": "sociology",
+    "20": "physics",
+    "21": "physics",
+    "22": "physics",
+    "23": "physics",
+    "24": "physics",
+    "25": "physics",
+    "27": "current-affairs",
+    "28": "current-affairs",
+    "29": "chemistry",
+    "30": "chemistry",
+    "31": "chemistry",
+    "32": "chemistry",
+    "33": "chemistry",
+    "34": "chemistry",
+    "35": "chemistry",
+    "36": "chemistry",
+    "37": "physics",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "biology-health",
+    "41": "biology-health",
+    "42": "biology-health",
+    "43": "biology-health",
+    "44": "biology-health",
+    "48": "maths-reasoning",
+    "50": "maths-reasoning",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "pedagogy",
+    "62": "pedagogy",
+    "63": "pedagogy",
+    "64": "pedagogy",
+    "65": "pedagogy",
+    "66": "pedagogy",
+    "67": "pedagogy",
+    "68": "pedagogy",
+    "69": "pedagogy",
+    "70": "pedagogy",
+    "71": "pedagogy",
+    "72": "pedagogy",
+    "73": "pedagogy",
+    "74": "pedagogy",
+    "75": "pedagogy",
+    "76": "pedagogy",
+    "77": "pedagogy",
+    "78": "pedagogy",
+    "79": "pedagogy",
+    "80": "pedagogy",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

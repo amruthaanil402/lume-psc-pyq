@@ -1,0 +1,179 @@
+{
+  "title": "L P School Teacher (Malayalam Medium), Education, 28 Apr 2022 (Question Code 045/2022)",
+  "idPrefix": "lp-2022-045",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "⟨‰⟩",
+      "ബ്ബ"
+    ],
+    [
+      "⟨Û⟩",
+      "മ്ല"
+    ],
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "yQ",
+      "ങ്"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "LP School Teacher",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "date": "2022-04-28",
+    "paperCode": "045/2022",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-04/qp_4.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-05/045_2022.pdf"
+  },
+  "exclude": {
+    "11": "current affairs from a pre-2024 paper (2021 Nobel Prize in Economics); only 2024+ current affairs are used",
+    "12": "current affairs from a pre-2024 paper (National Achievement Survey 2021); only 2024+ current affairs are used",
+    "18": "asks for a current office-holder (RBI governor)",
+    "19": "current affairs from a pre-2024 paper (2021 Mars missions); only 2024+ current affairs are used",
+    "28": "dated count (exoplanets found so far)",
+    "33": "ion charges lost in text extraction",
+    "37": "current affairs from a pre-2024 paper (2021 Nobel Prize in Chemistry); only 2024+ current affairs are used",
+    "44": "current affairs from a pre-2024 paper (Omicron variant, 2021); only 2024+ current affairs are used",
+    "60": "maths symbols, fractions or exponents were lost in text extraction"
+  },
+  "fixes": {
+    "48": {
+      "question": "താഴെ കൊടുത്തിരിക്കുന്ന 2 നിരകളിൽ നിന്നും ശരിയായത് തിരഞ്ഞെടുക്കുക :\n(i) 24 എന്ന സംഖ്യയുടെ പോസിറ്റീവ് ആയ ഘടകങ്ങളുടെ എണ്ണം – (p) 8\n(ii) 24 കൊണ്ട് പൂർണ്ണമായി ഹരിക്കാൻ പറ്റിയ സംഖ്യ – (q) 384\n(iii) 11 കൊണ്ട് പൂർണ്ണമായി ഹരിക്കാൻ പറ്റിയ സംഖ്യ – (r) 988592\n(iv) 1 മുതൽ 25 വരെയുള്ള അഭാജ്യസംഖ്യകളുടെ എണ്ണം – (s) 9"
+    },
+    "72": {
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "Read the passage and answer the question.\n\nIn course of time, we found that we simply couldn't do without the old lady. She cooked for us, tended the child, gave us necessary courage when the child had fever or stomach-ache and we became distraught; she knew a lot of tricks about children's health, she grew very fond of the child and took her out and kept her very happy. She established herself as a benign elder at home, and for us it meant a great deal. Her devotion to the child enabled me to take my wife twice or thrice a month to a picture, on a walk along the river, or out shopping. My wife grew very fond of her and called her ‘‘Granny,’’ so did Leela. But Susila had a price to pay for this pleasure. She lost her supremacy over the kitchen and the store. The levels in the containers at the store went down in other ways than my wife calculated. Susila protested and fought against it for some time, but the old lady had her own way of brushing aside our objections. And Susila adjusted her own outlook in the matter. ‘‘Didn’t I bargain for a waste of four rupees a month? Well, it is not so hard, because she wastes only three rupees...’’ Our provision bill fluctuated by only three rupees, and it was a small price to pay for the great company and service of the old lady, who lived on one meal a day, just a handful of cooked rice and buttermilk. It was a wonder how she found the energy for so much activity. My wife often sat down with her in order to induce her to eat well, but it was of no avail.\n\nWhat was the price that Susila had to pay for having the old lady at home?"
+    },
+    "82": {
+      "question": "Read the passage and answer the question.\n\nIn course of time, we found that we simply couldn't do without the old lady. She cooked for us, tended the child, gave us necessary courage when the child had fever or stomach-ache and we became distraught; she knew a lot of tricks about children's health, she grew very fond of the child and took her out and kept her very happy. She established herself as a benign elder at home, and for us it meant a great deal. Her devotion to the child enabled me to take my wife twice or thrice a month to a picture, on a walk along the river, or out shopping. My wife grew very fond of her and called her ‘‘Granny,’’ so did Leela. But Susila had a price to pay for this pleasure. She lost her supremacy over the kitchen and the store. The levels in the containers at the store went down in other ways than my wife calculated. Susila protested and fought against it for some time, but the old lady had her own way of brushing aside our objections. And Susila adjusted her own outlook in the matter. ‘‘Didn’t I bargain for a waste of four rupees a month? Well, it is not so hard, because she wastes only three rupees...’’ Our provision bill fluctuated by only three rupees, and it was a small price to pay for the great company and service of the old lady, who lived on one meal a day, just a handful of cooked rice and buttermilk. It was a wonder how she found the energy for so much activity. My wife often sat down with her in order to induce her to eat well, but it was of no avail.\n\nWhich of the following alternatives means ‘benign’?"
+    },
+    "83": {
+      "question": "Read the passage and answer the question.\n\nIn course of time, we found that we simply couldn't do without the old lady. She cooked for us, tended the child, gave us necessary courage when the child had fever or stomach-ache and we became distraught; she knew a lot of tricks about children's health, she grew very fond of the child and took her out and kept her very happy. She established herself as a benign elder at home, and for us it meant a great deal. Her devotion to the child enabled me to take my wife twice or thrice a month to a picture, on a walk along the river, or out shopping. My wife grew very fond of her and called her ‘‘Granny,’’ so did Leela. But Susila had a price to pay for this pleasure. She lost her supremacy over the kitchen and the store. The levels in the containers at the store went down in other ways than my wife calculated. Susila protested and fought against it for some time, but the old lady had her own way of brushing aside our objections. And Susila adjusted her own outlook in the matter. ‘‘Didn’t I bargain for a waste of four rupees a month? Well, it is not so hard, because she wastes only three rupees...’’ Our provision bill fluctuated by only three rupees, and it was a small price to pay for the great company and service of the old lady, who lived on one meal a day, just a handful of cooked rice and buttermilk. It was a wonder how she found the energy for so much activity. My wife often sat down with her in order to induce her to eat well, but it was of no avail.\n\nWhat made the narrator and his wife wonder?"
+    },
+    "84": {
+      "question": "Find the part of the sentence that has an error. If there is no error, choose “No error”.\nHe replied, his father has lived in Mumbai since ten years."
+    },
+    "85": {
+      "question": "Choose the word nearest in meaning to ‘mutual’ in this sentence:\nThe conflict between the factory owner and workers was resolved by a mutual agreement."
+    },
+    "88": {
+      "fixedOrder": true
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "13": "geography",
+    "14": "geography",
+    "15": "sociology",
+    "16": "economics",
+    "17": "constitution",
+    "20": "physics",
+    "21": "physics",
+    "22": "physics",
+    "23": "physics",
+    "24": "physics",
+    "25": "physics",
+    "26": "physics",
+    "27": "physics",
+    "29": "chemistry",
+    "30": "chemistry",
+    "31": "chemistry",
+    "32": "chemistry",
+    "34": "chemistry",
+    "35": "chemistry",
+    "36": "chemistry",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "biology-health",
+    "41": "biology-health",
+    "42": "biology-health",
+    "43": "biology-health",
+    "45": "biology-health",
+    "46": "maths-reasoning",
+    "47": "maths-reasoning",
+    "48": "maths-reasoning",
+    "49": "maths-reasoning",
+    "50": "maths-reasoning",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "61": "pedagogy",
+    "62": "pedagogy",
+    "63": "pedagogy",
+    "64": "pedagogy",
+    "65": "pedagogy",
+    "66": "pedagogy",
+    "67": "pedagogy",
+    "68": "pedagogy",
+    "69": "pedagogy",
+    "70": "pedagogy",
+    "71": "pedagogy",
+    "72": "pedagogy",
+    "73": "pedagogy",
+    "74": "pedagogy",
+    "75": "pedagogy",
+    "76": "pedagogy",
+    "77": "pedagogy",
+    "78": "pedagogy",
+    "79": "pedagogy",
+    "80": "pedagogy",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

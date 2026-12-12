@@ -32,6 +32,8 @@ import * as siTopics from "./si/topics";
 import { papers as siPapers } from "./si/questions";
 import * as boardTopics from "./board/topics";
 import { papers as boardPapers } from "./board/questions";
+import * as lpupTopics from "./lpup/topics";
+import { papers as lpupPapers } from "./lpup/questions";
 
 export const banks = {
   ldc: {
@@ -177,5 +179,14 @@ export const banks = {
     topicGroups: boardTopics.topicGroups,
     topics: boardTopics.topics,
     papers: boardPapers,
+  },
+  "lp-up": {
+    id: "lp-up",
+    name: "LP / UP School Teacher",
+    short: "LP / UP Teacher",
+    syllabusRef: lpupTopics.SYLLABUS_REF,
+    topicGroups: lpupTopics.topicGroups,
+    topics: lpupTopics.topics,
+    papers: lpupPapers,
   },
 };

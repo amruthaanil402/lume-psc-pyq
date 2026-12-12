@@ -1,0 +1,230 @@
+{
+  "title": "U P School Teacher (Malayalam Medium), Education, Cat. 707/2023, 6 Jul 2024 (Question Code 080/2024)",
+  "idPrefix": "up-2024-080",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "⟨‰⟩",
+      "ബ്ബ"
+    ],
+    [
+      "⟨Û⟩",
+      "മ്ല"
+    ],
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "yQ",
+      "ങ്"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "UP School Teacher",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "707/2023",
+    "date": "2024-07-06",
+    "paperCode": "080/2024",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-07/80-24%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-08/80-24.pdf"
+  },
+  "exclude": {
+    "21": "needs the figure (the magnet)",
+    "25": "the answer option (F/4) lost its fraction in text extraction",
+    "29": "isotope notation lost in text extraction",
+    "30": "deleted by the PSC in the final answer key",
+    "33": "chemical formulae lost their subscripts",
+    "44": "dated (\"the newest Covid vaccine\")",
+    "46": "maths symbols, fractions or exponents were lost in text extraction",
+    "47": "maths symbols, fractions or exponents were lost in text extraction",
+    "50": "maths symbols, fractions or exponents were lost in text extraction",
+    "54": "deleted by the PSC in the final answer key",
+    "58": "maths symbols, fractions or exponents were lost in text extraction",
+    "82": "deleted by the PSC in the final answer key"
+  },
+  "fixes": {
+    "17": {
+      "fixedOrder": true
+    },
+    "41": {
+      "fixedOrder": true
+    },
+    "51": {
+      "fixedOrder": true
+    },
+    "64": {
+      "fixedOrder": true
+    },
+    "73": {
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "Read the passage and answer the question.\n\n“When I became the owner of a tiny little piece of this wide earth, I felt very happy. It was a two acre plot with coconut palms and an old house where we could live. Those were the days when the price of coconuts was going up and I was in high spirits at the thought of the palms laden with coconuts.”\n\nThe price of ______was going up."
+    },
+    "87": {
+      "question": "Complete the sentence with the correct tense form of the verb.\nIf you are a painter"
+    },
+    "88": {
+      "question": "Complete the sentence with the correct tense form of the verb.\nWhenever he found himself alone"
+    }
+  },
+  "factCheck": {
+    "11": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "ISRO's Reusable Launch Vehicle technology demonstrator is named Pushpak; it made autonomous landing experiments in March and June 2024.",
+      "sources": [
+        "ISRO, RLV-LEX-02 and LEX-03 press releases (isro.gov.in)"
+      ]
+    },
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Mission Divyastra (11 March 2024) was the first flight test of an Agni-5 missile with Multiple Independently Targetable Re-entry Vehicle (MIRV) technology.",
+      "sources": [
+        "PIB, Ministry of Defence, 11 March 2024"
+      ]
+    },
+    "18": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "The National Green Tribunal imposed an environmental compensation of ₹100 crore on Kochi Corporation over the March 2023 Brahmapuram waste-plant fire.",
+      "sources": [
+        "National Green Tribunal order, 2023 (reported by The Hindu)"
+      ]
+    },
+    "19": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Utkela airport is in Kalahandi district, Odisha; it opened for UDAN flights in January 2023.",
+      "sources": [
+        "Ministry of Civil Aviation / PIB, January 2023"
+      ]
+    },
+    "91": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "UNESCO named Kozhikode a City of Literature on 31 October 2023, the first Indian city with that title.",
+      "sources": [
+        "UNESCO Creative Cities Network, 31 October 2023 designations"
+      ]
+    },
+    "97": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "M. Mukundan's Mayyazhippuzhayude Theerangalil was first published in 1974, so it reached its 50th year in 2024.",
+      "sources": [
+        "DC Books; The Hindu, 2024"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "11": "current-affairs",
+    "12": "current-affairs",
+    "13": "geography",
+    "14": "geography",
+    "15": "constitution",
+    "16": "sociology",
+    "17": "economics",
+    "18": "current-affairs",
+    "19": "current-affairs",
+    "20": "physics",
+    "22": "physics",
+    "23": "physics",
+    "24": "physics",
+    "26": "physics",
+    "27": "physics",
+    "28": "physics",
+    "31": "chemistry",
+    "32": "chemistry",
+    "34": "chemistry",
+    "35": "chemistry",
+    "36": "chemistry",
+    "37": "chemistry",
+    "38": "biology-health",
+    "39": "biology-health",
+    "40": "biology-health",
+    "41": "biology-health",
+    "42": "biology-health",
+    "43": "biology-health",
+    "45": "biology-health",
+    "48": "maths-reasoning",
+    "49": "maths-reasoning",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "53": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "57": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "pedagogy",
+    "62": "pedagogy",
+    "63": "pedagogy",
+    "64": "pedagogy",
+    "65": "pedagogy",
+    "66": "pedagogy",
+    "67": "pedagogy",
+    "68": "pedagogy",
+    "69": "pedagogy",
+    "70": "pedagogy",
+    "71": "pedagogy",
+    "72": "pedagogy",
+    "73": "pedagogy",
+    "74": "pedagogy",
+    "75": "pedagogy",
+    "76": "pedagogy",
+    "77": "pedagogy",
+    "78": "pedagogy",
+    "79": "pedagogy",
+    "80": "pedagogy",
+    "81": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "current-affairs",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

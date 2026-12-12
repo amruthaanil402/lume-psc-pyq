@@ -1,0 +1,185 @@
+{
+  "title": "U P School Teacher (Malayalam Medium), Education, 23 Apr 2022 (Question Code 042/2022)",
+  "idPrefix": "up-2022-042",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨ý⟩",
+      "ബ്ദ"
+    ],
+    [
+      "⟨‰⟩",
+      "ബ്ബ"
+    ],
+    [
+      "⟨Û⟩",
+      "മ്ല"
+    ],
+    [
+      "⟨þ⟩",
+      "സ്ല"
+    ],
+    [
+      "yQ",
+      "ങ്"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "UP School Teacher",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "date": "2022-04-23",
+    "paperCode": "042/2022",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-04/QN-42-22.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-05/f-ky_0.pdf"
+  },
+  "exclude": {
+    "2": "disputable key (pairs the Channar revolt with Ayyankali)",
+    "12": "dated statements (PISA rankings and participation)",
+    "19": "current affairs from a pre-2024 paper (Fugaku supercomputer); only 2024+ current affairs are used",
+    "21": "options are graphs (figures)",
+    "27": "dated (\"the newest\" ballistic missile)",
+    "34": "chemical equation lost in text extraction",
+    "35": "structural formulae lost in text extraction",
+    "39": "options are flow charts (figures)",
+    "44": "current affairs from a pre-2024 paper (2021 Nobel Prize in Medicine); only 2024+ current affairs are used",
+    "49": "maths symbols, fractions or exponents were lost in text extraction",
+    "50": "maths symbols, fractions or exponents were lost in text extraction",
+    "53": "maths symbols, fractions or exponents were lost in text extraction",
+    "57": "maths symbols, fractions or exponents were lost in text extraction"
+  },
+  "fixes": {
+    "10": {
+      "fixedOrder": true
+    },
+    "29": {
+      "fixedOrder": true
+    },
+    "30": {
+      "fixedOrder": true
+    },
+    "31": {
+      "fixedOrder": true
+    },
+    "34": {
+      "fixedOrder": true
+    },
+    "36": {
+      "fixedOrder": true
+    },
+    "80": {
+      "fixedOrder": true
+    },
+    "86": {
+      "fixedOrder": true
+    },
+    "99": {
+      "fixedOrder": true
+    },
+    "100": {
+      "fixedOrder": true
+    }
+  },
+  "topics": {
+    "1": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "economics",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "11": "constitution",
+    "13": "economics",
+    "14": "geography",
+    "15": "constitution",
+    "16": "sociology",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "20": "physics",
+    "22": "physics",
+    "23": "physics",
+    "24": "physics",
+    "25": "physics",
+    "26": "physics",
+    "28": "physics",
+    "29": "chemistry",
+    "30": "chemistry",
+    "31": "chemistry",
+    "32": "chemistry",
+    "33": "chemistry",
+    "36": "chemistry",
+    "37": "chemistry",
+    "38": "biology-health",
+    "40": "biology-health",
+    "41": "biology-health",
+    "42": "biology-health",
+    "43": "biology-health",
+    "45": "pedagogy",
+    "46": "maths-reasoning",
+    "47": "maths-reasoning",
+    "48": "maths-reasoning",
+    "51": "maths-reasoning",
+    "52": "maths-reasoning",
+    "54": "maths-reasoning",
+    "55": "maths-reasoning",
+    "56": "maths-reasoning",
+    "58": "maths-reasoning",
+    "59": "maths-reasoning",
+    "60": "maths-reasoning",
+    "61": "pedagogy",
+    "62": "pedagogy",
+    "63": "pedagogy",
+    "64": "pedagogy",
+    "65": "pedagogy",
+    "66": "pedagogy",
+    "67": "pedagogy",
+    "68": "pedagogy",
+    "69": "pedagogy",
+    "70": "pedagogy",
+    "71": "pedagogy",
+    "72": "pedagogy",
+    "73": "pedagogy",
+    "74": "pedagogy",
+    "75": "pedagogy",
+    "76": "pedagogy",
+    "77": "pedagogy",
+    "78": "pedagogy",
+    "79": "pedagogy",
+    "80": "pedagogy",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

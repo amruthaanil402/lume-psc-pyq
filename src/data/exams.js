@@ -42,7 +42,7 @@ export const examGroups = [
     id: "teaching-technical",
     label: "Teaching & technical",
     exams: [
-      { id: "lp-up", name: "LP / UP School Teacher", ml: "എൽ.പി./യു.പി. സ്കൂൾ ടീച്ചർ", status: "soon" },
+      { id: "lp-up", name: "LP / UP School Teacher", ml: "എൽ.പി./യു.പി. സ്കൂൾ ടീച്ചർ", status: "live" },
       { id: "hsa", name: "High School Teacher (HSA)", ml: "ഹൈസ്കൂൾ ടീച്ചർ", status: "soon" },
       { id: "staff-nurse", name: "Staff Nurse", ml: "സ്റ്റാഫ് നഴ്സ്", status: "soon" },
       { id: "jhi", name: "Junior Health Inspector", ml: "ജൂനിയർ ഹെൽത്ത് ഇൻസ്പെക്ടർ", status: "soon" },
