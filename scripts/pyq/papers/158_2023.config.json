@@ -1,0 +1,141 @@
+{
+  "title": "Sub Inspector of Police (Trainee) Main Examination, 23 Aug 2023 (Question Code 158/2023)",
+  "idPrefix": "si-2023-158",
+  "replace": [
+    [
+      "⟨†⟩",
+      "പ്ല"
+    ],
+    [
+      "⟨‡⟩",
+      "ബ്ല"
+    ],
+    [
+      "⟨˜⟩",
+      "ശ്ല"
+    ],
+    [
+      "⟨Á⟩",
+      "ത്ന"
+    ],
+    [
+      "ഞ്ജാ",
+      "ഞാ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Sub Inspector of Police",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "669/2022–671/2022",
+    "date": "2023-08-23",
+    "paperCode": "158/2023",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-08/qp_si__main__malayalam.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-10/158_2023_m_slsx.pdf"
+  },
+  "exclude": {
+    "4": "current affairs from a 2023 paper (only 2024+ current affairs are used)",
+    "26": "options lost their subscripts (B₃, B₆ …)",
+    "44": "Indian Penal Code question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "45": "Indian Penal Code question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "46": "Indian Penal Code question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "47": "Indian Penal Code question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "48": "Code of Criminal Procedure question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "49": "Code of Criminal Procedure question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "50": "Code of Criminal Procedure question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "51": "Code of Criminal Procedure question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "52": "Code of Criminal Procedure question: repealed on 1 July 2024 (now the BNS / BNSS / BSA)",
+    "55": "the key's answer (the Indian Penal Code) is outdated: the definitions are now in the BNS",
+    "63": "Indian Penal Code question (stalking): repealed on 1 July 2024 (now the BNS / BNSS / BSA)"
+  },
+  "fixes": {
+    "54": {
+      "fixedOrder": true
+    },
+    "59": {
+      "fixedOrder": true
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "5": "geography",
+    "6": "geography",
+    "7": "geography",
+    "8": "geography",
+    "11": "economics",
+    "13": "constitution",
+    "14": "constitution",
+    "15": "constitution",
+    "16": "constitution",
+    "17": "constitution",
+    "18": "constitution",
+    "19": "kerala-governance",
+    "20": "kerala-governance",
+    "21": "kerala-governance",
+    "22": "kerala-governance",
+    "23": "kerala-governance",
+    "24": "kerala-governance",
+    "25": "constitution",
+    "27": "biology-health",
+    "28": "biology-health",
+    "30": "biology-health",
+    "31": "biology-health",
+    "32": "kerala-governance",
+    "33": "maths-reasoning",
+    "34": "maths-reasoning",
+    "35": "maths-reasoning",
+    "36": "maths-reasoning",
+    "37": "maths-reasoning",
+    "38": "maths-reasoning",
+    "39": "maths-reasoning",
+    "40": "maths-reasoning",
+    "41": "maths-reasoning",
+    "42": "maths-reasoning",
+    "53": "it-act",
+    "54": "it-act",
+    "56": "it-act",
+    "57": "it-act",
+    "59": "rti",
+    "60": "rti",
+    "61": "it-act",
+    "62": "it-act",
+    "64": "it-act",
+    "65": "it-act",
+    "67": "cyber",
+    "68": "cyber",
+    "69": "cyber",
+    "70": "cyber",
+    "72": "psychology",
+    "73": "psychology",
+    "74": "psychology",
+    "75": "psychology",
+    "76": "psychology",
+    "77": "psychology",
+    "78": "psychology",
+    "79": "psychology",
+    "80": "psychology",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english",
+    "88": "english",
+    "89": "english",
+    "90": "english",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam"
+  }
+}

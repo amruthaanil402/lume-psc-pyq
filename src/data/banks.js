@@ -28,6 +28,8 @@ import * as secasstTopics from "./secasst/topics";
 import { papers as secasstPapers } from "./secasst/questions";
 import * as univTopics from "./univ/topics";
 import { papers as univPapers } from "./univ/questions";
+import * as siTopics from "./si/topics";
+import { papers as siPapers } from "./si/questions";
 
 export const banks = {
   ldc: {
@@ -155,5 +157,14 @@ export const banks = {
     topicGroups: univTopics.topicGroups,
     topics: univTopics.topics,
     papers: univPapers,
+  },
+  si: {
+    id: "si",
+    name: "Sub Inspector of Police",
+    short: "SI of Police",
+    syllabusRef: siTopics.SYLLABUS_REF,
+    topicGroups: siTopics.topicGroups,
+    topics: siTopics.topics,
+    papers: siPapers,
   },
 };
