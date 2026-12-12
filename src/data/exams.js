@@ -31,7 +31,7 @@ export const examGroups = [
     label: "Degree level",
     exams: [
       { id: "degree-prelims", name: "Degree Level Preliminary Exam", ml: "ബിരുദതലം പ്രാഥമിക പരീക്ഷ", status: "live" },
-      { id: "secretariat-assistant", name: "Secretariat Assistant", ml: "സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ്", status: "soon" },
+      { id: "secretariat-assistant", name: "Secretariat Assistant", ml: "സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ്", status: "live" },
       { id: "university-assistant", name: "University Assistant", ml: "യൂണിവേഴ്സിറ്റി അസിസ്റ്റന്റ്", status: "soon" },
       { id: "si", name: "Sub Inspector of Police", ml: "സബ് ഇൻസ്പെക്ടർ", status: "soon" },
       { id: "kas", name: "Kerala Administrative Service (KAS)", ml: "കെ.എ.എസ്.", status: "soon" },

@@ -1,0 +1,180 @@
+{
+  "title": "Assistant / Assistant Auditor (Secretariat, KPSC etc.) Main Examination, Paper I, 27 Sep 2025 (Question Code 122/2025)",
+  "idPrefix": "sa-2025-122",
+  "replace": [
+    [
+      "Gandhiji defined the salt laws",
+      "Gandhiji defied the salt laws"
+    ],
+    [
+      "VO max",
+      "VO₂ max"
+    ],
+    [
+      "1 st law",
+      "1st law"
+    ],
+    [
+      "2 nd law",
+      "2nd law"
+    ],
+    [
+      "3 rd law",
+      "3rd law"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "Secretariat Assistant",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "576/2024, 577/2024",
+    "date": "2025-09-27",
+    "paperCode": "122/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/122-2025-M-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr122_25_m.pdf"
+  },
+  "exclude": {
+    "60": "product lost in text extraction",
+    "61": "fractions lost in text extraction",
+    "64": "expression lost in text extraction",
+    "66": "options lost in text extraction",
+    "88": "with Q89–100, the Malayalam section: its pages have no readable text layer"
+  },
+  "fixes": {
+    "4": {
+      "fixedOrder": true,
+      "question": "Given below are two statements, one is labelled as Assertion [A] and the other is labelled as Reason [R].\nAssertion [A] : On 6 April 1930, Gandhiji defied the salt laws at Dandi.\nReason [R] : The Dandi march of Gandhiji was a result of the Gandhi-Irwin Pact.\nIn the context of the above two statements, which one of the following is correct?"
+    },
+    "78": {
+      "question": "They postponed the meeting due to an unexpected delay in processing the documents.\n(Pick a phrasal verb that can substitute the word ‘postponed’.)"
+    }
+  },
+  "factCheck": {
+    "14": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "Kannadippaya, the 'mirror mat' woven by tribal communities of Idukki and nearby forest areas, received a GI tag in April 2025, the first tribal handicraft from Kerala to get one (registration led by KFRI, Peechi).",
+      "sources": [
+        "https://kfri.res.in/noticeboard.asp?ID=2320",
+        "https://www.onmanorama.com/news/kerala/2025/06/12/kannadippaya-gi-tag-idukki-tribal-mat.html"
+      ]
+    },
+    "31": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "ISRO's SpaDeX (launched 30 Dec 2024, docked Jan 2025) used two small, similar satellites of about 220 kg each, SDX01 'Chaser' and SDX02 'Target', to demonstrate in-space docking, a technology needed for Chandrayaan-4. Statement D (a large, heavy craft docking with a small one) is incorrect.",
+      "sources": [
+        "https://www.isro.gov.in/mission_SpaDeX.html"
+      ]
+    },
+    "51": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "At the 38th National Games in Uttarakhand (Jan–Feb 2025): Sawan Barwal won the men's 10,000 m in 28:49.93, a new Games record; Dhinidhi Desinghu won seven swimming golds with Games records; Mehak Sharma won women's +87 kg weightlifting gold with three national records.",
+      "sources": [
+        "https://thebridge.in/athletics/national-games-animesh-kujur-gold-sawan-barwal-10000m-record-51978",
+        "https://www.outlookindia.com/sports/others/national-games-2025-wrap-srihari-nataraj-dhinidhi-desinghu-seven-swimming-gold-medals-karnataka-back-on-top-in-tally-four-weightlifting-records",
+        "https://theprint.in/sport/four-national-records-broken-in-weightlifting-three-by-punjabs-mehak-sharma/2477722"
+      ]
+    },
+    "53": {
+      "status": "verified",
+      "checkedOn": "2026-12-12",
+      "note": "India won six medals at the Paris 2024 Olympics: no gold, one silver (Neeraj Chopra, javelin) and five bronze.",
+      "sources": [
+        "https://olympics.com/en/news/paris-2024-olympics-india-medals-tally-winners-table"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "geography",
+    "9": "geography",
+    "10": "geography",
+    "11": "geography",
+    "12": "geography",
+    "13": "geography",
+    "14": "geography",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "economics",
+    "21": "economics",
+    "22": "biology-health",
+    "23": "biology-health",
+    "24": "biology-health",
+    "25": "biology-health",
+    "26": "biology-health",
+    "27": "biology-health",
+    "28": "biology-health",
+    "29": "physics",
+    "30": "physics",
+    "31": "physics",
+    "32": "physics",
+    "33": "physics",
+    "34": "physics",
+    "35": "physics",
+    "36": "chemistry",
+    "37": "chemistry",
+    "38": "chemistry",
+    "39": "chemistry",
+    "40": "chemistry",
+    "41": "chemistry",
+    "42": "chemistry",
+    "43": "arts-culture",
+    "44": "arts-culture",
+    "45": "arts-culture",
+    "46": "arts-culture",
+    "47": "arts-culture",
+    "48": "arts-culture",
+    "49": "arts-culture",
+    "50": "arts-culture",
+    "51": "sports",
+    "52": "sports",
+    "53": "sports",
+    "54": "computer",
+    "55": "computer",
+    "56": "computer",
+    "57": "computer",
+    "58": "computer",
+    "59": "computer",
+    "60": "maths-reasoning",
+    "61": "maths-reasoning",
+    "62": "maths-reasoning",
+    "63": "maths-reasoning",
+    "64": "maths-reasoning",
+    "65": "maths-reasoning",
+    "66": "maths-reasoning",
+    "67": "maths-reasoning",
+    "68": "maths-reasoning",
+    "69": "maths-reasoning",
+    "70": "maths-reasoning",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "74": "english",
+    "75": "english",
+    "76": "english",
+    "77": "english",
+    "78": "english",
+    "79": "english",
+    "80": "english",
+    "81": "english",
+    "82": "english",
+    "83": "english",
+    "84": "english",
+    "85": "english",
+    "86": "english",
+    "87": "english"
+  }
+}

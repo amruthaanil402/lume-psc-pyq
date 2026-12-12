@@ -24,6 +24,8 @@ import * as veoTopics from "./veo/topics";
 import { papers as veoPapers } from "./veo/questions";
 import * as degreeTopics from "./degree/topics";
 import { papers as degreePapers } from "./degree/questions";
+import * as secasstTopics from "./secasst/topics";
+import { papers as secasstPapers } from "./secasst/questions";
 
 export const banks = {
   ldc: {
@@ -133,5 +135,14 @@ export const banks = {
     topicGroups: degreeTopics.topicGroups,
     topics: degreeTopics.topics,
     papers: degreePapers,
+  },
+  "secretariat-assistant": {
+    id: "secretariat-assistant",
+    name: "Secretariat Assistant",
+    short: "Secretariat Asst",
+    syllabusRef: secasstTopics.SYLLABUS_REF,
+    topicGroups: secasstTopics.topicGroups,
+    topics: secasstTopics.topics,
+    papers: secasstPapers,
   },
 };
