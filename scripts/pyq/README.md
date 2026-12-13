@@ -21,6 +21,8 @@ npm install
    and maps it to Malayalam with the table for that font; unmapped glyphs come out as ⟦gid⟧ and need adding to the table.
    Hindi papers: the 2025 HSA Hindi paper's Shree-DevX-0001 is read by `kartika.mjs` too (its `DEVX` table); papers in the
    legacy ASCII Devanagari font SHREE-DEV-0708 (HSA Hindi 040/2022) go through `node devconvert.mjs paper.pdf`.
+   Arabic papers set in AlQalamQuranMajeedWeb (HSA Arabic 033/2024): `node kartika.mjs paper.pdf --rtl` (its `ARABIC` table; lines are
+   rebuilt right to left and the harakat attached to their words).
 2. **Answer key text.** The key PDF is plain text:
    ```powershell
    node extract.mjs key.pdf | Out-File -Encoding utf8 papers/069_2017_key.txt

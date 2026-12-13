@@ -1,0 +1,184 @@
+{
+  "title": "Part Time HST (Arabic), 19 Nov 2021 (Question Code 116/2021)",
+  "idPrefix": "hsar-2021-116",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Arabic",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "date": "2021-11-19",
+    "paperCode": "116/2021",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-11/qu.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-12/fky-116-21.pdf"
+  },
+  "exclude": {
+    "3": "deleted by the PSC in the final answer key",
+    "6": "2021 current affairs (Vijayanagara, Karnataka's 31st district)",
+    "9": "2021 current affairs (the Covid-19 vaccination drive)",
+    "15": "disputable key: statements 3 and 4 are correct (Digital India's motto is 'Power to Empower'; Stand-Up India began in 2016), yet the key calls all four incorrect",
+    "21": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "22": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "23": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "24": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "25": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "26": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "27": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "28": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "29": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "30": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "31": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "32": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "33": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "34": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "35": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "36": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "37": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "38": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "39": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "40": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "41": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "42": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "43": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "44": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "45": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "46": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "47": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "48": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "49": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "50": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "51": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "52": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "53": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "54": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "55": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "56": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "57": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "58": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "59": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "60": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "61": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "62": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "63": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "64": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "65": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "66": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "67": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "68": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "69": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "70": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "71": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "72": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "73": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "74": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "75": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "76": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "77": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "78": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "79": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "80": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "81": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "82": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "83": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "84": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "85": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "86": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "87": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "88": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "89": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "90": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "91": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "92": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "93": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "94": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "95": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "96": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "97": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "98": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "99": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF",
+    "100": "the paper's Arabic (Q21–100) is fully vocalised and its vowel marks cannot be placed reliably from the PDF"
+  },
+  "fixes": {
+    "1": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is / are incorrect?\n1. C.V. Kunjiraman started a school for low caste Hindus at Vellamanal\n2. Pandit Karuppan was not a Sanskrit Scholar\n3. Rajaram Mohan Roy challenged traditional Hindu culture\n4. Vagbhatananda founded Atmavidya Sangam"
+    },
+    "2": {
+      "fixedOrder": true,
+      "question": "With reference to Renaissance Movement in Kerala consider the following statements\n1. Vedadhikara Nirupanam is the work of Chattampi Swamikal\n2. Darsanamala is the work of Vaghbhatananda\n3. Atmanutapam is the work of Mar Kuriakose Elias Chavara\n4. Daivadasakam is the work of Sree Narayana Guru\nWhich of the statements given above is incorrect?"
+    },
+    "3": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. Gopala Krishna Gokhale was the political guru of Gandhi\n2. The Judge Broomfield presided over the trial of Gandhi in connection with non-\nCo-operation movement.\n3. Gandhi wore Khadi giving message of self-reliant\n4. Gandhi’s speech at Banaras Hindu University indicated that Indian Nationalism\nwas an elite phenomenon"
+    },
+    "4": {
+      "fixedOrder": true,
+      "question": "1. Gandhi gave advance notice to Viceroy Lord Irwin in connection with his salt\nsatyagraha.\n2. Salt March started from Sabarmathi Ashram\n3. The Third Round Table Conference was held in 1931\n4. The annual session of the Indian National Congress at Lahore (1929) passed the baton\nof leadership to the younger generations.\nWhich of the above statements is/are correct?"
+    },
+    "5": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. B.R. Ambedkar was the first Minister of Law and Justice of Independent India.\n2. B.R. Ambedkar founded Scheduled Caste Association\n3. Prakash Ambedkar was the grandson of B.R. Ambedkar\n4. Udayabhoomi is related to B.R. Ambedkar."
+    },
+    "6": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. The 31\nst\ndistrict of Karnataka is Vijayanagara\n2. Vijayanagara district consisted of six taluks.\n3. Vijaynagara district created for administrative convenience\n4. Hampi will not include in the new district"
+    },
+    "7": {
+      "fixedOrder": true,
+      "question": "In connection with globalization examine the following statements and find out the incorrect\nstatement?\n1. Integration of National economy\n2. No frontiers of states and continents\n3. Labour power increases in several dimensions\n4. The New global order"
+    },
+    "8": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. K.Kelappan started an indefinite fast in connection with Guruvayoor Satyagraha\n2. Al Islam was the monthly journal of Vakkam Abdul Khadir Maulavi\n3. The members of the Savarnajatha submitted their demands to Sreemulam\nThirunal\n4. T. K. Madhavan attended in the Coconada Congress"
+    },
+    "9": {
+      "fixedOrder": true,
+      "question": "Consider the following statements\n1. On 31\nst\nDecember 2019 novel strain of Coronavirus was reported in Wuhan.\n2. The term Coronavirus is derived from Latin word ‘Corona’ means crowd.\n3. India started its national vaccination programme on 16\nth\nJanuary 2021.\n4. Covaxin is manufactured by Serum Institute of India and Covishield\nmanufactured by Bharat Biotech.\nWhich of the above statement is/are incorrect?"
+    },
+    "10": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. Ganga rises from the Gangotri glacier in Uttarakhand.\n2. Bhagirathi meets Alakananda at Devaprayag.\n3. Yamuna was not a tributary of Ganga.\n4. Ranga Tsangpo is a tributary of the river Ganga"
+    },
+    "11": {
+      "fixedOrder": true,
+      "question": "Arrange the following in chronological order :\n1. Muthanga strike\n2. Thalasserry Pulpally armed strike\n3. Strike against Kasthoorirangan Report\n4. Arippa Land strike"
+    },
+    "12": {
+      "fixedOrder": true,
+      "question": "Consider the following :\n1. Quit Flows the Don − Mikhail Sholokov\n2. Doctor Zhivago − Chinua Achebe\n3. Things Fall Apart − Pasternak\n4. One hundred years of solitude − Gabriel Garcia Marquez\nWhich of the above pairs is/are correctly matched?"
+    },
+    "13": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. Cubism was developed by Andre Breton.\n2. Surrealism was developed by Pablo Picasso.\n3. The second phase of Cubism is called Synthetic Cubism.\n4. Op Art (Optical Art) developed in America"
+    },
+    "14": {
+      "fixedOrder": true,
+      "question": "Consider the following pairs :\n1. Boxing and fencing − Europe\n2. Judo, karate − Japan\n3. Mardhanikhel − India\n4. Krav Maga − Israel\nWhich of the above pairs is/are correctly matched?"
+    },
+    "15": {
+      "fixedOrder": true,
+      "question": "Which of the following statements is/are incorrect?\n1. Transform India into a digitally empowered society and knowledge\n2. Kerala Startup Mission (KSUM) is the nodal agency initiated by Kerala State.\n3. Motto of Digital India is power to empower.\n4. Stand up India scheme started in 2016."
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "7": "general-knowledge",
+    "8": "renaissance",
+    "10": "general-knowledge",
+    "11": "general-knowledge",
+    "12": "general-knowledge",
+    "13": "general-knowledge",
+    "14": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy"
+  }
+}

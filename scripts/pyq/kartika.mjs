@@ -9,7 +9,7 @@ import { PDFDocument, PDFName, PDFDict } from "pdf-lib";
 import * as fontkit from "fontkit";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { inflateSync } from "node:zlib";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 // glyph id -> Unicode. Kartika's Latin glyphs sit at char code − 29 (space 3, "(" 11, "." 17 …).
 export const GID = {
@@ -76,7 +76,12 @@ export function reorderDev(s) {
   return s.replace(CLUSTER, "$1ि").replace(/\u0001/g, "ि").replace(/इ\u0002/g, "ई").replace(REPH, "र्$1$2").replace(/\u0002/g, "")
     .replace(/अा/g, "आ").replace(/अो/g, "ओ").replace(/अौ/g, "औ").replace(/अॉ/g, "ऑ").replace(/एै/g, "ऐ").replace(/।।/g, "॥");
 }
-const TABLES = [[/Kartika/, KARTIKA], [/SHREE-MALX/, SHREE], [/Shree-DevX/i, DEVX]];
+// AlQalamQuranMajeedWeb (a full TrueType font with no glyph names; HSA Arabic 033/2024, 116/2021): every contextual
+// form maps to its base letter, read from a sheet of the embedded glyphs. The glyphs are drawn left to right, so
+// readArabic() puts each line back into reading order. 564 and 642 are kashida pieces. 126 / 127 are the drawn
+// ")" / "(", which are "(" / ")" in right-to-left text.
+const ARABIC = { gid: { 3: " ", 119: "!", 123: "%", 126: ")", 127: "(", 130: "،", 132: ".", 133: "/", 144: ":", 149: "؟", 151: "ء", 152: "آ", 153: "أ", 155: "إ", 157: "ا", 158: "ب", 159: "ة", 160: "ت", 161: "ث", 162: "ج", 163: "ح", 165: "د", 166: "ذ", 167: "ر", 168: "ز", 169: "س", 170: "ش", 171: "ص", 172: "ض", 173: "ط", 174: "ظ", 175: "ع", 176: "غ", 181: "ـ", 182: " ", 183: "ف", 184: "ق", 185: "ك", 186: "ل", 187: "م", 188: "ن", 190: "و", 192: "ي", 193: "ً", 194: "ٌ", 195: "ٍ", 196: "َ", 197: "ُ", 198: "ِ", 199: "ّ", 200: "ْ", 203: "ه", 248: "ـ", 252: "ٰ", 254: "ٔ", 255: "ك", 256: "ى", 259: "٠", 260: "١", 261: "٢", 262: "٣", 264: "٥", 265: "٦", 266: "٧", 267: "٨", 268: "٩", 273: "–", 275: "‘", 276: "’", 333: "ك", 334: "ك", 335: "ك", 344: "ب", 346: "ت", 348: "ث", 349: "ن", 350: "ي", 368: "ا", 369: "آ", 370: "أ", 371: "إ", 373: "ل", 374: "ل", 375: "ل", 380: "ا", 382: "أ", 393: "ك", 438: "أ", 440: "ؤ", 442: "إ", 445: "ئ", 446: "ئ", 448: "ا", 450: "ب", 451: "ب", 452: "ب", 454: "ة", 456: "ت", 457: "ت", 458: "ت", 460: "ث", 461: "ث", 462: "ث", 464: "ج", 465: "ج", 466: "ج", 468: "ح", 469: "ح", 470: "ح", 472: "خ", 473: "خ", 474: "خ", 476: "د", 478: "ذ", 480: "ر", 482: "ز", 484: "س", 485: "س", 486: "س", 488: "ش", 489: "ش", 490: "ش", 492: "ص", 493: "ص", 496: "ض", 497: "ض", 500: "ط", 501: "ط", 504: "ظ", 505: "ظ", 508: "ع", 509: "ع", 510: "ع", 512: "غ", 513: "غ", 514: "غ", 516: "ف", 517: "ف", 518: "ف", 520: "ق", 521: "ق", 522: "ق", 524: "ك", 528: "ل", 529: "ل", 530: "ل", 532: "م", 533: "م", 534: "م", 536: "ن", 537: "ن", 538: "ن", 541: "ه", 542: "ه", 544: "و", 546: "ى", 549: "ي", 550: "ي", 606: "ه", 607: "ه", 645: "ك", 646: "ك", 651: "ع", 652: "غ", 654: "ي", 655: "ب", 656: "ت", 657: "ث", 686: "ن", 688: "ب", 690: "ت", 692: "ث", 693: "ن", 694: "ي", 695: "ئ", 696: "ج", 697: "ح", 698: "خ", 702: "س", 706: "ض", 707: "ط", 708: "ظ", 709: "ع", 711: "ف", 712: "ق", 713: "ك", 716: "ل", 717: "م", 718: "ه", 720: "ى", 721: "ي", 724: "ئ", 776: "ب", 778: "ت", 781: "ن", 782: "ي", 783: "ئ", 784: "ج", 785: "ح", 790: "س", 791: "ش", 793: "ع", 795: "غ", 796: "ق", 797: "ك", 800: "ل", 801: "م", 802: "ه", 847: "ب", 848: "ب", 849: "ت", 850: "ت", 859: "ج", 860: "ج", 861: "ح", 862: "ح", 863: "خ", 864: "خ", 871: "س", 872: "س", 873: "ش", 874: "ش", 877: "ص", 878: "ض", 879: "ط", 881: "ع", 882: "ع", 884: "غ", 885: "ف", 886: "ف", 887: "ق", 888: "ق", 890: "ك", 895: "ل", 896: "ل", 897: "م", 898: "م", 901: "ب", 902: "ي", 903: "ن", 904: "ن", 912: "ئ", 914: "ب", 917: "ت", 921: "ن", 923: "ي", 925: "ئ", 2181: "٤", 2183: "٦", 2184: "٧", 564: "", 642: "" }, pre: {}, ra: -1, post: {}, latin: () => null };
+const TABLES = [[/Kartika/, KARTIKA], [/SHREE-MALX/, SHREE], [/Shree-DevX/i, DEVX], [/AlQalam/, ARABIC]];
 const tableFor = (name) => (TABLES.find(([re]) => re.test(name || "")) || [])[1];
 // Simple (non-CID) Kartika subsets come out as U+100000 + font index * 0x1000 + char code; CMAPS[font index] maps code -> gid.
 // Glyph tokens: CID fonts come out as U+E0000 + cid font no. × 0x1000 + CID (CID = glyph id),
@@ -116,26 +121,28 @@ export function decode(s, fonts = [], cmaps = {}, cidFonts = []) {
 // pdfjs gives text-content strings from ToUnicode; a patched copy of its worker returns Kartika glyphs as
 // U+F0000 + CID (the CID font, Identity-mapped so CID = glyph id) or U+100000 + font no. × 0x1000 + char code
 // (the simple TrueType subsets, whose code -> glyph id map is read from the embedded font's cmap).
-function patchedWorker() {
+export function patchedWorker() {
   const dir = new URL("./node_modules/pdfjs-dist/legacy/build/", import.meta.url);
-  const out = new URL("pdf.worker.glyphs.mjs", dir);
+  const out = new URL("pdf.worker.glyphs2.mjs", dir);
   if (!existsSync(fileURLToPath(out))) {
     const w = readFileSync(fileURLToPath(new URL("pdf.worker.mjs", dir)), "utf8");
     const from = "const glyphUnicode = glyph.unicode;";
-    if (!w.includes(from)) throw new Error("pdfjs worker changed: patch point not found");
-    writeFileSync(fileURLToPath(out), w.replace(from,
-      'const glyphUnicode = !/Kartika|SHREE-MALX|Shree-DevX/i.test(font.name||"") ? glyph.unicode : (() => { const key = font.composite ? "__kcid" : "__kfonts"; const r = (globalThis[key] ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint((font.composite ? 0xE0000 : 0x100000) + k * 0x1000 + glyph.originalCharCode); })();'));
+    const ws = "if (!keepWhiteSpace && category.isWhitespace) {";
+    if (!w.includes(from) || !w.includes(ws)) throw new Error("pdfjs worker changed: patch point not found");
+    // AlQalam subsets also map a letter to char code 32, which pdfjs would otherwise drop as a space.
+    writeFileSync(fileURLToPath(out), w.replace(ws, 'if (!keepWhiteSpace && category.isWhitespace && !/AlQalam/.test(font.name||"")) {').replace(from,
+      'const glyphUnicode = !/Kartika|SHREE-MALX|Shree-DevX|AlQalam/i.test(font.name||"") ? glyph.unicode : (() => { const key = font.composite ? "__kcid" : "__kfonts"; const r = (globalThis[key] ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint((font.composite ? 0xE0000 : 0x100000) + k * 0x1000 + glyph.originalCharCode); })();'));
   }
   return out.href;
 }
 
-async function simpleFontCmaps(bytes) {
+export async function simpleFontCmaps(bytes) {
   const doc = await PDFDocument.load(bytes, { ignoreEncryption: true }), cmaps = {};
   for (const [, obj] of doc.context.enumerateIndirectObjects()) {
     if (!(obj instanceof PDFDict) || String(obj.get(PDFName.of("Type"))) !== "/FontDescriptor") continue;
     const name = String(obj.get(PDFName.of("FontName"))).slice(1).replace(/#2C/g, ",");
     const ff = obj.get(PDFName.of("FontFile2"));
-    if (!name.includes("Kartika") || !ff) continue;
+    if (!/Kartika|AlQalam/.test(name) || !ff) continue;
     const st = doc.context.lookup(ff);
     let data = Buffer.from(st.contents);
     if (String(st.dict.get(PDFName.of("Filter"))).includes("Flate")) data = inflateSync(data);
@@ -151,10 +158,60 @@ async function simpleFontCmaps(bytes) {
   return cmaps;
 }
 
-if (process.argv[2]) {
+// Right-to-left pages (AlQalam Arabic): pdfjs gives one item per word, its glyphs in drawing order (left to right).
+// Lines that hold Arabic are rebuilt from the item positions: items right to left, each item's letters reversed, a
+// space where items do not touch. Zero-width items are marks (shadda, tanwin …) and go after the letter they sit over.
+const AR = /[\u0600-\u06FF]/;
+const MARK = /^[\u064B-\u0652\u0670\u0654]+$/;
+function arabicLine(items) {
+  const marks = items.filter((it) => MARK.test(it.d));
+  const words = items.filter((it) => !MARK.test(it.d)).sort((a, b) => b.x - a.x);
+  // Reverse each Arabic item, but keep digit runs (Latin or Arabic-Indic) in their drawn order.
+  const rev = (d) => d.match(/[0-9\u0660-\u0669]+|[^0-9\u0660-\u0669]/gu).reverse();
+  const parts = words.map((w) => ({ ...w, chars: AR.test(w.d) ? rev(w.d) : [...w.d] }));
+  for (const m of marks) {
+    const cands = parts.filter((p) => p.d.trim() && AR.test(p.d));
+    let w = cands.find((p) => m.x >= p.x && m.x <= p.x + p.w);
+    if (!w) w = cands.sort((p, q) => Math.abs(p.x + p.w / 2 - m.x) - Math.abs(q.x + q.w / 2 - m.x))[0];
+    if (!w) continue;
+    const k = Math.min(w.chars.length - 1, Math.max(0, Math.floor((1 - (m.x - w.x) / (w.w || 1)) * w.chars.length)));
+    w.chars[k] += m.d;
+  }
+  let out = "";
+  parts.forEach((p, k) => {
+    if (k) {
+      const q = parts[k - 1], gap = q.x - (p.x + p.w);
+      const bothArabic = AR.test(q.d) && AR.test(p.d);
+      if (gap > (bothArabic ? 6 : 1.5)) out += " ";
+    }
+    out += p.chars.join("");
+  });
+  return out;
+}
+async function readArabic(doc, bytes) {
+  const cmaps = await simpleFontCmaps(bytes);
+  let text = "";
+  for (let p = 1; p <= doc.numPages; p++) {
+    const tc = await (await doc.getPage(p)).getTextContent();
+    const items = tc.items.filter((it) => it.str !== "").map((it) => ({ x: it.transform[4], y: it.transform[5], w: it.width,
+      d: decode(it.str, globalThis.__kfonts || [], cmaps, globalThis.__kcid || []) }));
+    const lines = [];
+    for (const it of items) {
+      const l = lines.find((l) => Math.abs(l.y - it.y) <= 5);
+      if (l) l.items.push(it); else lines.push({ y: it.y, items: [it] });
+    }
+    lines.sort((a, b) => b.y - a.y);
+    for (const l of lines) text += (l.items.some((it) => AR.test(it.d)) ? arabicLine(l.items) : l.items.map((it) => it.d).join("")).replace(/ {2,}/g, " ").trim() + "\n";
+    text += `--- page ${p} ---\n`;
+  }
+  return text;
+}
+
+if (process.argv[2] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const bytes = readFileSync(process.argv[2]);
   GlobalWorkerOptions.workerSrc = patchedWorker();
   const doc = await getDocument({ data: new Uint8Array(bytes), isEvalSupported: false }).promise;
+  if (process.argv.includes("--rtl")) { process.stdout.write(await readArabic(doc, bytes)); process.exit(0); }
   let text = "";
   for (let p = 1; p <= doc.numPages; p++) {
     const tc = await (await doc.getPage(p)).getTextContent();

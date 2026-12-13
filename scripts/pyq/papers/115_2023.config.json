@@ -1,0 +1,221 @@
+{
+  "title": "HST (Arabic) / Part Time HST (Arabic), Cat. 550/2022 etc., 13 Jul 2023 (Question Code 115/2023)",
+  "idPrefix": "hsar-2023-115",
+  "replace": [
+    [
+      "delhi",
+      "Delhi"
+    ],
+    [
+      "muhammad",
+      "Muhammad"
+    ],
+    [
+      "maulana",
+      "Maulana"
+    ],
+    [
+      "hindu",
+      "Hindu"
+    ],
+    [
+      "m.G.",
+      "M.G."
+    ],
+    [
+      "mohammed",
+      "Mohammed"
+    ],
+    [
+      "d. Prasad",
+      "D. Prasad"
+    ],
+    [
+      "mumbai",
+      "Mumbai"
+    ],
+    [
+      "James mill",
+      "James Mill"
+    ],
+    [
+      "munshi",
+      "Munshi"
+    ],
+    [
+      "march",
+      "March"
+    ],
+    [
+      "Ram mohan",
+      "Ram Mohan"
+    ],
+    [
+      "lion of",
+      "Lion of"
+    ],
+    [
+      "marthandavarma",
+      "Marthandavarma"
+    ],
+    [
+      "Iron man",
+      "Iron Man"
+    ],
+    [
+      "mandela",
+      "Mandela"
+    ],
+    [
+      "Ramakrishna\nmission",
+      "Ramakrishna Mission"
+    ],
+    [
+      "Ramakrishna mission",
+      "Ramakrishna Mission"
+    ],
+    [
+      "National\nmovement",
+      "National Movement"
+    ],
+    [
+      "Indian unrest",
+      "Indian Unrest"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Arabic",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "550/2022",
+    "date": "2023-07-13",
+    "paperCode": "115/2023",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-07/qp__hst_arabic.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-09/115_2023.pdf"
+  },
+  "exclude": {
+    "6": "office-holder (the present tourism minister of Kerala)",
+    "16": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "17": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "18": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "19": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "20": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "21": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "22": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "23": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "24": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "25": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "26": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "27": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "28": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "29": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "30": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "31": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "32": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "33": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "34": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "35": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "36": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "37": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "38": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "39": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "40": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "41": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "42": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "43": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "44": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "45": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "46": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "47": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "48": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "49": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "50": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "51": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "52": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "53": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "54": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "55": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "56": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "57": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "58": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "59": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "60": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "61": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "62": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "63": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "64": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "65": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "66": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "67": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "68": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "69": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "70": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "71": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "72": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "73": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "74": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "75": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "76": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "77": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "78": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "79": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "80": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "81": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "82": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "83": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "84": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "85": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "86": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "87": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "88": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "89": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "90": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "91": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "92": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "93": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "94": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "95": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "96": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "97": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "98": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "99": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer",
+    "100": "the paper's Arabic pages (Q16–100) are drawn as outlines with no text layer"
+  },
+  "fixes": {
+    "4": {
+      "fixedOrder": true,
+      "question": "Which among the following statements are true in related to Ramakrishna Mission ?\n1) Ramakrishna Mission founded by Atma Ram Panduranga.\n2) It was founded in the year 1897.\n3) The organization mainly propagates the Hindu philosophy.\n4) The headquarters of Ramakrishna Mission is situated at Chennai in\nTamil Nadu."
+    },
+    "11": {
+      "fixedOrder": true,
+      "question": "Which among the following statements are true in related to Sarojini Naidu ?\n1) She is known as the Nightingale of India.\n2) She was born on 13th February 1889.\n3) Nagpur session in 1920 was presided by Sarojini Naidu.\n4) She was an Indian political activist and poet."
+    },
+    "13": {
+      "fixedOrder": true,
+      "question": "Which of the following pairs are wrongly matched ?\n1) Kerala Gandhi – K. Kelappan\n2) Lion of Kerala – Marthandavarma\n3) Iron Man of India – Sardar Valla Bhai Patel\n4) Frontier Gandhi – Nelson Mandela"
+    },
+    "15": {
+      "fixedOrder": true,
+      "question": "Match the newspapers with the leaders :\n1) Nation\n2) Voice of India\n3) Vandematharam\n4) Bombay Samachar\n\nA) Dadabhai Naoroji\nB) Fardunji Marzban\nC) Gopalakrishna Gokhale\nD) Lala Lajpath Rai"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "general-knowledge",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "7": "renaissance",
+    "8": "renaissance",
+    "9": "general-knowledge",
+    "10": "renaissance",
+    "11": "renaissance",
+    "12": "renaissance",
+    "13": "renaissance",
+    "14": "renaissance",
+    "15": "renaissance"
+  }
+}

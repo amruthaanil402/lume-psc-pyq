@@ -20,8 +20,8 @@
   --color-wrong: #d9473f;
   --color-wrong-soft: #fbe4e2;
 
-  --font-display: "Geist", "Noto Sans Malayalam", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", "Noto Sans Malayalam", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Geist", "Noto Sans Malayalam", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Malayalam", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
 
   --radius-chip: 12px;
   --radius-card: 20px;
@@ -54,8 +54,16 @@ body {
 }
 
 [lang="ml"],
-[lang="hi"] {
+[lang="hi"],
+[lang="ar"] {
   line-height: 1.75;
+}
+
+/* Arabic runs right to left; plaintext takes the direction from each line, so English lines in an Arabic question
+   (option labels such as "Only (ii)") stay left to right. */
+[lang="ar"] {
+  unicode-bidi: plaintext;
+  text-align: start;
 }
 
 :focus-visible {

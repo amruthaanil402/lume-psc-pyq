@@ -48,6 +48,8 @@ import * as hsmlTopics from "./hsamal/topics";
 import { papers as hsmlPapers } from "./hsamal/questions";
 import * as hshiTopics from "./hsahin/topics";
 import { papers as hshiPapers } from "./hsahin/questions";
+import * as hsarTopics from "./hsaarb/topics";
+import { papers as hsarPapers } from "./hsaarb/questions";
 
 export const banks = {
   ldc: {
@@ -265,5 +267,14 @@ export const banks = {
     topicGroups: hshiTopics.topicGroups,
     topics: hshiTopics.topics,
     papers: hshiPapers,
+  },
+  "hsa-arabic": {
+    id: "hsa-arabic",
+    name: "High School Teacher (Arabic)",
+    short: "HSA Arabic",
+    syllabusRef: hsarTopics.SYLLABUS_REF,
+    topicGroups: hsarTopics.topicGroups,
+    topics: hsarTopics.topics,
+    papers: hsarPapers,
   },
 };
