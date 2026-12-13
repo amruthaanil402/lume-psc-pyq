@@ -52,7 +52,7 @@ export const examGroups = [
         // one exam per subject; /exams/hsa lists them and each opens like any other exam once its bank exists
         subjects: [
           { id: "hsa-social-science", name: "Social Science", ml: "സാമൂഹ്യശാസ്ത്രം", status: "live" },
-          { id: "hsa-natural-science", name: "Natural Science", ml: "ജീവശാസ്ത്രം", status: "soon" },
+          { id: "hsa-natural-science", name: "Natural Science", ml: "ജീവശാസ്ത്രം", status: "live" },
           { id: "hsa-physical-science", name: "Physical Science", ml: "ഭൗതികശാസ്ത്രം", status: "soon" },
           { id: "hsa-maths", name: "Mathematics", ml: "ഗണിതശാസ്ത്രം", status: "soon" },
           { id: "hsa-english", name: "English", ml: "ഇംഗ്ലീഷ്", status: "soon" },

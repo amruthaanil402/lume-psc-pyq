@@ -36,6 +36,8 @@ import * as lpupTopics from "./lpup/topics";
 import { papers as lpupPapers } from "./lpup/questions";
 import * as hssTopics from "./hsass/topics";
 import { papers as hssPapers } from "./hsass/questions";
+import * as hsnTopics from "./hsans/topics";
+import { papers as hsnPapers } from "./hsans/questions";
 
 export const banks = {
   ldc: {
@@ -199,5 +201,14 @@ export const banks = {
     topicGroups: hssTopics.topicGroups,
     topics: hssTopics.topics,
     papers: hssPapers,
+  },
+  "hsa-natural-science": {
+    id: "hsa-natural-science",
+    name: "High School Teacher (Natural Science)",
+    short: "HSA Natural Science",
+    syllabusRef: hsnTopics.SYLLABUS_REF,
+    topicGroups: hsnTopics.topicGroups,
+    topics: hsnTopics.topics,
+    papers: hsnPapers,
   },
 };

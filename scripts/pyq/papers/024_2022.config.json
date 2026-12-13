@@ -1,0 +1,187 @@
+{
+  "title": "High School Assistant (Natural Science), Malayalam Medium, Education, 22 Feb 2022 (Question Code 024/2022)",
+  "idPrefix": "hsn-2022-024",
+  "replace": [
+    [
+      "⟨Û⟩",
+      "മ്ല"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Natural Science",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "date": "2022-02-22",
+    "paperCode": "024/2022",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-02/024_2022_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-03/fkey.pdf"
+  },
+  "exclude": {
+    "2": "deleted by the PSC in the final answer key",
+    "10": "deleted by the PSC in the final answer key",
+    "11": "current affairs from a pre-2024 paper (floating solar project); only 2024+ current affairs are used",
+    "12": "current affairs from a pre-2024 paper (first woman Chief Justice of a High Court, 2021); only 2024+ current affairs are used",
+    "13": "current affairs from a pre-2024 paper (Covid-19 vaccine approval); only 2024+ current affairs are used",
+    "14": "current affairs from a pre-2024 paper (Republic Day fly-past 2021); only 2024+ current affairs are used",
+    "15": "current affairs from a pre-2024 paper (Covid-19 vaccine exports); only 2024+ current affairs are used",
+    "32": "deleted by the PSC in the final answer key",
+    "95": "deleted by the PSC in the final answer key"
+  },
+  "fixes": {
+    "22": {
+      "fixedOrder": true
+    },
+    "24": {
+      "fixedOrder": true
+    },
+    "25": {
+      "fixedOrder": true
+    },
+    "28": {
+      "fixedOrder": true
+    },
+    "33": {
+      "fixedOrder": true
+    },
+    "38": {
+      "fixedOrder": true
+    },
+    "39": {
+      "fixedOrder": true
+    },
+    "41": {
+      "fixedOrder": true
+    },
+    "46": {
+      "fixedOrder": true
+    },
+    "51": {
+      "fixedOrder": true
+    },
+    "57": {
+      "fixedOrder": true
+    },
+    "59": {
+      "fixedOrder": true,
+      "question": "പരീക്ഷണശാലകളിൽ അണുനശീകരണത്തിനുപയോഗിക്കുന്ന ഓട്ടോക്ലേവിനുള്ളിലെ ജലത്തിന്റെ തിളനില :"
+    },
+    "62": {
+      "fixedOrder": true
+    },
+    "68": {
+      "question": "EcoRI എന്ന റസ്ട്രിക്ഷൻ എൻഡോ ന്യൂക്ലിയസിന്റെ റക്കഗ്നിഷൻ സീക്വൻസ് കണ്ടുപിടിക്കുക :"
+    },
+    "76": {
+      "fixedOrder": true
+    },
+    "87": {
+      "fixedOrder": true
+    },
+    "88": {
+      "fixedOrder": true
+    },
+    "89": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "8": "general-knowledge",
+    "9": "general-knowledge",
+    "10": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "cell-genetics",
+    "22": "plant-diversity",
+    "23": "plant-diversity",
+    "24": "plant-diversity",
+    "25": "plant-diversity",
+    "26": "plant-diversity",
+    "27": "plant-diversity",
+    "28": "plant-diversity",
+    "29": "plant-diversity",
+    "30": "plant-diversity",
+    "31": "plant-diversity",
+    "32": "plant-diversity",
+    "33": "plant-diversity",
+    "34": "plant-diversity",
+    "35": "plant-morphology",
+    "36": "plant-morphology",
+    "37": "plant-morphology",
+    "38": "plant-morphology",
+    "39": "plant-morphology",
+    "40": "plant-morphology",
+    "41": "plant-morphology",
+    "42": "plant-morphology",
+    "43": "plant-morphology",
+    "44": "plant-morphology",
+    "45": "plant-morphology",
+    "46": "plant-morphology",
+    "47": "plant-morphology",
+    "48": "plant-physiology",
+    "49": "plant-physiology",
+    "50": "plant-physiology",
+    "51": "plant-physiology",
+    "52": "cell-genetics",
+    "53": "cell-genetics",
+    "54": "cell-genetics",
+    "55": "cell-genetics",
+    "56": "cell-genetics",
+    "57": "ecology-evolution",
+    "58": "ecology-evolution",
+    "59": "plant-diversity",
+    "60": "cell-genetics",
+    "61": "animal-diversity",
+    "62": "animal-diversity",
+    "63": "animal-diversity",
+    "64": "animal-physiology",
+    "65": "cell-genetics",
+    "66": "cell-genetics",
+    "67": "cell-genetics",
+    "68": "cell-genetics",
+    "69": "cell-genetics",
+    "70": "animal-physiology",
+    "71": "animal-physiology",
+    "72": "animal-physiology",
+    "73": "cell-genetics",
+    "74": "cell-genetics",
+    "75": "cell-genetics",
+    "76": "cell-genetics",
+    "77": "cell-genetics",
+    "78": "cell-genetics",
+    "79": "cell-genetics",
+    "80": "animal-physiology",
+    "81": "cell-genetics",
+    "82": "cell-genetics",
+    "83": "cell-genetics",
+    "84": "animal-physiology",
+    "85": "cell-genetics",
+    "86": "cell-genetics",
+    "87": "cell-genetics",
+    "88": "cell-genetics",
+    "89": "cell-genetics",
+    "90": "animal-physiology",
+    "91": "cell-genetics",
+    "92": "animal-physiology",
+    "93": "animal-physiology",
+    "94": "cell-genetics",
+    "96": "ecology-evolution",
+    "97": "ecology-evolution",
+    "98": "animal-physiology",
+    "99": "animal-diversity",
+    "100": "animal-physiology"
+  }
+}
