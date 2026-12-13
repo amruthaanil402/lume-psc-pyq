@@ -1,0 +1,203 @@
+{
+  "title": "HST English, Cat. 603/2024, 20 Aug 2025 (Question Code 106/2025)",
+  "idPrefix": "hse-2025-106",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA English",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "603/2024",
+    "date": "2025-08-20",
+    "paperCode": "106/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/106-2025-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/fkey-hst%20english%20cat%20603%202024.pdf"
+  },
+  "exclude": {
+    "1": "deleted by the PSC in the final answer key",
+    "11": "deleted by the PSC in the final answer key",
+    "12": "deleted by the PSC in the final answer key",
+    "15": "asks for ISRO's 'latest' space mission, which changes over time",
+    "74": "deleted by the PSC in the final answer key",
+    "79": "disputable key: 'allusion' does not fit 'gave a long ___ on climate change'"
+  },
+  "fixes": {
+    "1": {
+      "fixedOrder": true
+    },
+    "2": {
+      "fixedOrder": true
+    },
+    "3": {
+      "fixedOrder": true
+    },
+    "4": {
+      "fixedOrder": true
+    },
+    "5": {
+      "fixedOrder": true
+    },
+    "6": {
+      "fixedOrder": true
+    },
+    "7": {
+      "fixedOrder": true
+    },
+    "8": {
+      "fixedOrder": true
+    },
+    "9": {
+      "fixedOrder": true
+    },
+    "10": {
+      "fixedOrder": true
+    },
+    "11": {
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Which country hosted the 2026 Commonwealth Games?"
+    },
+    "17": {
+      "fixedOrder": true
+    },
+    "18": {
+      "fixedOrder": true
+    },
+    "20": {
+      "fixedOrder": true
+    },
+    "27": {
+      "question": "“Where the Mind is Without Fear” was originally written in which language?"
+    },
+    "36": {
+      "question": "In A Doll’s House, the character of Nora Helmer undergoes significant development. Which of the following actions best exemplifies her transformation and challenges the societal norms of 19th century Europe?"
+    },
+    "63": {
+      "fixedOrder": true
+    },
+    "67": {
+      "fixedOrder": true
+    },
+    "69": {
+      "fixedOrder": true
+    },
+    "77": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {
+    "14": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "The 2026 Commonwealth Games were held in Glasgow, Scotland (23 July – 2 August 2026); Glasgow was confirmed as host in September 2024 after Victoria withdrew. The paper's 'hoisting' is corrected to 'hosted'.",
+      "sources": [
+        "Commonwealth Sport, 'Glasgow confirmed as host of 2026 Commonwealth Games' (Sept 2024)",
+        "Glasgow 2026 official site"
+      ]
+    }
+  },
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "renaissance",
+    "7": "renaissance",
+    "8": "renaissance",
+    "9": "renaissance",
+    "10": "renaissance",
+    "11": "renaissance",
+    "12": "general-knowledge",
+    "13": "general-knowledge",
+    "14": "current-affairs",
+    "15": "current-affairs",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "poetry",
+    "22": "poetry",
+    "23": "poetry",
+    "24": "poetry",
+    "25": "poetry",
+    "26": "poetry",
+    "27": "poetry",
+    "28": "poetry",
+    "29": "poetry",
+    "30": "poetry",
+    "31": "drama",
+    "32": "drama",
+    "33": "drama",
+    "34": "drama",
+    "35": "drama",
+    "36": "drama",
+    "37": "drama",
+    "38": "drama",
+    "39": "drama",
+    "40": "drama",
+    "41": "prose-fiction",
+    "42": "prose-fiction",
+    "43": "prose-fiction",
+    "44": "prose-fiction",
+    "45": "prose-fiction",
+    "46": "prose-fiction",
+    "47": "prose-fiction",
+    "48": "prose-fiction",
+    "49": "prose-fiction",
+    "50": "prose-fiction",
+    "51": "criticism",
+    "52": "criticism",
+    "53": "criticism",
+    "54": "criticism",
+    "55": "criticism",
+    "56": "criticism",
+    "57": "criticism",
+    "58": "criticism",
+    "59": "criticism",
+    "60": "criticism",
+    "61": "linguistics",
+    "62": "linguistics",
+    "63": "linguistics",
+    "64": "linguistics",
+    "65": "linguistics",
+    "66": "linguistics",
+    "67": "linguistics",
+    "68": "linguistics",
+    "69": "linguistics",
+    "70": "linguistics",
+    "71": "usage",
+    "72": "grammar",
+    "73": "usage",
+    "74": "usage",
+    "75": "usage",
+    "76": "usage",
+    "77": "usage",
+    "78": "usage",
+    "79": "usage",
+    "80": "usage",
+    "81": "grammar",
+    "82": "grammar",
+    "83": "grammar",
+    "84": "grammar",
+    "85": "grammar",
+    "86": "grammar",
+    "87": "grammar",
+    "88": "grammar",
+    "89": "grammar",
+    "90": "grammar",
+    "91": "english-teaching",
+    "92": "english-teaching",
+    "93": "english-teaching",
+    "94": "english-teaching",
+    "95": "english-teaching",
+    "96": "english-teaching",
+    "97": "english-teaching",
+    "98": "english-teaching",
+    "99": "english-teaching",
+    "100": "english-teaching"
+  }
+}

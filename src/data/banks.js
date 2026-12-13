@@ -42,6 +42,8 @@ import * as hspTopics from "./hsaps/topics";
 import { papers as hspPapers } from "./hsaps/questions";
 import * as hsmTopics from "./hsamaths/topics";
 import { papers as hsmPapers } from "./hsamaths/questions";
+import * as hseTopics from "./hsaeng/topics";
+import { papers as hsePapers } from "./hsaeng/questions";
 
 export const banks = {
   ldc: {
@@ -232,5 +234,14 @@ export const banks = {
     topicGroups: hsmTopics.topicGroups,
     topics: hsmTopics.topics,
     papers: hsmPapers,
+  },
+  "hsa-english": {
+    id: "hsa-english",
+    name: "High School Teacher (English)",
+    short: "HSA English",
+    syllabusRef: hseTopics.SYLLABUS_REF,
+    topicGroups: hseTopics.topicGroups,
+    topics: hseTopics.topics,
+    papers: hsePapers,
   },
 };
