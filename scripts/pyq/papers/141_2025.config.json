@@ -1,0 +1,173 @@
+{
+  "title": "HST Social Science, Malayalam Medium, Cat. 024/2025, 027/2025, 4 Nov 2025 (Question Code 141/2025)",
+  "idPrefix": "hss-2025-141",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Social Science",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "024/2025",
+    "date": "2025-11-04",
+    "paperCode": "141/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-11/141-2025-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-12/fkey-141-25.pdf"
+  },
+  "exclude": {
+    "6": "deleted by the PSC in the final answer key",
+    "7": "disputable key: the Zero Debris Charter is a European Space Agency initiative, not NASA's, yet the key accepts statement (a)",
+    "21": "printed in a Malayalam font that the converter cannot read",
+    "22": "printed in a Malayalam font that the converter cannot read",
+    "23": "printed in a Malayalam font that the converter cannot read",
+    "24": "printed in a Malayalam font that the converter cannot read",
+    "25": "printed in a Malayalam font that the converter cannot read",
+    "26": "printed in a Malayalam font that the converter cannot read",
+    "27": "printed in a Malayalam font that the converter cannot read",
+    "28": "printed in a Malayalam font that the converter cannot read",
+    "29": "printed in a Malayalam font that the converter cannot read",
+    "30": "printed in a Malayalam font that the converter cannot read",
+    "31": "printed in a Malayalam font that the converter cannot read",
+    "32": "printed in a Malayalam font that the converter cannot read",
+    "33": "printed in a Malayalam font that the converter cannot read",
+    "34": "printed in a Malayalam font that the converter cannot read",
+    "35": "printed in a Malayalam font that the converter cannot read",
+    "36": "printed in a Malayalam font that the converter cannot read",
+    "37": "printed in a Malayalam font that the converter cannot read",
+    "38": "printed in a Malayalam font that the converter cannot read",
+    "39": "printed in a Malayalam font that the converter cannot read",
+    "40": "printed in a Malayalam font that the converter cannot read",
+    "41": "printed in a Malayalam font that the converter cannot read",
+    "42": "printed in a Malayalam font that the converter cannot read",
+    "43": "printed in a Malayalam font that the converter cannot read",
+    "44": "printed in a Malayalam font that the converter cannot read",
+    "45": "printed in a Malayalam font that the converter cannot read",
+    "46": "printed in a Malayalam font that the converter cannot read",
+    "47": "printed in a Malayalam font that the converter cannot read",
+    "48": "printed in a Malayalam font that the converter cannot read",
+    "49": "printed in a Malayalam font that the converter cannot read",
+    "50": "printed in a Malayalam font that the converter cannot read",
+    "51": "printed in a Malayalam font that the converter cannot read",
+    "52": "printed in a Malayalam font that the converter cannot read",
+    "53": "printed in a Malayalam font that the converter cannot read",
+    "54": "printed in a Malayalam font that the converter cannot read",
+    "55": "printed in a Malayalam font that the converter cannot read",
+    "56": "printed in a Malayalam font that the converter cannot read",
+    "57": "printed in a Malayalam font that the converter cannot read",
+    "58": "printed in a Malayalam font that the converter cannot read",
+    "59": "printed in a Malayalam font that the converter cannot read",
+    "60": "printed in a Malayalam font that the converter cannot read",
+    "61": "printed in a Malayalam font that the converter cannot read",
+    "62": "printed in a Malayalam font that the converter cannot read",
+    "63": "printed in a Malayalam font that the converter cannot read",
+    "64": "printed in a Malayalam font that the converter cannot read",
+    "65": "printed in a Malayalam font that the converter cannot read",
+    "66": "printed in a Malayalam font that the converter cannot read",
+    "67": "printed in a Malayalam font that the converter cannot read",
+    "68": "printed in a Malayalam font that the converter cannot read",
+    "69": "printed in a Malayalam font that the converter cannot read",
+    "70": "printed in a Malayalam font that the converter cannot read",
+    "71": "printed in a Malayalam font that the converter cannot read",
+    "72": "printed in a Malayalam font that the converter cannot read",
+    "73": "printed in a Malayalam font that the converter cannot read",
+    "74": "printed in a Malayalam font that the converter cannot read",
+    "75": "printed in a Malayalam font that the converter cannot read",
+    "76": "printed in a Malayalam font that the converter cannot read",
+    "77": "printed in a Malayalam font that the converter cannot read",
+    "78": "printed in a Malayalam font that the converter cannot read",
+    "79": "printed in a Malayalam font that the converter cannot read",
+    "80": "printed in a Malayalam font that the converter cannot read",
+    "81": "printed in a Malayalam font that the converter cannot read",
+    "82": "printed in a Malayalam font that the converter cannot read",
+    "83": "printed in a Malayalam font that the converter cannot read",
+    "84": "printed in a Malayalam font that the converter cannot read",
+    "85": "printed in a Malayalam font that the converter cannot read",
+    "86": "printed in a Malayalam font that the converter cannot read",
+    "87": "printed in a Malayalam font that the converter cannot read",
+    "88": "printed in a Malayalam font that the converter cannot read",
+    "89": "printed in a Malayalam font that the converter cannot read",
+    "90": "printed in a Malayalam font that the converter cannot read",
+    "91": "printed in a Malayalam font that the converter cannot read",
+    "92": "printed in a Malayalam font that the converter cannot read",
+    "93": "printed in a Malayalam font that the converter cannot read",
+    "94": "printed in a Malayalam font that the converter cannot read",
+    "95": "printed in a Malayalam font that the converter cannot read",
+    "96": "printed in a Malayalam font that the converter cannot read",
+    "97": "printed in a Malayalam font that the converter cannot read",
+    "98": "printed in a Malayalam font that the converter cannot read",
+    "99": "printed in a Malayalam font that the converter cannot read",
+    "100": "printed in a Malayalam font that the converter cannot read"
+  },
+  "fixes": {
+    "13": {
+      "fixedOrder": true
+    },
+    "16": {
+      "fixedOrder": true
+    },
+    "19": {
+      "fixedOrder": true
+    },
+    "80": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {
+    "4": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "Shaili is the Kerala Health Department's app, built by e-Health Kerala, that ASHAs use for door-to-door screening of people over 30 for lifestyle diseases.",
+      "sources": [
+        "ThePrint, 'Kerala govt to launch app for diagnosing, controlling lifestyle diseases' (2022)",
+        "The South First, 'Kerala to launch second phase of lifestyle disease screening'"
+      ]
+    },
+    "8": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "2024 winners: Pulitzer Prize for Fiction, Jayne Anne Phillips (Night Watch); International Booker Prize, Jenny Erpenbeck (Kairos); Kluge Prize, Kwame Anthony Appiah; Dublin Literary Award, Mircea Cărtărescu (Solenoid). The paper's 'Men Booker' is corrected to 'International Booker'.",
+      "sources": [
+        "Library of Congress blog, 'Kwame Anthony Appiah awarded Kluge Prize' (Aug 2024)",
+        "The Irish Times, Dublin Literary Award 2024 (23 May 2024)"
+      ]
+    },
+    "9": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "The Department of Public Enterprises granted Mazagon Dock Shipbuilders Navratna status in July 2024, making it the 18th Navratna CPSE.",
+      "sources": [
+        "PSU Connect, 'Mazagaon Dock Shipbuilders get Navratna status as 18th PSU'",
+        "Mazagon Dock exchange filing (BSE), July 2024"
+      ]
+    },
+    "10": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "The 16th India–Mongolia exercise Nomadic Elephant was held at Umroi, Meghalaya, from 3 to 16 July 2024.",
+      "sources": [
+        "All India Radio News, 3 July 2024",
+        "Business World, 'India-Mongolia joint military exercise Nomadic Elephant concludes in Meghalaya'"
+      ]
+    }
+  },
+  "topics": {
+    "1": "general-knowledge",
+    "2": "general-knowledge",
+    "3": "general-knowledge",
+    "4": "general-knowledge",
+    "5": "general-knowledge",
+    "8": "current-affairs",
+    "9": "current-affairs",
+    "10": "current-affairs",
+    "11": "renaissance",
+    "12": "renaissance",
+    "13": "renaissance",
+    "14": "renaissance",
+    "15": "renaissance",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy"
+  }
+}

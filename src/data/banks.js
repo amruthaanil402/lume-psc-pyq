@@ -34,6 +34,8 @@ import * as boardTopics from "./board/topics";
 import { papers as boardPapers } from "./board/questions";
 import * as lpupTopics from "./lpup/topics";
 import { papers as lpupPapers } from "./lpup/questions";
+import * as hssTopics from "./hsass/topics";
+import { papers as hssPapers } from "./hsass/questions";
 
 export const banks = {
   ldc: {
@@ -188,5 +190,14 @@ export const banks = {
     topicGroups: lpupTopics.topicGroups,
     topics: lpupTopics.topics,
     papers: lpupPapers,
+  },
+  "hsa-social-science": {
+    id: "hsa-social-science",
+    name: "High School Teacher (Social Science)",
+    short: "HSA Social Science",
+    syllabusRef: hssTopics.SYLLABUS_REF,
+    topicGroups: hssTopics.topicGroups,
+    topics: hssTopics.topics,
+    papers: hssPapers,
   },
 };

@@ -4,6 +4,8 @@ import { gsap, ScrollTrigger, useGSAP } from "../lib/gsap";
 import Container from "../components/ui/Container";
 import SectionHeading from "../components/ui/SectionHeading";
 import { getBank } from "../lib/questionBank";
+import { findExam, findParentExam } from "../data/exams";
+import SubjectSelect from "./SubjectSelect";
 
 function TopicCard({ examId, topic, count }) {
   const disabled = count === 0;
@@ -42,13 +44,19 @@ function TopicCard({ examId, topic, count }) {
 export default function TopicSelectRoute() {
   const { examId } = useParams();
   const bank = getBank(examId);
-  if (!bank) return <Navigate to="/" replace />;
+  if (!bank) {
+    // an exam split by subject (HSA) lists its subjects here
+    const exam = findExam(examId);
+    if (exam?.subjects && exam.status === "live") return <SubjectSelect key={examId} exam={exam} />;
+    return <Navigate to="/" replace />;
+  }
   return <TopicSelect key={examId} bank={bank} />;
 }
 
 function TopicSelect({ bank }) {
   const ref = useRef(null);
   const { counts, topics, topicGroups } = bank;
+  const parent = findParentExam(bank.id);
 
   useGSAP(
     () => {
@@ -76,6 +84,16 @@ function TopicSelect({ bank }) {
           <span className="mx-2" aria-hidden="true">
             /
           </span>
+          {parent && (
+            <>
+              <Link to={`/exams/${parent.id}`} className="hover:text-ink">
+                {parent.name}
+              </Link>
+              <span className="mx-2" aria-hidden="true">
+                /
+              </span>
+            </>
+          )}
           <span className="text-ink">{bank.name}</span>
         </nav>
 

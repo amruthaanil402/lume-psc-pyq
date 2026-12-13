@@ -6,7 +6,7 @@ import SectionHeading from "../ui/SectionHeading";
 import { examGroups } from "../../data/exams";
 import { getBank } from "../../lib/questionBank";
 
-function LiveCard({ exam, bank }) {
+function LiveCard({ exam, meta }) {
   return (
     <Link
       to={`/exams/${exam.id}`}
@@ -18,7 +18,7 @@ function LiveCard({ exam, bank }) {
           Available now
         </span>
         <span className="text-sm text-white/70">
-          {bank.topics.length} topics · {bank.total} questions
+          {meta}
         </span>
       </div>
       <div className="mt-8">
@@ -54,6 +54,19 @@ function SoonCard({ exam }) {
   );
 }
 
+// The card line for an exam that can be opened, or null. An exam with subjects (HSA) opens once one subject has a bank.
+function liveMeta(exam) {
+  if (exam.status !== "live") return null;
+  if (exam.subjects) {
+    const open = exam.subjects.map((s) => (s.status === "live" ? getBank(s.id) : null)).filter(Boolean);
+    if (!open.length) return null;
+    const total = open.reduce((n, b) => n + b.total, 0);
+    return `${open.length} of ${exam.subjects.length} subjects · ${total} questions`;
+  }
+  const bank = getBank(exam.id);
+  return bank ? `${bank.topics.length} topics · ${bank.total} questions` : null;
+}
+
 export default function ExamList() {
   const ref = useRef(null);
 
@@ -87,8 +100,8 @@ export default function ExamList() {
               <h3 className="mb-4 font-display text-sm font-medium tracking-wide text-muted uppercase">{group.label}</h3>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {group.exams.map((exam) => {
-                  const bank = exam.status === "live" ? getBank(exam.id) : null;
-                  return bank ? <LiveCard key={exam.id} exam={exam} bank={bank} /> : <SoonCard key={exam.id} exam={exam} />;
+                  const meta = liveMeta(exam);
+                  return meta ? <LiveCard key={exam.id} exam={exam} meta={meta} /> : <SoonCard key={exam.id} exam={exam} />;
                 })}
               </div>
             </div>
