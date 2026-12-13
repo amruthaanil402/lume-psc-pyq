@@ -1,5 +1,5 @@
-// Reads a Kerala PSC paper whose Malayalam is set in the Unicode font Kartika (2025 HSA papers and others where
-// convert.mjs gives Latin-extended junk such as "íĒĘĉđŗïđÝ"). The PDF's own text layer can't be used: the Kartika
+// Reads a Kerala PSC paper whose Malayalam is set in the Unicode fonts Kartika or SHREE-MALX-0501 (2025 HSA papers
+// and others where convert.mjs gives Latin-extended junk such as "íĒĘĉđŗïđÝ" or empty text). The PDF's own text layer can't be used: the Kartika
 // subsets have no glyph names and their ToUnicode maps several glyphs to one letter. So this reads the glyph id of
 // every Kartika character and maps glyph ids to Malayalam (GID below: each entry was checked against the drawn glyph).
 //   node kartika.mjs paper.pdf > papers/099_2025.txt
@@ -25,35 +25,58 @@ export const GID = {
   373: "ന്ത", 374: "ന്ഥ", 375: "ന്ദ", 376: "ന്ധ", 387: "റ്റ", 388: "ള്ള", 390: "ശ്ച", 393: "സ്ഥ", 395: "സ്സ", 398: "ക്ല", 408: "ഫ്ല", 114: "–", 346: "ക്ക", 348: "ക്ഷ", 350: "ഗ്ന", 354: "ച്ച", 356: "ജ്ജ", 357: "ജ്ഞ", 371: "ദ്ദ", 372: "ദ്ധ",
   377: "ന്ന", 379: "ന്റ", 380: "പ്പ", 381: "ബ്ദ", 384: "മ്പ", 385: "മ്മ", 386: "യ്യ", 394: "സ്റ്റ", 400: "ഗ്ല", 407: "പ്ല", 409: "ബ്ല", 417: "സ്ല",
 };
-export const PRE = { 279: "െ", 280: "േ", 281: "ൈ" };
-export const RA = 343;
-export const POST = { 342: "്യ", 345: "്വ", 299: "്ല" };
+const KARTIKA = { gid: GID, pre: { 279: "െ", 280: "േ", 281: "ൈ" }, ra: 343, post: { 342: "്യ", 345: "്വ", 299: "്ല" }, latin: (g) => (g > 0 && g < 100 ? String.fromCharCode(g + 29) : null) };
+
+// SHREE-MALX-0501 (CID font; HSA Mathematics 101/2025 and other 2025–26 papers). Its digits start at 239 ("0").
+const SHREE = {
+  gid: {
+    4: "ം", 6: "അ", 7: "ആ", 8: "ഇ", 10: "ഉ", 14: "എ", 15: "ഏ", 17: "ഒ",
+    20: "ക", 21: "ഖ", 22: "ഗ", 24: "ങ", 25: "ച", 27: "ജ", 30: "ട", 32: "ഡ", 34: "ണ", 35: "ത", 36: "ഥ", 37: "ദ", 38: "ധ", 39: "ന",
+    40: "പ", 41: "ഫ", 42: "ബ", 43: "ഭ", 44: "മ", 45: "യ", 46: "ര", 47: "റ", 48: "ല", 49: "ള", 50: "ഴ", 51: "വ", 52: "ശ", 53: "ഷ", 54: "സ", 55: "ഹ",
+    56: "ാ", 57: "ി", 58: "ീ", 59: "ു", 60: "ൂ", 61: "ൃ", 68: "്", 69: "ൗ",
+    100: "ക്ഷ", 104: "ക്ക", 105: "ങ്ക", 106: "ങ്ങ", 107: "ച്ച", 108: "ഞ്ച", 109: "ഞ്ഞ", 110: "ട്ട", 111: "ണ്ട", 112: "ണ്ണ", 113: "ത്ത", 114: "ന്ത",
+    115: "ന്ന", 116: "പ്പ", 117: "മ്പ", 118: "മ്മ", 119: "യ്യ", 120: "വ്വ", 121: "ല്ല", 122: "ക്ല", 130: "റ്റ", 131: "ദ്ദ", 132: "സ്സ", 142: "ന്ധ",
+    143: "സ്ഥ", 144: "ത്ഥ", 149: "ള്ള", 164: "ന്റ", 165: "സ്റ്റ", 173: "യ്ക്ക", 177: "സ്ത", 189: "ൺ", 190: "ൻ", 191: "ർ", 192: "ൽ", 193: "ൾ",
+    236: ",", 237: ".", 254: "?", 277: "-",
+  },
+  pre: { 62: "െ", 63: "േ" }, ra: 102, post: { 101: "്യ", 103: "്വ", 181: "്ത", 187: "്സ" },
+  latin: (g) => (g >= 239 && g <= 248 ? String(g - 239) : null),
+};
+const TABLES = [[/Kartika/, KARTIKA], [/SHREE-MALX/, SHREE]];
+const tableFor = (name) => (TABLES.find(([re]) => re.test(name || "")) || [])[1];
 // Simple (non-CID) Kartika subsets come out as U+100000 + font index * 0x1000 + char code; CMAPS[font index] maps code -> gid.
-export function decode(s, fonts = [], cmaps = {}) {
+// Glyph tokens: CID fonts come out as U+E0000 + cid font no. × 0x1000 + CID (CID = glyph id),
+// simple TrueType subsets as U+100000 + font no. × 0x1000 + char code (cmaps maps code -> glyph id).
+const tok = (tb, g) => { if (!tb) return `⟦?${g}⟧`; const l = tb.latin(g); return l ?? { tb, g }; };
+export function decode(s, fonts = [], cmaps = {}, cidFonts = []) {
   const t = [...s].map((ch) => {
     const cp = ch.codePointAt(0);
-    if (cp >= 0x100000) { const k = (cp - 0x100000) >> 12, code = cp & 0xfff, m = cmaps[fonts[k]] || {}; return m[code] ?? -code; }
-    return cp >= 0xf0000 ? cp - 0xf0000 : ch;
-  }).map((g) => (typeof g === "number" && g > 0 && g < 100 ? String.fromCharCode(g + 29) : g));
+    if (cp >= 0x100000) { const k = (cp - 0x100000) >> 12, code = cp & 0xfff, tb = tableFor(fonts[k]), g = (cmaps[fonts[k]] || {})[code]; return g ? tok(tb, g) : `⟦c${code}⟧`; }
+    if (cp >= 0xe0000 && cp < 0xf0000) { const k = (cp - 0xe0000) >> 12; return tok(tableFor(cidFonts[k]), cp & 0xfff); }
+    return ch;
+  });
   let out = "";
-  const glyph = (g) => GID[g] ?? `⟦${g}⟧`;
+  const glyph = (x) => x.tb.gid[x.g] ?? `⟦${x.g}⟧`;
+  const isPre = (x) => typeof x === "object" && (x.g in x.tb.pre || x.g === x.tb.ra);
+  const isPost = (x) => typeof x === "object" && x.g in x.tb.post;
+  const is = (x, ch) => typeof x === "object" && x.tb.gid[x.g] === ch;
   for (let i = 0; i < t.length; i++) {
-    const g = t[i];
-    if (typeof g === "string") { out += g; continue; }
-    if (g in PRE || g === RA) {
+    const x = t[i];
+    if (typeof x === "string") { out += x; continue; }
+    if (isPre(x)) {
       let sign = "", ra = false;
-      while (i < t.length && (t[i] in PRE || t[i] === RA)) { if (t[i] === RA) ra = true; else sign += PRE[t[i]]; i++; }
+      while (i < t.length && isPre(t[i])) { if (t[i].g === t[i].tb.ra) ra = true; else sign += t[i].tb.pre[t[i].g]; i++; }
       let base = "";
-      if (i < t.length && typeof t[i] === "number") { base = glyph(t[i]); i++; while (i < t.length && t[i] in POST) { base += POST[t[i]]; i++; } }
+      if (i < t.length && typeof t[i] === "object") { base = glyph(t[i]); i++; while (i < t.length && isPost(t[i])) { base += t[i].tb.post[t[i].g]; i++; } }
       if (ra) base += "്ര";
       if (sign === "െെ") sign = "ൈ";
-      if (sign && t[i] === 273) { sign = sign === "െ" ? "ൊ" : "ോ"; i++; }
-      else if (sign === "െ" && t[i] === 286) { sign = "ൌ"; i++; }
+      if (sign && is(t[i], "ാ")) { sign = sign === "െ" ? "ൊ" : "ോ"; i++; }
+      else if (sign === "െ" && is(t[i], "ൗ")) { sign = "ൌ"; i++; }
       out += base + sign; i--; continue;
     }
-    if (g in POST) out += POST[g]; else out += glyph(g);
+    out += isPost(x) ? x.tb.post[x.g] : glyph(x);
   }
-  return out.replace(/്്/g, "്");
+  return out.replace(/്്/g, "്").replace(/ഇൗ/g, "ഈ").replace(/ഒാ/g, "ഓ").replace(/ഉൗ/g, "ഊ").replace(/എെ/g, "ഐ");
 }
 
 // pdfjs gives text-content strings from ToUnicode; a patched copy of its worker returns Kartika glyphs as
@@ -61,13 +84,13 @@ export function decode(s, fonts = [], cmaps = {}) {
 // (the simple TrueType subsets, whose code -> glyph id map is read from the embedded font's cmap).
 function patchedWorker() {
   const dir = new URL("./node_modules/pdfjs-dist/legacy/build/", import.meta.url);
-  const out = new URL("pdf.worker.kartika.mjs", dir);
+  const out = new URL("pdf.worker.glyphs.mjs", dir);
   if (!existsSync(fileURLToPath(out))) {
     const w = readFileSync(fileURLToPath(new URL("pdf.worker.mjs", dir)), "utf8");
     const from = "const glyphUnicode = glyph.unicode;";
     if (!w.includes(from)) throw new Error("pdfjs worker changed: patch point not found");
     writeFileSync(fileURLToPath(out), w.replace(from,
-      'const glyphUnicode = !(font.name||"").includes("Kartika") ? glyph.unicode : font.composite ? String.fromCodePoint(0xF0000 + glyph.originalCharCode) : (() => { const r = (globalThis.__kfonts ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint(0x100000 + k * 0x1000 + glyph.originalCharCode); })();'));
+      'const glyphUnicode = !/Kartika|SHREE-MALX/.test(font.name||"") ? glyph.unicode : (() => { const key = font.composite ? "__kcid" : "__kfonts"; const r = (globalThis[key] ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint((font.composite ? 0xE0000 : 0x100000) + k * 0x1000 + glyph.originalCharCode); })();'));
   }
   return out.href;
 }
@@ -109,5 +132,5 @@ if (process.argv[2]) {
     }
     text += line + `\n--- page ${p} ---\n`;
   }
-  process.stdout.write(decode(text, globalThis.__kfonts || [], await simpleFontCmaps(bytes)));
+  process.stdout.write(decode(text, globalThis.__kfonts || [], await simpleFontCmaps(bytes), globalThis.__kcid || []));
 }

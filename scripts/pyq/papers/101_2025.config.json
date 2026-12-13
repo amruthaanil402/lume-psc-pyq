@@ -1,0 +1,348 @@
+{
+  "title": "HST Mathematics, Malayalam Medium, Cat. 550–554/2024, 599/2024, 600/2024, 8 Aug 2025 (Question Code 101/2025)",
+  "idPrefix": "hsm-2025-101",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Mathematics",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "550/2024",
+    "date": "2025-08-08",
+    "paperCode": "101/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/101-2025.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/finalkey%20%282%29.pdf"
+  },
+  "exclude": {
+    "44": "deleted by the PSC in the final answer key",
+    "46": "option (D) is blank in the printed paper",
+    "63": "deleted by the PSC in the final answer key",
+    "64": "deleted by the PSC in the final answer key",
+    "66": "deleted by the PSC in the final answer key",
+    "68": "deleted by the PSC in the final answer key"
+  },
+  "fixes": {
+    "1": {
+      "fixedOrder": true
+    },
+    "2": {
+      "fixedOrder": true
+    },
+    "3": {
+      "fixedOrder": true
+    },
+    "4": {
+      "fixedOrder": true
+    },
+    "5": {
+      "fixedOrder": true
+    },
+    "6": {
+      "fixedOrder": true
+    },
+    "7": {
+      "fixedOrder": true
+    },
+    "8": {
+      "fixedOrder": true
+    },
+    "9": {
+      "fixedOrder": true
+    },
+    "10": {
+      "fixedOrder": true
+    },
+    "11": {
+      "fixedOrder": true
+    },
+    "12": {
+      "fixedOrder": true
+    },
+    "13": {
+      "fixedOrder": true
+    },
+    "14": {
+      "fixedOrder": true
+    },
+    "15": {
+      "fixedOrder": true
+    },
+    "22": {
+      "fixedOrder": true
+    },
+    "23": {
+      "question": "Let f and g be the functions from R to R such that f(x) = 2x and g(x) = x². What is fg?"
+    },
+    "25": {
+      "fixedOrder": true,
+      "question": "The roots of the equation 2(a² + b²)x² + 2(a + b)x + 1 = 0 are"
+    },
+    "26": {
+      "question": "If the sum of the roots of (p + 1)x² + (2p + 3)x + (3p + 4) = 0 is –1, then the product of the roots is"
+    },
+    "27": {
+      "fixedOrder": true,
+      "question": "There are three cycles to be distributed among five children. If no child gets more than one cycle, then this can be done in how many ways?"
+    },
+    "28": {
+      "question": "Let x² + y² – 2a(x + y) + a² = 0 be an equation of a circle. Then"
+    },
+    "29": {
+      "question": "The dimensions of a cuboid are in the ratio 1 : 2 : 3 and its total surface area is 88 m². Find the dimensions?"
+    },
+    "30": {
+      "question": "Find the volume of a cube whose surface area is 96 cm²."
+    },
+    "33": {
+      "question": "Find the remainder when 3¹⁰¹ is divided by 7?"
+    },
+    "36": {
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "The rank of the matrix A with rows (0, 1, –3, –1), (1, 0, 1, 1), (3, 1, 0, 2), (1, 1, –2, 0) is"
+    },
+    "38": {
+      "fixedOrder": true
+    },
+    "40": {
+      "question": "If A is the matrix with rows (1, 4), (2, 3), find A² – 4A – 5I?"
+    },
+    "41": {
+      "question": "lim (x → –2) (x + 2) / (√(x² + 5) – 3) ="
+    },
+    "43": {
+      "question": "If x = √(a^(sin⁻¹t)) and y = √(a^(cos⁻¹t)), then dy/dx ="
+    },
+    "45": {
+      "question": "x = 0 യിൽ x²cos(x²) എന്ന functionന്റെ Taylor's Series expansion-നിലെ അഞ്ചാമത്തെ term ഏതാണ്?"
+    },
+    "48": {
+      "question": "y = √(3x – 2) എന്ന curve ന്റെ tangent ന്റെ equation എന്ത്? ഈ tangent 4x – 2y + 5 = 0 എന്ന രേഖയ്ക്ക് സമാന്തരമാണ്."
+    },
+    "49": {
+      "question": "y = 2 – x² എന്ന parabola യും y = –x എന്ന രേഖയ്ക്കും ഇടയിലുള്ള region-ന്റെ വിസ്തീർണ്ണം എത്ര?"
+    },
+    "50": {
+      "question": "x² + (y – 1)² + z² = 1 എന്ന ഗോളത്തിന്റെ spherical co-ordinate-ൽ ഉള്ള സമവാക്യം ഏത്?"
+    },
+    "51": {
+      "question": "sup {1 – 1/n : n ∈ N} = ?"
+    },
+    "53": {
+      "question": "Sequence {Sₙ}, Sₙ = (–1)ⁿ + 1, n ∈ N.\n{Sₙ} ന്റെ ലിമിറ്റ് പോയിന്റുകളുടെ എണ്ണം"
+    },
+    "54": {
+      "question": "Σ 1/nᵖ എന്ന സീരീസ് converge ചെയ്യുന്നു എങ്കിൽ P യുടെ value എന്ത്?"
+    },
+    "55": {
+      "question": "Σ (n = 1 മുതൽ ∞ വരെ) 1/√(n + 1) എന്ന സീരീസ്"
+    },
+    "56": {
+      "question": "R domain ആയുള്ള ‘f’ എന്ന function താഴെ പറയുന്ന രീതിയിൽ നിർവ്വചിച്ചിരിയ്ക്കുന്നു:\nf(x) = 1, x rational ആണെങ്കിൽ\nf(x) = 0, x irrational ആണെങ്കിൽ\nതാഴെ പറയുന്നവയിൽ ശരിയായതേത്?"
+    },
+    "57": {
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "താഴെ കൊടുത്തിരിയ്ക്കുന്നതിൽ ഏതാണ് –16 ന്റെ 4th root?"
+    },
+    "62": {
+      "question": "60î + 3ĵ, 40î – 8ĵ, βî – 52ĵ എന്നീ വെക്റ്ററുകൾ കൊളിനിയർ ആകണമെങ്കിൽ"
+    },
+    "65": {
+      "question": "a⃗ ഉം b⃗ ഉം കോൺസ്റ്റന്റ് വെക്റ്ററുകളും, r⃗ = a⃗e⁵ᵗ + b⃗e⁻⁵ᵗ ഉം ആണെങ്കിൽ d²r⃗/dt² – 25r⃗ ആണ്"
+    },
+    "67": {
+      "question": "dy/dx = tan(y – x·dy/dx) ആണെങ്കിൽ y"
+    },
+    "70": {
+      "fixedOrder": true,
+      "question": "x + 1/(2x) = 3 ആണെങ്കിൽ 8x³ + 1/x³ കാണുക"
+    },
+    "72": {
+      "fixedOrder": true,
+      "question": "താഴെ കൊടുത്തിരിക്കുന്ന ഫ്രീക്വൻസി ഡിസ്ട്രിബ്യൂഷനിൽ മോഡിന്റെ മൂല്യം\nക്ലാസ്സ്: 3 – 5, 5 – 7, 7 – 9, 9 – 11\nനമ്പർ: 2, 4, 3, 1"
+    },
+    "73": {
+      "question": "x – കോഓർഡിനേറ്റ് ക്ലാസ്സ് ഇന്റർവലിന്റെ അപ്പർ അല്ലെങ്കിൽ ലോവർ ലിമിറ്റോ y – കോഓർഡിനേറ്റ് കറസ്പോൺഡിങ് കുമുലേറ്റീവ് ഫ്രീക്വൻസികളോ ആണെങ്കിൽ ആ കർവ് ആണ്"
+    },
+    "77": {
+      "fixedOrder": true
+    },
+    "79": {
+      "fixedOrder": true
+    },
+    "80": {
+      "fixedOrder": true
+    },
+    "81": {
+      "fixedOrder": true
+    },
+    "84": {
+      "question": "‘A’ എന്ന event ഒരാൾ ഇന്ന് മുതൽ 10 വർഷം വരെ ജീവിച്ചിരിക്കും എന്നതും ‘B’ എന്ന event അദ്ദേഹത്തിന്റെ ഭാര്യ ഇന്നു മുതൽ 10 വർഷം വരെ ജീവിച്ചിരിക്കും എന്നതുമാണ്. P(A) = 3/5, P(B) = 2/3 ആവുകയും ‘A’ യും ‘B’ യും independent ആവുകയും ആണെങ്കിൽ 10 വർഷത്തിനുള്ളിൽ രണ്ടുപേരും മൃതിയടയാനുള്ള probability"
+    },
+    "87": {
+      "fixedOrder": true
+    },
+    "89": {
+      "question": "‘n’, ‘p’ എന്നീ പരാമീറ്ററുകളുള്ള ഒരു Binomial r.v ന്റെ mean, variance എന്നിവ യഥാക്രമം 4, 4/3 എന്നിവയാണെങ്കിൽ ‘n’, ‘p’ എന്നിവയുടെ value"
+    },
+    "90": {
+      "question": "ഒരു normal curve ൽ x₁ എന്ന point ന്റെ വലതുവശത്തെ area 0.6, x₂ എന്ന point ന്റെ ഇടതുവശത്തെ area 0.7 ആണെങ്കിൽ"
+    },
+    "91": {
+      "fixedOrder": true
+    },
+    "92": {
+      "fixedOrder": true
+    },
+    "93": {
+      "question": "x ഒരു standard normal r.v ആണെങ്കിൽ x² ന്റെ variance"
+    },
+    "94": {
+      "fixedOrder": true,
+      "question": "‘t’ എന്ന statistic, ‘θ’ എന്ന population parameter ന്റെ unbiased estimator ആണെങ്കിൽ"
+    },
+    "95": {
+      "question": "x എന്ന random variable, ‘n’ degrees of freedom ഉള്ള t-distribution ആണ് follow ചെയ്യുന്നതെങ്കിൽ x² ന്റെ distribution"
+    },
+    "97": {
+      "fixedOrder": true
+    },
+    "98": {
+      "fixedOrder": true
+    },
+    "99": {
+      "fixedOrder": true,
+      "question": "‘t₁’, ‘t₂’ എന്നിവ ‘θ’ എന്ന parameter ന്റെ unbiased estimators ആണ്. ‘t₁’ ന്റെ variance ‘t₂’ ന്റെ variance നേക്കാൾ കുറവ് ആണെങ്കിൽ"
+    }
+  },
+  "factCheck": {
+    "8": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "The 2025 G7 summit was held at Kananaskis, Alberta (15–17 June 2025) under Canada's presidency, not Italy's; Russia has not been a member since 2014; India has been invited to G7 summits as an outreach country in recent years.",
+      "sources": [
+        "G7 2025 Kananaskis Summit, Government of Canada (g7.canada.ca)",
+        "Ministry of External Affairs, PM's visit to Canada for the G7 Summit (June 2025)"
+      ]
+    },
+    "10": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "Wimbledon is the third Grand Slam of the year (after the Australian Open and Roland Garros) and there are four Grand Slams; the ITF is headquartered in London; Madison Keys won her first Grand Slam title at the 2025 Australian Open.",
+      "sources": [
+        "Australian Open, 'Keys wins first major title' (Jan 2025)",
+        "International Tennis Federation, About the ITF"
+      ]
+    },
+    "14": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "Ax-4 (launched 25 June 2025) carried Shubhanshu Shukla, the first Indian on the ISS; its crew came from the USA, India, Poland and Hungary (not France and Germany); Falcon 9 is built by SpaceX, not NASA; the mission carried crop seeds from Kerala Agricultural University in a joint KAU–IIST experiment.",
+      "sources": [
+        "Deccan Herald, 'Axiom-04: seeds from Kerala too part of mission' (June 2025)",
+        "Onmanorama, 'From Alappuzha to outer space; local seed varieties join Axiom mission' (27 June 2025)",
+        "Axiom Space, Ax-4 mission page"
+      ]
+    }
+  },
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "general-knowledge",
+    "4": "renaissance",
+    "5": "general-knowledge",
+    "6": "renaissance",
+    "7": "general-knowledge",
+    "8": "current-affairs",
+    "9": "renaissance",
+    "10": "current-affairs",
+    "11": "renaissance",
+    "12": "renaissance",
+    "13": "general-knowledge",
+    "14": "current-affairs",
+    "15": "renaissance",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "sets-functions",
+    "22": "sets-functions",
+    "23": "sets-functions",
+    "24": "sets-functions",
+    "25": "sets-functions",
+    "26": "sets-functions",
+    "27": "sets-functions",
+    "28": "calculus",
+    "29": "sets-functions",
+    "30": "sets-functions",
+    "31": "numbers-matrices",
+    "32": "numbers-matrices",
+    "33": "numbers-matrices",
+    "34": "numbers-matrices",
+    "35": "numbers-matrices",
+    "36": "numbers-matrices",
+    "37": "numbers-matrices",
+    "38": "numbers-matrices",
+    "39": "numbers-matrices",
+    "40": "numbers-matrices",
+    "41": "calculus",
+    "42": "calculus",
+    "43": "calculus",
+    "45": "calculus",
+    "47": "calculus",
+    "48": "calculus",
+    "49": "calculus",
+    "50": "calculus",
+    "51": "analysis",
+    "52": "analysis",
+    "53": "analysis",
+    "54": "analysis",
+    "55": "analysis",
+    "56": "analysis",
+    "57": "analysis",
+    "58": "analysis",
+    "59": "analysis",
+    "60": "analysis",
+    "61": "vectors-de",
+    "62": "vectors-de",
+    "65": "vectors-de",
+    "67": "vectors-de",
+    "69": "vectors-de",
+    "70": "sets-functions",
+    "71": "statistics-probability",
+    "72": "statistics-probability",
+    "73": "statistics-probability",
+    "74": "statistics-probability",
+    "75": "statistics-probability",
+    "76": "statistics-probability",
+    "77": "statistics-probability",
+    "78": "statistics-probability",
+    "79": "statistics-probability",
+    "80": "statistics-probability",
+    "81": "statistics-probability",
+    "82": "statistics-probability",
+    "83": "distributions",
+    "84": "statistics-probability",
+    "85": "distributions",
+    "86": "distributions",
+    "87": "distributions",
+    "88": "distributions",
+    "89": "distributions",
+    "90": "distributions",
+    "91": "inference",
+    "92": "distributions",
+    "93": "distributions",
+    "94": "inference",
+    "95": "inference",
+    "96": "inference",
+    "97": "inference",
+    "98": "inference",
+    "99": "inference",
+    "100": "distributions"
+  }
+}

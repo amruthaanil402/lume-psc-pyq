@@ -40,6 +40,8 @@ import * as hsnTopics from "./hsans/topics";
 import { papers as hsnPapers } from "./hsans/questions";
 import * as hspTopics from "./hsaps/topics";
 import { papers as hspPapers } from "./hsaps/questions";
+import * as hsmTopics from "./hsamaths/topics";
+import { papers as hsmPapers } from "./hsamaths/questions";
 
 export const banks = {
   ldc: {
@@ -221,5 +223,14 @@ export const banks = {
     topicGroups: hspTopics.topicGroups,
     topics: hspTopics.topics,
     papers: hspPapers,
+  },
+  "hsa-maths": {
+    id: "hsa-maths",
+    name: "High School Teacher (Mathematics)",
+    short: "HSA Mathematics",
+    syllabusRef: hsmTopics.SYLLABUS_REF,
+    topicGroups: hsmTopics.topicGroups,
+    topics: hsmTopics.topics,
+    papers: hsmPapers,
   },
 };
