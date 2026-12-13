@@ -1,0 +1,223 @@
+{
+  "title": "HST Physical Science, Malayalam Medium, Cat. 605/2024, 739/2024, 6 Aug 2025 (Question Code 099/2025)",
+  "idPrefix": "hsp-2025-099",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Physical Science",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "605/2024",
+    "date": "2025-08-06",
+    "paperCode": "099/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/099-2025-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/fkey.pdf"
+  },
+  "exclude": {
+    "14": "deleted by the PSC in the final answer key",
+    "15": "asks for a current office-holder (Air Chief Marshal)",
+    "21": "deleted by the PSC in the final answer key",
+    "22": "deleted by the PSC in the final answer key",
+    "34": "deleted by the PSC in the final answer key",
+    "80": "deleted by the PSC in the final answer key",
+    "89": "disputable key: the key says nothing listed affects the equilibrium constant, but K changes with temperature",
+    "90": "deleted by the PSC in the final answer key",
+    "93": "deleted by the PSC in the final answer key",
+    "96": "disputable key: 2-chlorobutane is keyed as the compound that undergoes a 1,2-methyl shift, but its carbocation gains nothing from one"
+  },
+  "fixes": {
+    "3": {
+      "fixedOrder": true
+    },
+    "5": {
+      "fixedOrder": true
+    },
+    "6": {
+      "fixedOrder": true
+    },
+    "7": {
+      "fixedOrder": true
+    },
+    "12": {
+      "fixedOrder": true
+    },
+    "22": {
+      "fixedOrder": true
+    },
+    "26": {
+      "question": "ഒരു ബഹിരാകാശ പേടകം 0.8 c വേഗതയിൽ ഭൂമിയിലേക്ക് നേരിട്ട് നീങ്ങുന്നു, ഇവിടെ c എന്നത് പ്രകാശവേഗതയാണ്. അത് സ്വന്തം ഫ്രെയിമിൽ f = 1.0 × 10⁹ Hz ആവൃത്തിയിലുള്ള ഒരു റേഡിയോ സിഗ്നൽ പുറപ്പെടുവിക്കുന്നു. ഭൂമിയിലെ നിരീക്ഷകൻ അളക്കുന്ന സിഗ്നലിന്റെ ആവൃത്തി :"
+    },
+    "27": {
+      "question": "2 മീറ്റർ നീളവും 1 × 10⁻⁶ m² ക്രോസ്‑സെക്ഷണൽ ഏരിയയുമുള്ള ഒരു വയർ, യങ്സ് മോഡുലസ് Y = 2 × 10¹¹ Pa ഉള്ള ഒരു മെറ്റീരിയൽ കൊണ്ടാണ് നിർമ്മിച്ചിരിക്കുന്നത്. വയർ നീട്ടാൻ F എന്ന ബലം പ്രയോഗിക്കുമ്പോൾ, അതിന്റെ നീളം 1 മില്ലീമീറ്റർ വർദ്ധിക്കുന്നു. അതേ സമയം, ഒരേ മെറ്റീരിയലും നീളവും എന്നാൽ അതിന്റെ ഇരട്ടി വ്യാസവുമുള്ള രണ്ടാമത്തെ സമാനമായ വയറും അതേ ബലം F ഉപയോഗിച്ച് നീട്ടുന്നു."
+    },
+    "28": {
+      "question": "‘R’ ആരമുള്ള ഒരു കാപ്പിലറി 20°C ൽ ‘h’ ഉയരമുള്ള ജല വർദ്ധനവ് കാണിക്കുന്നു. താപനില വർദ്ധിക്കുകയാണെങ്കിൽ, ഉപരിതല പിരിമുറുക്കം കുറയുന്നു. ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ശരിയായ നിരീക്ഷണം?"
+    },
+    "30": {
+      "question": "M = 100 kg പിണ്ഡവും R = 2 m ആരവുമുള്ള ഒരു ഏകീകൃത വൃത്താകൃതിയിലുള്ള പ്ലാറ്റ്ഫോം ω₀ = 2 rad/s എന്ന പ്രാരംഭ കോണീയ പ്രവേഗത്തോടെ സ്വതന്ത്രമായി കറങ്ങുന്നു. m = 10 kg പിണ്ഡമുള്ള ഒരു ചെറിയ ബ്ലോക്ക് പ്ലാറ്റ്ഫോമിന്റെ മധ്യഭാഗത്ത് സ്ഥാപിച്ചിരിക്കുന്നു, അത് പുറത്തേക്ക് റേഡിയലായി സ്ലൈഡ് ചെയ്യാൻ സ്വതന്ത്രമാണ്. ബ്ലോക്കിനും പ്ലാറ്റ്ഫോമിനും ഇടയിൽ ഘർഷണമില്ല. ബ്ലോക്ക് പതുക്കെ പുറത്തേക്ക് (ക്വാസി‑സ്റ്റാറ്റിക് ആയി) പ്ലാറ്റ്ഫോമിന്റെ അരികിലേക്ക് നീങ്ങുന്നുവെന്ന് കരുതുക. ബ്ലോക്ക് അരികിൽ എത്തുമ്പോൾ സിസ്റ്റത്തിന്റെ കോണീയ പ്രവേഗം എന്താണ്? ഈ സ്വഭാവത്തെ നിയന്ത്രിക്കുന്ന ഭൗതിക തത്വം എന്താണ്?"
+    },
+    "32": {
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "l നീളമുള്ള ഒരു ലോഹദണ്ഡിനെ സമകാന്തികമണ്ഡലം B യ്ക്ക് ലംബമായി v പ്രവേഗത്തിൽ ചലിപ്പിക്കുകയാണെങ്കിൽ ഇതിന്റെ രണ്ടറ്റങ്ങളിലുടനീളം പ്രേരിതമാകുന്ന emf :"
+    },
+    "41": {
+      "question": "താഴെ തന്നിരിക്കുന്ന റിഫ്രാക്ടിവ് ഇൻഡക്സ് (n) ഉള്ള മാദ്ധ്യമങ്ങളിൽ പ്രകാശം ഏറ്റവും കൂടുതൽ വേഗതയിൽ സഞ്ചരിക്കുന്നത് ഏതു മാധ്യമത്തിൽ ആണ്?"
+    },
+    "45": {
+      "fixedOrder": true,
+      "question": "താഴെപ്പറയുന്നതിൽ ടോട്ടൽ ഇന്റേണൽ റിഫ്ലക്ഷൻ ക്രിട്ടിക്കൽ കോൺ (C) മായി ബന്ധപ്പെട്ട് ശരിയായ പ്രസ്താവന ഏതാണ്?\n[μd – പ്രകാശ സാന്ദ്രത കൂടിയ മാധ്യമത്തിന്റെ റിഫ്രാക്ടിവ് ഇൻഡക്സ്, μr – പ്രകാശ സാന്ദ്രത കുറഞ്ഞ മാധ്യമത്തിന്റെ റിഫ്രാക്ടിവ് ഇൻഡക്സ്]"
+    },
+    "46": {
+      "fixedOrder": true
+    },
+    "48": {
+      "fixedOrder": true
+    },
+    "50": {
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "ഷ്രോഡിംഗർ സമവാക്യത്തിന്റെ സമയ‑സ്വതന്ത്ര (time independent) രൂപം :"
+    },
+    "60": {
+      "question": "ബ്രാഗ് നിയമം nλ = 2d sin θ, d കുറച്ചാൽ θ എങ്ങനെ മാറും?"
+    },
+    "71": {
+      "fixedOrder": true
+    },
+    "72": {
+      "question": "[Co(NH₃)₅SO₄]Br, [Co(NH₃)₅Br]SO₄ എന്നീ കോംപ്ലക്സ് സംയുക്തങ്ങൾ താഴെ പറയുന്നവയിൽ ഏത് ഐസോമെറുകൾക്ക് ഉദാഹരണമാണ്?"
+    },
+    "74": {
+      "fixedOrder": true
+    },
+    "75": {
+      "question": "(XeF₈)²⁻ ന്റെ ശരിയായ ഘടനാരൂപം ആണ് :"
+    },
+    "78": {
+      "question": "[Cu(CO)ₓ]⁺ എന്ന കോംപ്ലക്സ് അയോണിൽ ‘X’ ന്റെ വില എത്ര ആകുമ്പോൾ ആണ് 18 ഇലക്ട്രോൺ നിയമം പാലിക്കപ്പെടുന്നത്?"
+    },
+    "83": {
+      "question": "താഴെപ്പറയുന്നവയിൽ Kp = Kc എന്ന സമവാക്യം ബാധകമാകുന്ന സന്തുലിതാവസ്ഥ ഏതാണ്?"
+    },
+    "84": {
+      "fixedOrder": true
+    },
+    "87": {
+      "fixedOrder": true,
+      "question": "ഡാനിയൽ സെല്ലായ Zn | ZnSO₄(0.01M) || CuSO₄(1M) | Cu ന്റെ ഇഎംഎഫ് E₁ ആണ്. ഇതിൽ ZnSO₄ ന്റെ സാന്ദ്രത 1 M ആക്കിയും CuSO₄ ന്റെ സാന്ദ്രത 0.01 M ആക്കിയും മാറ്റുമ്പോൾ ഇഎംഎഫ് E₂ ആയി മാറുന്നു. അങ്ങനെയെങ്കിൽ താഴെ തന്നിരിക്കുന്നവയിൽ E₁ ഉം E₂ ഉം തമ്മിലുള്ള ബന്ധം ഏതാണ് ശരി?"
+    },
+    "88": {
+      "question": "x₂(g) + y₂(g) → 2xy(g); ΔH = q cal\nമേൽപ്പറഞ്ഞിരിക്കുന്ന രാസ പ്രവർത്തനത്തിൽ ഉൽപന്നമായ xy യുടെ രൂപീകരണ താപം (ഹീറ്റ് ഓഫ് ഫോമേഷൻ) _________ ആണ്."
+    },
+    "89": {
+      "fixedOrder": true
+    },
+    "95": {
+      "fixedOrder": true,
+      "question": "നൈട്രോ ഗ്രൂപ്പ് (–NO₂) പ്രകടിപ്പിക്കുന്ന മീസോമെറിക് ഇഫക്ട് ഏതാണ്?"
+    },
+    "98": {
+      "fixedOrder": true
+    },
+    "100": {
+      "question": "ഡി എൻ എ (DNA) യിൽ ഇല്ലാത്തതും എന്നാൽ ആർ എൻ എ (RNA) യിൽ കാണപ്പെടുന്നതുമായ നൈട്രജൻ ബേസ് ഏതാണ്?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "renaissance",
+    "7": "renaissance",
+    "8": "renaissance",
+    "9": "renaissance",
+    "10": "renaissance",
+    "11": "general-knowledge",
+    "12": "general-knowledge",
+    "13": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "23": "mechanics",
+    "24": "mechanics",
+    "25": "mechanics",
+    "26": "mechanics",
+    "27": "mechanics",
+    "28": "mechanics",
+    "29": "mechanics",
+    "30": "mechanics",
+    "31": "electricity-electronics",
+    "32": "electricity-electronics",
+    "33": "electricity-electronics",
+    "35": "electricity-electronics",
+    "36": "electricity-electronics",
+    "37": "electricity-electronics",
+    "38": "electricity-electronics",
+    "39": "electricity-electronics",
+    "40": "electricity-electronics",
+    "41": "optics-thermal",
+    "42": "optics-thermal",
+    "43": "optics-thermal",
+    "44": "optics-thermal",
+    "45": "optics-thermal",
+    "46": "optics-thermal",
+    "47": "optics-thermal",
+    "48": "optics-thermal",
+    "49": "optics-thermal",
+    "50": "optics-thermal",
+    "51": "modern-physics",
+    "52": "optics-thermal",
+    "53": "modern-physics",
+    "54": "modern-physics",
+    "55": "modern-physics",
+    "56": "modern-physics",
+    "57": "modern-physics",
+    "58": "modern-physics",
+    "59": "modern-physics",
+    "60": "modern-physics",
+    "61": "chem-general-analytical",
+    "62": "chem-general-analytical",
+    "63": "chem-general-analytical",
+    "64": "chem-general-analytical",
+    "65": "chem-general-analytical",
+    "66": "chem-general-analytical",
+    "67": "chem-general-analytical",
+    "68": "chem-general-analytical",
+    "69": "chem-general-analytical",
+    "70": "chem-general-analytical",
+    "71": "inorganic",
+    "72": "inorganic",
+    "73": "inorganic",
+    "74": "inorganic",
+    "75": "inorganic",
+    "76": "inorganic",
+    "77": "inorganic",
+    "78": "inorganic",
+    "79": "inorganic",
+    "81": "physical-chemistry",
+    "82": "physical-chemistry",
+    "83": "physical-chemistry",
+    "84": "physical-chemistry",
+    "85": "physical-chemistry",
+    "86": "physical-chemistry",
+    "87": "physical-chemistry",
+    "88": "physical-chemistry",
+    "91": "organic",
+    "92": "organic",
+    "94": "organic",
+    "95": "organic",
+    "97": "organic",
+    "98": "organic",
+    "99": "organic",
+    "100": "organic"
+  }
+}

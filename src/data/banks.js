@@ -38,6 +38,8 @@ import * as hssTopics from "./hsass/topics";
 import { papers as hssPapers } from "./hsass/questions";
 import * as hsnTopics from "./hsans/topics";
 import { papers as hsnPapers } from "./hsans/questions";
+import * as hspTopics from "./hsaps/topics";
+import { papers as hspPapers } from "./hsaps/questions";
 
 export const banks = {
   ldc: {
@@ -210,5 +212,14 @@ export const banks = {
     topicGroups: hsnTopics.topicGroups,
     topics: hsnTopics.topics,
     papers: hsnPapers,
+  },
+  "hsa-physical-science": {
+    id: "hsa-physical-science",
+    name: "High School Teacher (Physical Science)",
+    short: "HSA Physical Science",
+    syllabusRef: hspTopics.SYLLABUS_REF,
+    topicGroups: hspTopics.topicGroups,
+    topics: hspTopics.topics,
+    papers: hspPapers,
   },
 };

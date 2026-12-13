@@ -53,7 +53,7 @@ export const examGroups = [
         subjects: [
           { id: "hsa-social-science", name: "Social Science", ml: "സാമൂഹ്യശാസ്ത്രം", status: "live" },
           { id: "hsa-natural-science", name: "Natural Science", ml: "ജീവശാസ്ത്രം", status: "live" },
-          { id: "hsa-physical-science", name: "Physical Science", ml: "ഭൗതികശാസ്ത്രം", status: "soon" },
+          { id: "hsa-physical-science", name: "Physical Science", ml: "ഭൗതികശാസ്ത്രം", status: "live" },
           { id: "hsa-maths", name: "Mathematics", ml: "ഗണിതശാസ്ത്രം", status: "soon" },
           { id: "hsa-english", name: "English", ml: "ഇംഗ്ലീഷ്", status: "soon" },
           { id: "hsa-malayalam", name: "Malayalam", ml: "മലയാളം", status: "soon" },

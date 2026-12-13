@@ -16,6 +16,9 @@ npm install
    ```powershell
    node convert.mjs paper.pdf | Out-File -Encoding utf8 papers/069_2017.txt
    ```
+   If the output is Latin-extended junk ("íĒĘĉđŗïđÝ"), the paper's Malayalam is set in the Unicode font
+   Kartika (the 2025 HSA papers): use `node kartika.mjs paper.pdf` instead. It reads each glyph's id and maps
+   it to Malayalam; unmapped glyphs come out as ⟦gid⟧ and need adding to its `GID` table.
 2. **Answer key text.** The key PDF is plain text:
    ```powershell
    node extract.mjs key.pdf | Out-File -Encoding utf8 papers/069_2017_key.txt
