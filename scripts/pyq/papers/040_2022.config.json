@@ -1,0 +1,178 @@
+{
+  "title": "Part Time HSA (Hindi) / HST (Hindi), Cat. 422/2019, 562/2021, 13 Apr 2022 (Question Code 040/2022)",
+  "idPrefix": "hshi-2022-040",
+  "replace": [
+    [
+      "जात्मा",
+      "आत्मा"
+    ],
+    [
+      "जासूस्सी",
+      "जासूसी"
+    ],
+    [
+      "नाक क्या",
+      "नाम क्या"
+    ],
+    [
+      "शुद्वाद्वैत",
+      "शुद्धाद्वैत"
+    ],
+    [
+      "सही हौ?",
+      "सही हैं?"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Hindi",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "422/2019",
+    "date": "2022-04-13",
+    "paperCode": "040/2022",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-04/qp_1.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-05/fni%20key%20pthsa.pdf"
+  },
+  "exclude": {
+    "10": "2021 current affairs (Chief Justice N.V. Ramana's remark on reservation for women in the judiciary)",
+    "12": "dated: which assembly has no opposition MLA changes with each election",
+    "15": "pre-2024 current affairs (World Travel Mart award for Kerala Tourism during Covid-19)",
+    "42": "deleted by the PSC in the final answer key",
+    "63": "deleted by the PSC in the final answer key",
+    "79": "deleted by the PSC in the final answer key",
+    "100": "deleted by the PSC in the final answer key"
+  },
+  "fixes": {
+    "23": {
+      "question": "‘एक थाल मोती से भरा। सबसे सिर पर औंधा धरा॥\nचारों ओर वह थाली फिरे। मोती उससे एक न गिरे॥’\nये पंक्तियाँ किसकी हैं?"
+    },
+    "33": {
+      "fixedOrder": true
+    },
+    "35": {
+      "fixedOrder": true
+    },
+    "40": {
+      "question": "‘आँख लगती है तब आँख लगती ही नहीं।\nप्यास रहती है लगी सजल नयनों में’।\nइसमें कौन सा अलंकार है?"
+    },
+    "41": {
+      "question": "‘नीलोपल तन स्याम, काम कोटि सोभा अधिक।\nसुनिअ तासु गुन ग्राम, जासु नाम अघ खग बधिक’।\nइसमें किस छंद का प्रयोग हुआ है?"
+    },
+    "55": {
+      "fixedOrder": true
+    },
+    "64": {
+      "fixedOrder": true
+    },
+    "70": {
+      "fixedOrder": true
+    },
+    "71": {
+      "fixedOrder": true
+    },
+    "75": {
+      "fixedOrder": true
+    },
+    "89": {
+      "question": "‘सजल नयन तन पुलक निज इष्ट देउ पहिचानि।\nपरेउ दण्ड-जिमि धरनि तल दसा न जाइ बखानि’॥\nयह दोहा ‘रामचरितमानस’ के किस काण्ड से संबद्ध है?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "8": "general-knowledge",
+    "9": "general-knowledge",
+    "11": "general-knowledge",
+    "13": "general-knowledge",
+    "14": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "early-medieval",
+    "22": "early-medieval",
+    "23": "early-medieval",
+    "24": "renaissance-lit",
+    "25": "modern-lit",
+    "26": "modern-lit",
+    "27": "modern-lit",
+    "28": "renaissance-lit",
+    "29": "language-history",
+    "30": "language-history",
+    "31": "language-history",
+    "32": "grammar",
+    "33": "grammar",
+    "34": "grammar",
+    "35": "grammar",
+    "36": "grammar",
+    "37": "poetics",
+    "38": "poetics",
+    "39": "poetics",
+    "40": "poetics",
+    "41": "poetics",
+    "43": "functional-hindi",
+    "44": "functional-hindi",
+    "45": "functional-hindi",
+    "46": "modern-lit",
+    "47": "modern-lit",
+    "48": "modern-lit",
+    "49": "renaissance-lit",
+    "50": "modern-lit",
+    "51": "modern-lit",
+    "52": "modern-lit",
+    "53": "modern-lit",
+    "54": "grammar",
+    "55": "poetics",
+    "56": "poetics",
+    "57": "poetics",
+    "58": "poetics",
+    "59": "modern-lit",
+    "60": "renaissance-lit",
+    "61": "early-medieval",
+    "62": "early-medieval",
+    "64": "early-medieval",
+    "65": "early-medieval",
+    "66": "modern-lit",
+    "67": "grammar",
+    "68": "grammar",
+    "69": "grammar",
+    "70": "grammar",
+    "71": "functional-hindi",
+    "72": "functional-hindi",
+    "73": "functional-hindi",
+    "74": "functional-hindi",
+    "75": "functional-hindi",
+    "76": "language-history",
+    "77": "language-history",
+    "78": "language-history",
+    "80": "language-history",
+    "81": "language-history",
+    "82": "early-medieval",
+    "83": "early-medieval",
+    "84": "renaissance-lit",
+    "85": "renaissance-lit",
+    "86": "renaissance-lit",
+    "87": "modern-lit",
+    "88": "early-medieval",
+    "89": "early-medieval",
+    "90": "renaissance-lit",
+    "91": "language-history",
+    "92": "language-history",
+    "93": "poetics",
+    "94": "poetics",
+    "95": "poetics",
+    "96": "functional-hindi",
+    "97": "poetics",
+    "98": "functional-hindi",
+    "99": "modern-lit"
+  }
+}

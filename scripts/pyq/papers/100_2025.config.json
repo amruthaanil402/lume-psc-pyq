@@ -1,0 +1,194 @@
+{
+  "title": "Part Time HST (Hindi) / HST (Hindi), Cat. 081/2024, 249/2024, 604/2024, 619/2024, 737/2024, 796/2024, 7 Aug 2025 (Question Code 100/2025)",
+  "idPrefix": "hshi-2025-100",
+  "replace": [
+    [
+      "्र्र",
+      "्र"
+    ],
+    [
+      "काव्यकुब्ज",
+      "कान्यकुब्ज"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Hindi",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "081/2024",
+    "date": "2025-08-07",
+    "paperCode": "100/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/100-2025.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/final_answer_key_pthst_hindi_-2.pdf"
+  },
+  "exclude": {
+    "9": "disputable key: ISRO lists Chandrayaan-3's objectives as a soft landing, rover roving and in-situ experiments; statement (iii) is not one of them",
+    "12": "options (B) and (D) are the same ('Only (i) and (iii)')",
+    "42": "deleted by the PSC in the final answer key",
+    "66": "deleted by the PSC in the final answer key",
+    "76": "deleted by the PSC in the final answer key",
+    "79": "disputable key: 'खुश' in the sentence is an adjective, not an abstract noun (भाववाचक संज्ञा)"
+  },
+  "fixes": {
+    "1": {
+      "fixedOrder": true
+    },
+    "3": {
+      "fixedOrder": true
+    },
+    "4": {
+      "fixedOrder": true
+    },
+    "8": {
+      "fixedOrder": true
+    },
+    "9": {
+      "fixedOrder": true
+    },
+    "10": {
+      "fixedOrder": true
+    },
+    "11": {
+      "fixedOrder": true
+    },
+    "12": {
+      "fixedOrder": true
+    },
+    "13": {
+      "fixedOrder": true
+    },
+    "14": {
+      "fixedOrder": true
+    },
+    "15": {
+      "fixedOrder": true
+    },
+    "27": {
+      "fixedOrder": true
+    },
+    "31": {
+      "fixedOrder": true
+    },
+    "53": {
+      "question": "“तुम रोये नहीं, तुम हिले भी नहीं,\nबैठे रहे चुपचाप पाँव पर पाँव धरे,\nऔर मैंने देखे तुम्हारे उधरे हुए, लम्बे साँवले पाँव॥”\nयह किसकी पंक्तियाँ है?"
+    },
+    "73": {
+      "fixedOrder": true
+    },
+    "80": {
+      "fixedOrder": true
+    },
+    "84": {
+      "question": "नीलोपल तन स्याम, काम कोटि सोभा अधिक।\nसुनिअ तासु गुन ग्राम, जासु नाम अध खग बधिक। - इसमें कौन-सा छन्द है?"
+    }
+  },
+  "factCheck": {
+    "4": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "2023 Nobel Peace Prize: Narges Mohammadi; 2023 Nobel Prize in Chemistry: Bawendi, Brus and Ekimov 'for the discovery and synthesis of quantum dots'. Charpentier and Doudna won the 2020 Chemistry prize for CRISPR genome editing, so (i) and (ii) are true.",
+      "sources": [
+        "NobelPrize.org, The Nobel Peace Prize 2023",
+        "NobelPrize.org, The Nobel Prize in Chemistry 2023 and 2020"
+      ]
+    }
+  },
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "general-knowledge",
+    "4": "current-affairs",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "8": "renaissance",
+    "10": "general-knowledge",
+    "11": "general-knowledge",
+    "13": "renaissance",
+    "14": "general-knowledge",
+    "15": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "early-medieval",
+    "22": "early-medieval",
+    "23": "early-medieval",
+    "24": "early-medieval",
+    "25": "early-medieval",
+    "26": "early-medieval",
+    "27": "early-medieval",
+    "28": "early-medieval",
+    "29": "early-medieval",
+    "30": "early-medieval",
+    "31": "early-medieval",
+    "32": "early-medieval",
+    "33": "renaissance-lit",
+    "34": "renaissance-lit",
+    "35": "renaissance-lit",
+    "36": "renaissance-lit",
+    "37": "renaissance-lit",
+    "38": "renaissance-lit",
+    "39": "renaissance-lit",
+    "40": "renaissance-lit",
+    "41": "renaissance-lit",
+    "43": "renaissance-lit",
+    "44": "renaissance-lit",
+    "45": "modern-lit",
+    "46": "modern-lit",
+    "47": "modern-lit",
+    "48": "modern-lit",
+    "49": "modern-lit",
+    "50": "modern-lit",
+    "51": "modern-lit",
+    "52": "modern-lit",
+    "53": "modern-lit",
+    "54": "modern-lit",
+    "55": "modern-lit",
+    "56": "modern-lit",
+    "57": "language-history",
+    "58": "language-history",
+    "59": "language-history",
+    "60": "language-history",
+    "61": "language-history",
+    "62": "language-history",
+    "63": "language-history",
+    "64": "language-history",
+    "65": "language-history",
+    "67": "language-history",
+    "68": "language-history",
+    "69": "grammar",
+    "70": "grammar",
+    "71": "grammar",
+    "72": "grammar",
+    "73": "grammar",
+    "74": "grammar",
+    "75": "grammar",
+    "77": "grammar",
+    "78": "grammar",
+    "80": "grammar",
+    "81": "poetics",
+    "82": "poetics",
+    "83": "poetics",
+    "84": "poetics",
+    "85": "poetics",
+    "86": "poetics",
+    "87": "poetics",
+    "88": "poetics",
+    "89": "poetics",
+    "90": "poetics",
+    "91": "functional-hindi",
+    "92": "functional-hindi",
+    "93": "functional-hindi",
+    "94": "functional-hindi",
+    "95": "functional-hindi",
+    "96": "functional-hindi",
+    "97": "functional-hindi",
+    "98": "functional-hindi",
+    "99": "general-knowledge",
+    "100": "general-knowledge"
+  }
+}

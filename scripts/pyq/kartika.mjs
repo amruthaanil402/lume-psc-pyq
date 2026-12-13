@@ -46,7 +46,37 @@ const SHREE = {
   pre: { 62: "െ", 63: "േ" }, ra: 102, post: { 101: "്യ", 103: "്വ", 181: "്ത", 183: "്ന", 184: "്പ", 185: "്മ", 187: "്സ" },
   latin: (g) => (g >= 239 && g <= 248 ? String(g - 239) : null),
 };
-const TABLES = [[/Kartika/, KARTIKA], [/SHREE-MALX/, SHREE]];
+// Shree-DevX-0001 (CID font; HSA Hindi 100/2025): Devanagari in Unicode order (क = 23 … ह = 59) plus conjuncts and
+// alternate vowel signs, read from a sheet of the embedded glyphs. \u0001 marks a pre-base ि and \u0002 a reph, which
+// reorderDev() moves to Unicode order. Its digits start at 417 ("0").
+const DEVX = {
+  gid: {
+    4: "ँ", 5: "ं", 6: "ः", 7: "अ", 9: "इ", 11: "उ", 12: "ऊ", 13: "ऋ", 17: "ए",
+    23: "क", 24: "ख", 25: "ग", 26: "घ", 28: "च", 29: "छ", 30: "ज", 33: "ट", 34: "ठ", 35: "ड", 36: "ढ", 37: "ण", 38: "त", 39: "थ",
+    40: "द", 41: "ध", 42: "न", 44: "प", 45: "फ", 46: "ब", 47: "भ", 48: "म", 49: "य", 50: "र", 52: "ल", 55: "व", 56: "श", 57: "ष",
+    58: "स", 59: "ह", 62: "ा", 63: "\u0001", 64: "ी", 65: "ु", 66: "ू", 67: "ृ", 71: "े", 72: "ै", 73: "ॉ", 75: "ो", 76: "ौ", 77: "्",
+    86: "ज़", 87: "ड़", 88: "ढ़", 89: "फ़", 95: "।", 124: "ें", 125: "े\u0002", 127: "ैं", 130: "\u0002", 132: "्र",
+    134: "श्र", 136: "त्त", 137: "क्ष", 138: "ज्ञ", 139: "क्", 140: "ख्", 144: "च्", 146: "ज्", 150: "ठ्", 153: "ण्", 154: "त्",
+    156: "द्", 157: "ध्", 158: "न्", 160: "प्", 162: "ब्", 163: "भ्", 164: "म्", 166: "\u0001", 167: "\u0001", 168: "ल्", 171: "व्",
+    172: "श्", 173: "ष्", 174: "स्", 186: "ीं", 187: "ी\u0002", 189: "ी", 195: "ु", 196: "ू",
+    201: "क्र", 203: "ग्र", 204: "ज्र", 206: "त्र", 207: "द्र", 208: "प्र", 209: "फ्र", 210: "ब्र", 211: "भ्र", 212: "म्र", 218: "क्त",
+    233: "ट्ट", 246: "द्द", 247: "द्ध", 251: "द्म", 252: "द्य", 253: "द्व", 254: "न्न", 255: "प्त", 259: "श्च", 263: "ष्ट", 264: "ष्ठ",
+    267: "ह्म", 268: "ह्य", 273: "दृ", 274: "रु", 275: "रू", 284: "ों", 286: "ों\u0002", 296: "हु", 297: "हू", 306: "रे",
+    330: "े", 331: "ै", 332: "ें", 338: "ं", 344: "ु", 345: "ू", 349: "ृ", 355: "ु", 356: "ू", 359: "्र", 367: "ष्ट्य",
+    413: ",", 415: ".", 432: "?", 454: "-",
+  },
+  pre: {}, ra: -1, post: {},
+  latin: (g) => (g >= 417 && g <= 426 ? String(g - 417) : null),
+};
+// Puts the Shree-DevX pre-base ि after its cluster and the reph (र्) before the cluster it sits on.
+const DC = "[\\u0915-\\u0939\\u0958-\\u095F]\\u093C?";
+const CLUSTER = new RegExp("\\u0001((?:" + DC + "\\u094D)*" + DC + ")", "gu");
+const REPH = new RegExp("((?:" + DC + "\\u094D)*" + DC + ")([\\u093E-\\u094C\\u0901-\\u0903\\u0945]*)\\u0002", "gu");
+export function reorderDev(s) {
+  return s.replace(CLUSTER, "$1ि").replace(/\u0001/g, "ि").replace(/इ\u0002/g, "ई").replace(REPH, "र्$1$2").replace(/\u0002/g, "")
+    .replace(/अा/g, "आ").replace(/अो/g, "ओ").replace(/अौ/g, "औ").replace(/अॉ/g, "ऑ").replace(/एै/g, "ऐ").replace(/।।/g, "॥");
+}
+const TABLES = [[/Kartika/, KARTIKA], [/SHREE-MALX/, SHREE], [/Shree-DevX/i, DEVX]];
 const tableFor = (name) => (TABLES.find(([re]) => re.test(name || "")) || [])[1];
 // Simple (non-CID) Kartika subsets come out as U+100000 + font index * 0x1000 + char code; CMAPS[font index] maps code -> gid.
 // Glyph tokens: CID fonts come out as U+E0000 + cid font no. × 0x1000 + CID (CID = glyph id),
@@ -94,7 +124,7 @@ function patchedWorker() {
     const from = "const glyphUnicode = glyph.unicode;";
     if (!w.includes(from)) throw new Error("pdfjs worker changed: patch point not found");
     writeFileSync(fileURLToPath(out), w.replace(from,
-      'const glyphUnicode = !/Kartika|SHREE-MALX/.test(font.name||"") ? glyph.unicode : (() => { const key = font.composite ? "__kcid" : "__kfonts"; const r = (globalThis[key] ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint((font.composite ? 0xE0000 : 0x100000) + k * 0x1000 + glyph.originalCharCode); })();'));
+      'const glyphUnicode = !/Kartika|SHREE-MALX|Shree-DevX/i.test(font.name||"") ? glyph.unicode : (() => { const key = font.composite ? "__kcid" : "__kfonts"; const r = (globalThis[key] ||= []); let k = r.indexOf(font.name); if (k < 0) { r.push(font.name); k = r.length - 1; } return String.fromCodePoint((font.composite ? 0xE0000 : 0x100000) + k * 0x1000 + glyph.originalCharCode); })();'));
   }
   return out.href;
 }
@@ -136,5 +166,5 @@ if (process.argv[2]) {
     }
     text += line + `\n--- page ${p} ---\n`;
   }
-  process.stdout.write(decode(text, globalThis.__kfonts || [], await simpleFontCmaps(bytes), globalThis.__kcid || []));
+  process.stdout.write(reorderDev(decode(text, globalThis.__kfonts || [], await simpleFontCmaps(bytes), globalThis.__kcid || [])));
 }

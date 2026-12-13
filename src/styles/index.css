@@ -20,8 +20,8 @@
   --color-wrong: #d9473f;
   --color-wrong-soft: #fbe4e2;
 
-  --font-display: "Geist", "Noto Sans Malayalam", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", "Noto Sans Malayalam", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Geist", "Noto Sans Malayalam", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Malayalam", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
 
   --radius-chip: 12px;
   --radius-card: 20px;
@@ -53,7 +53,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-[lang="ml"] {
+[lang="ml"],
+[lang="hi"] {
   line-height: 1.75;
 }
 

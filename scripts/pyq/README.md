@@ -19,6 +19,8 @@ npm install
    If the output is Latin-extended junk ("íĒĘĉđŗïđÝ"), the paper's Malayalam is set in the Unicode font
    Kartika or SHREE-MALX-0501 (the 2025 HSA papers, e.g. Mathematics 101/2025, Malayalam 096/2025): use `node kartika.mjs paper.pdf` instead. It reads each glyph's id
    and maps it to Malayalam with the table for that font; unmapped glyphs come out as ⟦gid⟧ and need adding to the table.
+   Hindi papers: the 2025 HSA Hindi paper's Shree-DevX-0001 is read by `kartika.mjs` too (its `DEVX` table); papers in the
+   legacy ASCII Devanagari font SHREE-DEV-0708 (HSA Hindi 040/2022) go through `node devconvert.mjs paper.pdf`.
 2. **Answer key text.** The key PDF is plain text:
    ```powershell
    node extract.mjs key.pdf | Out-File -Encoding utf8 papers/069_2017_key.txt

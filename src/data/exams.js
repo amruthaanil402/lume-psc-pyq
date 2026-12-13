@@ -57,7 +57,7 @@ export const examGroups = [
           { id: "hsa-maths", name: "Mathematics", ml: "ഗണിതശാസ്ത്രം", status: "live" },
           { id: "hsa-english", name: "English", ml: "ഇംഗ്ലീഷ്", status: "live" },
           { id: "hsa-malayalam", name: "Malayalam", ml: "മലയാളം", status: "live" },
-          { id: "hsa-hindi", name: "Hindi", ml: "ഹിന്ദി", status: "soon" },
+          { id: "hsa-hindi", name: "Hindi", ml: "ഹിന്ദി", status: "live" },
           { id: "hsa-arabic", name: "Arabic", ml: "അറബിക്", status: "soon" },
           { id: "hsa-sanskrit", name: "Sanskrit", ml: "സംസ്കൃതം", status: "soon" },
           { id: "hsa-urdu", name: "Urdu", ml: "ഉറുദു", status: "soon" },

@@ -46,6 +46,8 @@ import * as hseTopics from "./hsaeng/topics";
 import { papers as hsePapers } from "./hsaeng/questions";
 import * as hsmlTopics from "./hsamal/topics";
 import { papers as hsmlPapers } from "./hsamal/questions";
+import * as hshiTopics from "./hsahin/topics";
+import { papers as hshiPapers } from "./hsahin/questions";
 
 export const banks = {
   ldc: {
@@ -254,5 +256,14 @@ export const banks = {
     topicGroups: hsmlTopics.topicGroups,
     topics: hsmlTopics.topics,
     papers: hsmlPapers,
+  },
+  "hsa-hindi": {
+    id: "hsa-hindi",
+    name: "High School Teacher (Hindi)",
+    short: "HSA Hindi",
+    syllabusRef: hshiTopics.SYLLABUS_REF,
+    topicGroups: hshiTopics.topicGroups,
+    topics: hshiTopics.topics,
+    papers: hshiPapers,
   },
 };
