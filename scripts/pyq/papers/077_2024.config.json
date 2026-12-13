@@ -1,0 +1,192 @@
+{
+  "title": "Part Time HST (Malayalam) / HST (Malayalam) by transfer, Cat. 444/2023, 501/2023, 597/2023, 28 Jun 2024 (Question Code 077/2024)",
+  "idPrefix": "hsml-2024-077",
+  "replace": [
+    [
+      "⟨Á⟩",
+      "ത്ന"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Malayalam",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "444/2023",
+    "date": "2024-06-28",
+    "paperCode": "077/2024",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-06/077-2024-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-07/77-24.pdf"
+  },
+  "exclude": {
+    "2": "two statements are wrong: the Arya Samaj was founded in 1875, and Dayananda's book is Satyarth Prakash, not 'Satyartha Bhoomika'",
+    "15": "disputable key: mass does not change on the Moon (it stays 90 kg); the keyed 15 kg mixes up mass and weight",
+    "35": "deleted by the PSC in the final answer key",
+    "69": "disputable key: 'അ' is not a phoneme pronounced both as a palatal and a labial",
+    "79": "disputable key: television broadcasting in India began on 15 September 1959, not 1 September",
+    "93": "disputable key: Ayyankali's Sadhu Jana Paripalana Sangham is dated 1907 in most sources; the key says 1905"
+  },
+  "fixes": {
+    "4": {
+      "fixedOrder": true
+    },
+    "8": {
+      "fixedOrder": true
+    },
+    "9": {
+      "fixedOrder": true
+    },
+    "13": {
+      "fixedOrder": true
+    },
+    "14": {
+      "fixedOrder": true
+    },
+    "24": {
+      "fixedOrder": true
+    },
+    "42": {
+      "fixedOrder": true
+    },
+    "44": {
+      "fixedOrder": true
+    },
+    "46": {
+      "fixedOrder": true
+    },
+    "53": {
+      "fixedOrder": true
+    },
+    "56": {
+      "fixedOrder": true
+    },
+    "91": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {
+    "10": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "Mission Divyastra (11 March 2024) was the first flight test of the Agni-5 missile with MIRV technology, by DRDO.",
+      "sources": [
+        "PIB, 'PM congratulates DRDO scientists for Mission Divyastra' (11 Mar 2024)",
+        "DRDO press release, 11 Mar 2024"
+      ]
+    },
+    "11": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "Alok Shukla (Chhattisgarh, Hasdeo Arand forests) received the Goldman Environmental Prize in April 2024, for Asia.",
+      "sources": [
+        "Goldman Environmental Prize, 2024 recipients: Alok Shukla",
+        "The Hindu, 30 Apr 2024"
+      ]
+    },
+    "12": {
+      "status": "verified",
+      "checkedOn": "2026-12-13",
+      "note": "The 2023 Nobel Peace Prize went to Narges Mohammadi 'for her fight against the oppression of women in Iran and her fight to promote human rights and freedom for all'.",
+      "sources": [
+        "NobelPrize.org, The Nobel Peace Prize 2023"
+      ]
+    }
+  },
+  "topics": {
+    "1": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "8": "general-knowledge",
+    "9": "general-knowledge",
+    "10": "current-affairs",
+    "11": "current-affairs",
+    "12": "current-affairs",
+    "13": "general-knowledge",
+    "14": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "poetry",
+    "22": "poetry",
+    "23": "poetry",
+    "24": "poetry",
+    "25": "poetry",
+    "26": "poetry",
+    "27": "poetry",
+    "28": "criticism",
+    "29": "poetry",
+    "30": "poetry",
+    "31": "fiction",
+    "32": "fiction",
+    "33": "fiction",
+    "34": "fiction",
+    "36": "fiction",
+    "37": "fiction",
+    "38": "fiction",
+    "39": "fiction",
+    "40": "fiction",
+    "41": "prose",
+    "42": "prose",
+    "43": "prose",
+    "44": "prose",
+    "45": "prose",
+    "46": "prose",
+    "47": "prose",
+    "48": "prose",
+    "49": "media",
+    "50": "media",
+    "51": "criticism",
+    "52": "criticism",
+    "53": "criticism",
+    "54": "criticism",
+    "55": "criticism",
+    "56": "criticism",
+    "57": "criticism",
+    "58": "criticism",
+    "59": "criticism",
+    "60": "criticism",
+    "61": "linguistics",
+    "62": "linguistics",
+    "63": "linguistics",
+    "64": "linguistics",
+    "65": "poetry",
+    "66": "linguistics",
+    "67": "linguistics",
+    "68": "linguistics",
+    "70": "linguistics",
+    "71": "media",
+    "72": "media",
+    "73": "media",
+    "74": "media",
+    "75": "media",
+    "76": "media",
+    "77": "media",
+    "78": "media",
+    "80": "media",
+    "81": "performing-arts",
+    "82": "performing-arts",
+    "83": "performing-arts",
+    "84": "culture-folklore",
+    "85": "linguistics",
+    "86": "performing-arts",
+    "87": "performing-arts",
+    "88": "performing-arts",
+    "89": "culture-folklore",
+    "90": "renaissance",
+    "91": "culture-folklore",
+    "92": "performing-arts",
+    "94": "culture-folklore",
+    "95": "culture-folklore",
+    "96": "culture-folklore",
+    "97": "renaissance",
+    "98": "performing-arts",
+    "99": "culture-folklore",
+    "100": "renaissance"
+  }
+}

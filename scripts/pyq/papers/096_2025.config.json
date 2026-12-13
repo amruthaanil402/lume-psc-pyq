@@ -1,0 +1,191 @@
+{
+  "title": "HST Malayalam, Cat. 476/2024, 601/2024, 1 Aug 2025 (Question Code 096/2025)",
+  "idPrefix": "hsml-2025-096",
+  "replace": [
+    [
+      "ഭർതൃപീഢന",
+      "ഭർതൃപീഡന"
+    ],
+    [
+      "വൈഞ്ജാനിക",
+      "വൈജ്ഞാനിക"
+    ],
+    [
+      "മൈക്രാബ്ലോഗിങ്",
+      "മൈക്രോബ്ലോഗിങ്"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Malayalam",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "476/2024",
+    "date": "2025-08-01",
+    "paperCode": "096/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/96-2025.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-09/finalkeyforomr_96_25.pdf"
+  },
+  "exclude": {
+    "2": "deleted by the PSC in the final answer key",
+    "4": "deleted by the PSC in the final answer key",
+    "10": "statement (C), that uniting the French people is an aim of the Tour de France, cannot be fact-checked as worded",
+    "18": "option (D) is misprinted ('സിതറ്റിക്ക്'), so the keyed answer cannot be read reliably",
+    "23": "options (A) and (C) both name the same book (Doctrina Christam en Lingua Malauar Tamul, 1578)",
+    "49": "deleted by the PSC in the final answer key",
+    "61": "deleted by the PSC in the final answer key",
+    "77": "disputable key: statement 2 calls reversal and recognition kinds of hamartia; they are plot elements, not kinds of hamartia",
+    "89": "deleted by the PSC in the final answer key",
+    "96": "deleted by the PSC in the final answer key"
+  },
+  "fixes": {
+    "1": {
+      "fixedOrder": true
+    },
+    "2": {
+      "fixedOrder": true
+    },
+    "4": {
+      "fixedOrder": true
+    },
+    "5": {
+      "fixedOrder": true
+    },
+    "6": {
+      "fixedOrder": true
+    },
+    "8": {
+      "fixedOrder": true
+    },
+    "9": {
+      "fixedOrder": true
+    },
+    "10": {
+      "fixedOrder": true
+    },
+    "13": {
+      "fixedOrder": true
+    },
+    "14": {
+      "fixedOrder": true
+    },
+    "62": {
+      "fixedOrder": true
+    },
+    "70": {
+      "fixedOrder": true
+    },
+    "75": {
+      "fixedOrder": true
+    },
+    "76": {
+      "fixedOrder": true
+    },
+    "77": {
+      "fixedOrder": true
+    },
+    "89": {
+      "fixedOrder": true
+    },
+    "93": {
+      "fixedOrder": true
+    },
+    "98": {
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "3": "renaissance",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "8": "general-knowledge",
+    "9": "general-knowledge",
+    "11": "general-knowledge",
+    "12": "general-knowledge",
+    "13": "general-knowledge",
+    "14": "general-knowledge",
+    "15": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "19": "pedagogy",
+    "20": "culture-folklore",
+    "21": "linguistics",
+    "22": "media",
+    "24": "fiction",
+    "25": "performing-arts",
+    "26": "culture-folklore",
+    "27": "linguistics",
+    "28": "media",
+    "29": "linguistics",
+    "30": "culture-folklore",
+    "31": "performing-arts",
+    "32": "media",
+    "33": "linguistics",
+    "34": "performing-arts",
+    "35": "performing-arts",
+    "36": "linguistics",
+    "37": "performing-arts",
+    "38": "performing-arts",
+    "39": "linguistics",
+    "40": "linguistics",
+    "41": "performing-arts",
+    "42": "media",
+    "43": "linguistics",
+    "44": "culture-folklore",
+    "45": "performing-arts",
+    "46": "culture-folklore",
+    "47": "culture-folklore",
+    "48": "renaissance",
+    "50": "performing-arts",
+    "51": "renaissance",
+    "52": "renaissance",
+    "53": "linguistics",
+    "54": "media",
+    "55": "media",
+    "56": "culture-folklore",
+    "57": "media",
+    "58": "linguistics",
+    "59": "linguistics",
+    "60": "media",
+    "62": "prose",
+    "63": "prose",
+    "64": "prose",
+    "65": "prose",
+    "66": "prose",
+    "67": "prose",
+    "68": "prose",
+    "69": "prose",
+    "70": "prose",
+    "71": "criticism",
+    "72": "criticism",
+    "73": "criticism",
+    "74": "criticism",
+    "75": "criticism",
+    "76": "criticism",
+    "78": "criticism",
+    "79": "criticism",
+    "80": "linguistics",
+    "81": "poetry",
+    "82": "poetry",
+    "83": "poetry",
+    "84": "poetry",
+    "85": "poetry",
+    "86": "poetry",
+    "87": "poetry",
+    "88": "poetry",
+    "90": "fiction",
+    "91": "poetry",
+    "92": "criticism",
+    "93": "fiction",
+    "94": "fiction",
+    "95": "fiction",
+    "97": "fiction",
+    "98": "fiction",
+    "99": "fiction",
+    "100": "fiction"
+  }
+}
