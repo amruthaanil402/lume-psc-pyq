@@ -1,0 +1,467 @@
+{
+  "title": "KAS Officer (Junior Time Scale) Trainee, Streams I–III, Preliminary Paper I, Cat. 001/2025, 002/2025, 003/2025, 14 Jun 2025 (Question Code 064/2025)",
+  "idPrefix": "kas-2025-064",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "KAS Prelims Paper I",
+    "category": "001/2025, 002/2025, 003/2025",
+    "date": "2025-06-14",
+    "paperCode": "064/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/64-25-M%20%28A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/finalkeyforomr_malayalam-1.pdf"
+  },
+  "exclude": {
+    "10": "deleted by the PSC",
+    "15": "deleted by the PSC",
+    "17": "deleted by the PSC",
+    "19": "disputable framing: names a 1513 Portuguese–Calicut accord as the agreement that altered the balance of maritime power in the Arabian Sea; the other options are invented treaties",
+    "23": "deleted by the PSC",
+    "77": "needs the pie chart",
+    "79": "needs the figure",
+    "83": "disputable key: the angle between the hands at 10:10 is 115°; the key gives the reflex angle 245°",
+    "84": "deleted by the PSC",
+    "91": "deleted by the PSC"
+  },
+  "fixes": {
+    "1": {
+      "question": "Which of the following about Rudradaman is/are correct ?\ni. He is known for Junagadh inscription.\nii. He undertook the restoration of a reservoir called Sudarshana Lake.\niii. He defeated the Satkarni ruler Gautamiputra.\niv. He married his daughter to Gautamiputra’s son, Vashishthiputra Pulumavi.",
+      "fixedOrder": true
+    },
+    "2": {
+      "question": "Which of the following is/are not correctly matched ?\ni. Vikramankdevacarita – Bilhan\nii. Mattavilasa – Mahendravikramavarman\niii. Svapnavasavadatta – Bāna\niv. Devichandragupta – Visākhadatta",
+      "fixedOrder": true
+    },
+    "3": {
+      "question": "Which of the following ancient text refers to Chandragupta Maurya as being of low social origin?"
+    },
+    "4": {
+      "question": "Which of the following is not correct about ancient literature?"
+    },
+    "5": {
+      "question": "Which of the following is/are not correct about the Mughal Jagirdāri System ?\ni. All Mansabdārs were Jagirdārs.\nii. Mansabdār was assigned a Jāgir that was officially estimated to yield an equivalent amount of revenue.\niii. A small portion of Jāgir were also given to the Baluch and Ghakkar chiefs.\niv. After few years of revenue collection rights a Jāgirdar was given hereditary rights in his assignment.",
+      "fixedOrder": true
+    },
+    "6": {
+      "question": "Which of the following is/are not correctly matched ?\ni. Bal Gangadhar Tilak : Tenets of the New Party\nii. Lala Harkishan Lal : Tribune\niii. Lala Lajpat Rai : Bharat Mata\niv. Sirajuddin Ahmad : Anjuman-i-Mohibban-i-Watan",
+      "fixedOrder": true
+    },
+    "7": {
+      "question": "Consider the following events of the Indian National movement :\nI. RIN mutiny II. Cabinet mission\nIII. Cripps mission IV. Shimla Conference What is the correct chronological order of these events?"
+    },
+    "8": {
+      "question": "Consider the following statements :\nStatement I : Rajkumar Shukla invited Mahatma Gandhi to lead the Champaran Satyagraha in Bihar in 1917.\nStatement II : The farmers of Champaran were forced to grow indigo under the Tinkathia System. Which of the following is correct in respect of the above statements?",
+      "fixedOrder": true
+    },
+    "9": {
+      "question": "Consider the following :\n1. Sido 2. Velu Thampi 3. Chinnava\n4. Vijayarama 5. Birsa 6. Rampa Who among the above were the tribal leaders?",
+      "fixedOrder": true
+    },
+    "10": {
+      "question": "Which of the following is/are not correct about the Second Five year Plan ?\ni. Bombay Plan for economic development was proposed.\nii. It was based on Mahalanobis model.\niii. Hydroelectric Power Projects were established.\niv. Rourkela, Bhilai and Durgapur Steel Plants were established.\nv. Gadgil Yojna of economic self-sufficiency was started.",
+      "fixedOrder": true
+    },
+    "11": {
+      "question": "Which event directly led to the formation of the State of Kerala on November 1, 1956?"
+    },
+    "12": {
+      "question": "The “Education Bill” introduced by the first EMS Ministry in Kerala caused significant controversy. What was its primary focus?"
+    },
+    "13": {
+      "question": "Which social reformer founded the “Sadhu Jana Paripalana Sangham”?"
+    },
+    "14": {
+      "question": "The “Temple Entry Proclamation” of 1936 was issued by which Maharaja of Travancore?"
+    },
+    "15": {
+      "question": "Which Treaty between the English East India Company and Travancore in 1795, heavily impacted the economic autonomy of Travancore?"
+    },
+    "16": {
+      "question": "What was the primary goal of the “Nivarthana Agitation”?"
+    },
+    "17": {
+      "question": "Who presided over the Aluva Religious Conference of 1924, a significant event that promoted interfaith dialogue and social reform in Kerala?"
+    },
+    "18": {
+      "question": "Which specific clause within the Madras Estates Land Act of 1908, despite its overall intent, inadvertently exacerbated the pre-existing vulnerabilities of certain tenant groups in the Malabar region?"
+    },
+    "19": {
+      "question": "Which specific Trade Agreement, prior to the arrival of the East India Company, significantly altered the balance of maritime power in the Arabian sea, thereby indirectly contributing to the later vulnerability of Malabar’s Coastal Trade?"
+    },
+    "20": {
+      "question": "Which specific event or meeting facilitated T.K. Madhavan’s ability to bring the issue of untouchability in Kerala to Mahatma Gandhi’s direct attention?"
+    },
+    "21": {
+      "question": "Pentagonal International System of 1970s included"
+    },
+    "22": {
+      "question": "Which of the following treaties did not redraw the map of Europe?"
+    },
+    "23": {
+      "question": "Match the following.\ni. Guided democracy a. USA\nii. Progressive movement b. Bukharin\niii. decolonization c. Sukarno\niv. Huk Rebellion d. Philippines"
+    },
+    "24": {
+      "question": "Organization of African Unity intended to",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "Who analysed the role of print media in imagining nationhood?"
+    },
+    "26": {
+      "question": "Yom Kippur War was fought to"
+    },
+    "27": {
+      "question": "Find which statement is not true."
+    },
+    "28": {
+      "question": "Whose name is associated with the study of capitalism?"
+    },
+    "29": {
+      "question": "Choose the correct chronological order for the following matters.\ni. Monroe doctrine ii. Concert of Europe\niii. Zollverein iv. Young Italy"
+    },
+    "30": {
+      "question": "Match the following.\ni. Alexander Gerschenkron a. Core, periphery, semi-periphery states\nii. Immanuel Wallerstein b. Analysis of economic backwardness\niii. Eric Hobsbawm c. History-at-a-distance\niv. Fernand Braudel d. Real socialism"
+    },
+    "31": {
+      "question": "Find out the correct arrangement of the following journals in the order of their editors given below.\ni. P. S. Varier ii. Moorkoth Sreenivasan\niii. Kumaranasaan iv. Makthi Thangal"
+    },
+    "32": {
+      "question": "Give the name of the musical instrument which is used in Soapanasangeetham."
+    },
+    "33": {
+      "question": "Koimpidaran (Koyimpada Nair) is the character of which ritualistic art form?"
+    },
+    "34": {
+      "question": "Which one of the following is not an ayurvedic text?"
+    },
+    "35": {
+      "question": "The heroic character, Chengannuraathi belongs to which narrative tradition of Kerala?"
+    },
+    "36": {
+      "question": "Find out the correct chronological order of the following novels."
+    },
+    "37": {
+      "question": "The four languages of the Dakshin Dravida branch are\ni. Tamil, Kannada, Gondi, Malayalam\nii. Tamil, Kannada, Tulu, Malayalam\niii. Tamil, Kannada, Toda, Malayalam\niv. Tamil, Kannada, Malto, Malayalam"
+    },
+    "38": {
+      "question": "Who discovered the Edakkal caves and its Rock art in Wayanad?"
+    },
+    "39": {
+      "question": "Which place is known for Bharateshwara Temple in Kerala?"
+    },
+    "40": {
+      "question": "Which one of the following is the musical and dance performance of the Adiya community in connection with agrarian practices/jobs?"
+    },
+    "41": {
+      "question": "Which among the following province secured highest representation in the Constituent Assembly of India as on 31st December 1947?"
+    },
+    "42": {
+      "question": "Which among the following item is included in concurrent list of Indian Constitution?"
+    },
+    "43": {
+      "question": "Identify the wrong statement with regard to the Power of President of India."
+    },
+    "44": {
+      "question": "Who among the following has right of audience in all courts of India?"
+    },
+    "45": {
+      "question": "Identify the right statement/s from the list given below.\n1. With the proclamation of Art. 358 Article 19 will be automatically suspended.\n2. With the proclamation of Art. 359 Article 19 will be automatically suspended.\n3. The constitutionality of a declaration of emergency can be questioned in court.\n4. Art. 360 has been used three times since independence.",
+      "fixedOrder": true
+    },
+    "46": {
+      "question": "As per the Indian Constitution which is the mandatory population limit to constitute intermediate levels of Panchayat Raj Institutions?"
+    },
+    "47": {
+      "question": "Who is appointed as the leader of the House in Rajya Sabha?"
+    },
+    "48": {
+      "question": "The Inter-State Council is appointed by"
+    },
+    "49": {
+      "question": "To strengthen e-Governance in Panchayati Raj Institutions (PRIs) the Ministry of Panchayati Raj (MoPR) launched _______________ a user-friendly web-based portal."
+    },
+    "50": {
+      "question": "As per Section 7 (1) of the RTI Act, 2005, the information sought concerns the life or liberty of a person, it shall be supplied within"
+    },
+    "51": {
+      "question": "Consider the given four statements and choose the correct answer from the given options. (Under Mahatma Gandhi National Rural Employment Guarantee Scheme)\n1. Gives the Gram Sabha the right to Social Audit of all works and expenditures.\n2. The Barefoot Technician (BFT) Project was launched in 2010-2011.\n3. Project ‘UNNATI’, a skilling project intends to upgrade the skill base of the MGNREGA beneficiaries.\n4. Cluster Facilitation Project was launched in 2014 with the objective to provide SC/ST people the livelihood under MGNREGA.",
+      "fixedOrder": true
+    },
+    "52": {
+      "question": "Match list – I with list – II and choose the correct answer from the given options.\nList – I List – II (E-governance Initiatives of (Initiated/Launched in the Year) Central Government)\na. E-Biz 1. 2013\nb. MeghRaj 2. 2022\nc. DIKSHA 3. 2017\nd. Meri Pehchaan 4. 2014"
+    },
+    "53": {
+      "question": "Which one of the following conventions that India has ratified/party to?"
+    },
+    "54": {
+      "question": "Arrange the following in chronological order. (Summits/meeting hosted by India 2021-2024)\n1. BIMSTEC Business Summit 2. BRICS Summit\n3. First India-Central Asia Summit 4. SCO Summit"
+    },
+    "55": {
+      "question": "Consider the given four statements and choose the correct answer from the given options. Which are the divisions in Ministry of External Affairs, Government of India ?\n1. G-7 2. Indo-Pacific 3. South Asia 4. Eurasia",
+      "fixedOrder": true
+    },
+    "56": {
+      "question": "Match list – I with list – II and choose the correct answer from the given options.\nList – I List – II (Arms Control Group/Convention) (India)\na. UN Convention against Corruption 1. Joined in 2018\nb. Missile Technology Control Regime (MTCR) 2. Ratified in 2011\nc. Conventions on Rights of Persons with Disabilities 3. Joined in 2016\nd. Australia Group (AG) 4. Ratified in 2007"
+    },
+    "57": {
+      "question": "Consider the following tribunals :\n1. Land Tribunal\n2. Administrative Tribunal\n3. Industrial Tribunal Which one of the following is correct with respect to the above ?",
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "Which one of the following is true ?",
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "Which of the following is gender neutral legislation ?",
+      "fixedOrder": true
+    },
+    "60": {
+      "question": "Consider the following :\n1. Pre vaginum test or two finger test\n2. Sexual harassment\n3. Women as property of husband Which of the following Statement is true with respect to the above factors ?",
+      "fixedOrder": true
+    },
+    "61": {
+      "question": "Which of the following legislations is meant for SC/ST ?",
+      "fixedOrder": true
+    },
+    "62": {
+      "question": "Which of the following statements is/are true with respect to Constitutional Amendments?",
+      "fixedOrder": true
+    },
+    "63": {
+      "question": "Consider the statements :\n1. Judicial review power could be exercised only by Supreme Court and High Courts.\n2. Judicial review has its basis in Art. 32 and Art. 226 of the Constitution.\n3. Judicial activism is a form of judicial review. Analyse the above statements and find out which of the following correlations is false with respect to public interest litigation.",
+      "fixedOrder": true
+    },
+    "64": {
+      "question": "Which of the following statements is false with respect to emergency under the Constitution?",
+      "fixedOrder": true
+    },
+    "65": {
+      "question": "Consider the following statements with regard to the fundamental rights :\ni. The doctrine of waiver is inapplicable to fundamental rights as like in the USA Constitution.\nii. The Part-III of the Constitution contains the self executory and non-executory fundamental rights.\niii. The Supreme Court opined in Maneka Gandhi case that the provisions in Part-III are not mutually exclusive and forms part of integrated whole.\niv. The nature of fundamental rights is absolute.\nv. The President of India is authorized to suspend the fundamental rights during the period of emergency except Articles 20 and 21. In the above statements, which are correct?",
+      "fixedOrder": true
+    },
+    "66": {
+      "question": "Assertion (A) : The Part-III and IV of the Constitution are considered as the conscience of the Constitution.\nReason (R) : The principles contained in the Part-IV are moral precepts and it can be enforceable by Art. 37 of the Constitution. Select the correct answer code.",
+      "fixedOrder": true
+    },
+    "67": {
+      "question": "Assertion (A) : Though the people of this country differed in a number of ways, they all were proud to regard themselves as participants in a common heritage and composite culture.\nReason (R) : The foundation of composite culture of India is the Sanskrit language and culture which is the great binding force in India. Select the correct answer code.",
+      "fixedOrder": true
+    },
+    "68": {
+      "question": "Match the following with using correct answer code.\nIncorporated Fundamental Propounded in Rights in Art. 21\ni. Right of elderly persons a. Ashwani Kumar V. Union of India\nii. Right to publish a book b. Meera Santhosh Pal V. Union of India\niii. Right to be forgotten c. State of Maharashtra V. Prabhakar Pandurang Sangzgir\niv. Right to abortion d. Neekunj Todi V. Union of India"
+    },
+    "69": {
+      "question": "With reference to the principle of Rule of Law, consider the following statements :\ni. It is the supreme manifestation of human civilization and culture.\nii. It is an animation of the historical law.\niii. It mandates that power must be unaccountable, governance progressively just and equal.\niv. It is based on the principles of freedom, equality, non-discrimination, fraternity, accountability and non-arbitrariness. Which of the statements given above are correct?",
+      "fixedOrder": true
+    },
+    "70": {
+      "question": "Assertion (A) : Droit Administratif does represent principles and rules laid down by the French Parliament.\nReason (R) : The principles and rules have been developed by the Judges of the Administrative Courts. Select the correct answer code.",
+      "fixedOrder": true
+    },
+    "71": {
+      "question": "15 years ago, the mother’s age was twice the daughter’s age. If 3 years from now, the sum of their ages will be 99, what is the difference between their present ages?"
+    },
+    "72": {
+      "question": "In a society with 100 members, each member plays at least one sport amongst cricket, hockey and volleyball. If 20 members play cricket only, 30 play hockey only, 25 play volleyball only, 12 play both cricket and hockey, 7 play both hockey and volleyball and 3 members play all the sports, then how many members play at least two sports?"
+    },
+    "73": {
+      "question": "In a certain language, ‘CLASS’ is coded as ‘UUCNE’. What is the code for ‘SECTION’?"
+    },
+    "74": {
+      "question": "Suppose A + B means ‘A is the daughter of B’, A ÷ B means ‘A is the mother of B’, A × B means ‘A is the son of B’, A – B means ‘A is the father of B’. If P + Q – R × S ÷ T, then how is P related to T?"
+    },
+    "75": {
+      "question": "X is a three-digit natural number such that the difference between the number and its reverse is 99. Then what is the difference between the digit at the hundred’s place and the digit at the unit’s place of x?",
+      "fixedOrder": true
+    },
+    "76": {
+      "question": "An athlete running on a track falls short of the finish line by 20 m when she runs at a constant speed for a given time. If she increases her speed by 40%, she overshoots by 10 m in the same time. What is the length of the track?"
+    },
+    "77": {
+      "question": "The following Pie chart represents the vehicles used by office goers to reach their office. What is the central angle corresponding to the office goers who use four-wheelers for their commute?"
+    },
+    "78": {
+      "question": "A hundred participants entered a Spell Bee Contest. Rounds were held with 2 participants competing against each other in every round. After each round, the loser of the round gets eliminated from the contest and the winner of the round continues in the game. If none of the rounds resulted in a tie/draw, how many rounds were played to decide the final winner?"
+    },
+    "79": {
+      "question": "In the figure given below, AC is the diameter of the circle. If AB = 12 cm and BC = 5 cm, find the area of the shaded region."
+    },
+    "80": {
+      "question": "The negation of the statement “Amit lives in Delhi and Aman does not live in Mumbai” is"
+    },
+    "81": {
+      "question": "The 100th common term between the series 3 + 5 + 7 + 9 + ... and 3 + 6 + 9 + 12 + ... is"
+    },
+    "82": {
+      "question": "Given that 15th March, 2025 is a Saturday, which date of March, 2050 among the following is a Sunday?"
+    },
+    "83": {
+      "question": "What is the angle between the hour hand and the minute hand of a clock when the clock shows 10 hours 10 minutes?"
+    },
+    "84": {
+      "question": "If the rate of interest is 15%, then what is the difference between compound interest and simple interest received on Rs. 10,000 after 3 years from now?"
+    },
+    "85": {
+      "question": "A shopkeeper sold a product at 10% loss. Had his selling price been Rs. 100 more, he would have made a profit of 10%. What was the cost price?"
+    },
+    "86": {
+      "question": "Statement : The Earth’s outer core is liquid, while the inner core is solid. assertion : The immense pressure at the Earth’s center forces the inner core into a solid state despite its high temperature. Which of the following is correct?",
+      "fixedOrder": true
+    },
+    "87": {
+      "question": "Which of the following statements are correct in relation to the rotational characteristics of planets in our solar system ?\ni. With the exception of Venus and Mars, all the planets rotate in the same clockwise direction.\nii. With the exception of Uranus and Neptune, all the planets rotate in the same counter clockwise direction.\niii. With the exception of Venus and Uranus, all the planets rotate in the same counter clockwise direction.\niv. All the planet’s orbits lie close to the same plane (the plane of the ecliptic) passing through the Sun’s equator.",
+      "fixedOrder": true
+    },
+    "88": {
+      "question": "Arrange the following atmospheric components in order from most abundant to least abundant.\n1. Argon 2. Nitrogen 3. Carbon dioxide 4. Oxygen"
+    },
+    "89": {
+      "question": "Match the term with its description regarding air mass stability.\nTerm Description\ni. Stable air mass a. Air that resists vertical motion, leading to layered clouds and smooth air\nii. Unstable air mass b. Air that promotes vertical motion, leading to thunderstorms and turbulent air\niii. Conditional instability c. Air that is stable for unsaturated air, but becomes unstable when saturated"
+    },
+    "90": {
+      "question": "Arrange the following steps in the process of coral bleaching.\n1. Corals expel their symbiotic algae.\n2. Increased water temperature.\n3. Corals loose their colour and become stressed.\n4. Reduced photosynthetic activity."
+    },
+    "92": {
+      "question": "Match the volcanic component with the function.\nComponent Function\ni. Magma chamber a. Pathway for Magma to rise\nii. Conduit b. Storage of molten rock beneath the surface\niii. Vent c. Opening through which volcanic gases and materials escape"
+    },
+    "93": {
+      "question": "Around a low pressure center in the Northern Hemisphere, surface winds"
+    },
+    "94": {
+      "question": "Which characteristic of an underwater earthquake is most likely to generate a Tsunami?"
+    },
+    "95": {
+      "question": "Which of the following statements accurately describes a debris flow?"
+    },
+    "96": {
+      "question": "Which of the following physical features that are developed in the upper or mountain course of a river?"
+    },
+    "97": {
+      "question": "Which of the following is not a cause of cultural lag?"
+    },
+    "98": {
+      "question": "Match List – 1 with List – 2 and select the correct answer from the codes given below.\nList – 1 (Tribes) : a. Soligas, b. Kolis, c. Kurumbas, d. Baigas\nList – 2 (States) : i. Kerala, ii. Madhya Pradesh, iii. Karnataka, iv. Maharashtra"
+    },
+    "99": {
+      "question": "The term “troposphere temperature fall” refers to"
+    },
+    "100": {
+      "question": "The planetary winds that move between the equatorial lowlands and the subtropical highlands, is known as"
+    }
+  },
+  "factCheck": {
+    "54": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "BRICS Summit hosted by India (virtual), 9 Sep 2021; first India–Central Asia Summit (virtual), 27 Jan 2022; SCO Summit (virtual), 4 Jul 2023; first BIMSTEC Business Summit, New Delhi, 6–8 Aug 2024.",
+      "sources": [
+        "https://www.newsonair.gov.in/first-edition-of-bimstec-business-summit-held-in-new-delhi"
+      ]
+    }
+  },
+  "topics": {
+    "1": "history",
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "11": "history",
+    "12": "history",
+    "13": "history",
+    "14": "history",
+    "15": "history",
+    "16": "history",
+    "17": "history",
+    "18": "history",
+    "19": "history",
+    "20": "history",
+    "21": "world-history",
+    "22": "world-history",
+    "23": "world-history",
+    "24": "world-history",
+    "25": "world-history",
+    "26": "world-history",
+    "27": "world-history",
+    "28": "world-history",
+    "29": "world-history",
+    "30": "world-history",
+    "31": "kerala-culture",
+    "32": "kerala-culture",
+    "33": "kerala-culture",
+    "34": "kerala-culture",
+    "35": "kerala-culture",
+    "36": "kerala-culture",
+    "37": "kerala-culture",
+    "38": "kerala-culture",
+    "39": "kerala-culture",
+    "40": "kerala-culture",
+    "41": "constitution",
+    "42": "constitution",
+    "43": "constitution",
+    "44": "constitution",
+    "45": "constitution",
+    "46": "constitution",
+    "47": "constitution",
+    "48": "constitution",
+    "49": "governance",
+    "50": "governance",
+    "51": "governance",
+    "52": "governance",
+    "53": "governance",
+    "54": "governance",
+    "55": "governance",
+    "56": "governance",
+    "57": "constitution",
+    "58": "constitution",
+    "59": "governance",
+    "60": "governance",
+    "61": "governance",
+    "62": "constitution",
+    "63": "constitution",
+    "64": "constitution",
+    "65": "constitution",
+    "66": "constitution",
+    "67": "constitution",
+    "68": "constitution",
+    "69": "constitution",
+    "70": "governance",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "74": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "78": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "maths-reasoning",
+    "82": "maths-reasoning",
+    "83": "maths-reasoning",
+    "84": "maths-reasoning",
+    "85": "maths-reasoning",
+    "86": "geography",
+    "87": "geography",
+    "88": "geography",
+    "89": "geography",
+    "90": "geography",
+    "91": "geography",
+    "92": "geography",
+    "93": "geography",
+    "94": "geography",
+    "95": "geography",
+    "96": "geography",
+    "97": "geography",
+    "98": "geography",
+    "99": "geography",
+    "100": "geography"
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "title": "KAS Officer (Junior Time Scale) Trainee, Streams I–III, Preliminary Paper II, Cat. 001/2025, 002/2025, 003/2025, 14 Jun 2025 (Question Code 065/2025)",
+  "idPrefix": "kas-2025-065",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "KAS Prelims Paper II",
+    "category": "001/2025, 002/2025, 003/2025",
+    "date": "2025-06-14",
+    "paperCode": "065/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/065-2025-M-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/kas_final_key_malayalam_paper2_pdf-1.pdf"
+  },
+  "exclude": {
+    "4": "disputable: the keyed MSPs (₹2,300 paddy, ₹2,425 wheat) are the 2024-25 kharif and 2025-26 rabi figures, not 2023-24",
+    "5": "deleted by the PSC",
+    "6": "statement (i) (2024-25 watershed beneficiaries by state) could not be fact-checked",
+    "7": "Economic Survey growth and GVA-share figures could not be fact-checked as worded",
+    "9": "dated ranking (state with the highest renewable energy capacity)",
+    "14": "PLFS quarterly unemployment figures could not be fact-checked as worded",
+    "18": "Economic Survey 2024-25 trade and FDI figures could not be fact-checked as worded",
+    "20": "Kerala sectoral growth figures could not be fact-checked as worded",
+    "22": "deleted by the PSC",
+    "23": "deleted by the PSC",
+    "42": "deleted by the PSC",
+    "81": "deleted by the PSC"
+  },
+  "fixes": {
+    "1": {
+      "question": "Which of the following options is correct? In theory __________ and __________ should be equal, but in practice they typically differ because they are constructed in different approaches.\n(i) National Income and Net National Product.\n(ii) Real GDP and Nominal GDP.\n(iii) Consumer price Index and Producer Price Index.",
+      "fixedOrder": true
+    },
+    "2": {
+      "question": "Which among the following are features of the Fifth Five - year plan?\n(i) The final draft of the plan was prepared by D.P. Dhar.\n(ii) It is primarily focused on 'Garibi Hatao'.\n(iii) The target growth rate was 4.4% while the actual growth rate was 4.8%.\n(iv) Emphasised on employment in contrast to Nehru model.",
+      "fixedOrder": true
+    },
+    "3": {
+      "question": "Which of the following are key objectives of NITI Aayog?\n(i) Formulate policies and strategies to enhance the economic development of the country.\n(ii) Directly oversee the allocation of funds for state-level development projects.\n(iii) Promote cooperative federalism through partnership between the centre and states.\n(iv) Evaluate and replace state governments based on their economic performance.",
+      "fixedOrder": true
+    },
+    "4": {
+      "question": "The MSP for Paddy and Wheat has grown from 850 and 1080 per quintal in 2008-09 to ___________ and __________ per quintal in 2023-24."
+    },
+    "5": {
+      "question": "Match the following schemes/policies with their objectives:\nColumn A Column B\n(i) Agricultural Credit Scheme (A) To provide insurance cover to farmers against losses due to natural calamities\n(ii) Food Corporation of India (FCI) (B) To ensure the availability of credit to farmers for agricultural inputs\n(iii) National Mission on Sustainable Agriculture (NMSA) (C) To procure, store and distribute food grains to maintain food security\n(iv) Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) (D) To enhance irrigation facilities for agriculture and promote efficient water use"
+    },
+    "6": {
+      "question": "Which of the following statements accurately represent the characteristics of PMKSY Scheme?\n(i) The highest number of beneficiaries for the year 2024-25 under the watershed component of PMKSY are Uttar Pradesh followed by Jharkhand.\n(ii) The scheme primarily focuses on providing subsidies for large-scale irrigation projects.\n(iii) The scheme was launched on July 1, 2015.\n(iv) The scheme is fully funded by the Central Government.",
+      "fixedOrder": true
+    },
+    "8": {
+      "question": "Match the following public sector undertakings with their respective category:\nColumn A Column B\n(i) Indian Oil Corporation Limited (A) Navaratna\n(ii) Shipping Corporation of India Limited (B) Miniratna I CPSES\n(iii) Airports Authority of India (C) Miniratna II CPSES\n(iv) National Film Development Corporation Limited (D) Maharatna"
+    },
+    "9": {
+      "question": "Which state ranks highest in renewable energy capacity in India?"
+    },
+    "10": {
+      "question": "In which year was the Competition Commission of India (CCI) established to regulate and promote fair competition in Indian markets?"
+    },
+    "11": {
+      "question": "Which of the following was the key feature of the Bharatmala Pariyojana launched in 2017 under the Ministry of Road Transport and Highways (MORTH)?"
+    },
+    "12": {
+      "question": "What is the primary reason for the Ministry of Environment, Forests (MOEF) issuing notifications on ash Utilization?\n(i) To increase the production of coal and lignite in the country\n(ii) To reduce the requirements of land for ash disposal and address pollution caused by ash\n(iii) To promote the use of imported coal with lower ash content",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "According to Census of India 1911 and 2011, which of the following statements(s) is/are correct? Select the correct answer from the options given below :\nStatement I : The total number of population of India was 25,20,93,390 in 1911.\nStatement II : India’s population has rapidly increased to 1,21,08,54,977 in 2011. Options:",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Consider the following details as per the Periodic Labour Force Survey Report 2023 – 24.\n(i) The unemployment rate for individual aged 15 years and above was 3.2% in 2023 – 24.\n(ii) The urban unemployment rate for people aged 15 years and above was 6.4% in Q2 FY 25.\n(iii) The worker-to-population ratio (WPR) has decreased between 2017–18 and 2023 – 24. Which of the above statements(s) is/are correct? Select the correct answer from the options given below:"
+    },
+    "15": {
+      "question": "UNDP-HDR 2023 – 24 indicated that the following findings. Which of the finding(s) is/are correct? Select the correct answer from the options given below :\n(i) The value of HDI of India was 0.644 in 2022 and stood at 134 rank among 193 countries in the world.\n(ii) The value of India’s Gender Development Index was 0.852 in 2022.\n(iii) The life expectancy at birth was 67.7 years in 2022."
+    },
+    "16": {
+      "question": "Match list I with list II relating to deficit statistics of 2023 – 24 and select the correct answer from the options given below :\nList I List II\n(i) Fiscal deficit (A) 2.0\n(ii) Revenue deficit (B) 2.6\n(iii) Primary deficit (C) 5.6\n(iv) Effective revenue deficit (D) 1.6"
+    },
+    "17": {
+      "question": "Which of the following statements(s) is/are correct about GST council of India? Select the correct answer from the options given below :\n(i) The Union cabinet approved setting up of the GST council and 14th September 2016.\n(ii) The Union finance minister is the Chairman of GST council of India.\n(iii) The first meeting of the GST council was held on 30th September 2016.",
+      "fixedOrder": true
+    },
+    "18": {
+      "question": "The Economic Survey 2024 – 25 released the following status of India’s external sector. Select the correct answer from the options given below :\n(i) India’s total exports (merchandise + services) were USD 602.6 billion in the first nine months of FY 25.\n(ii) India’s total imports during April to December 2024 reached USD 682.2 billion.\n(iii) The gross FDI inflows increased from USD 47.2 billion in first eight months of FY 24 to USD 55.6 billion in the same period of FY 25.",
+      "fixedOrder": true
+    },
+    "19": {
+      "question": "Consider the following statements according to Economic Survey 2024 – 25. Select the correct answer from the options given below :\n(i) India’s current account deficit was 1.2% of GDP in Q2 of FY 25.\n(ii) India’s current account deficit was 1.3% of GDP in Q2 of FY 24.\n(iii) India’s merchandise trade deficit USD 95.3 billion in Q2 of FY 25.",
+      "fixedOrder": true
+    },
+    "20": {
+      "question": "Kerala’s economic performance in 2023-24 was marked by robust growth across all sectors. Which of the following statements correctly represents the changes in sectoral growth from 2022-23 to 2023-24?"
+    },
+    "21": {
+      "question": "Which of the following is a key characteristic of Kerala’s second phase of decentralisation?"
+    },
+    "22": {
+      "question": "The India Skills Report 2024 placed Kerala as the most preferred State for employable talent. Which of the following is a key factor contributing to this ranking?",
+      "fixedOrder": true
+    },
+    "23": {
+      "question": "Which of the following statements about Kerala’s cooperative sector is FALSE?"
+    },
+    "24": {
+      "question": "Which two Sustainable Development Goals (SDGs) did Kerala top in the SDG India Index 2023-24?"
+    },
+    "25": {
+      "question": "Kerala’s first IT corridor is located along which highway?"
+    },
+    "26": {
+      "question": "The Kerala Land Reforms Act, 1963, aimed primarily to:"
+    },
+    "27": {
+      "question": "Match the following social security schemes in Kerala with their respective beneficiary groups\nSocial security scheme Beneficiary group\n(i) Karunya Health Scheme (A) Non-resident Keralites (NRKs)\n(ii) Pravasi Welfare Fund (B) Critical illness patients\n(iii) Kisan Abhiman Scheme (C) Elderly agricultural workers\n(iv) Kerala Agricultural Workers Pension Scheme (D) Small and marginal farmers"
+    },
+    "28": {
+      "question": "Which Kerala tourism initiative promotes responsible tourism practices?"
+    },
+    "29": {
+      "question": "What is one of the key strategies of the 14th Five-Year Plan for higher education in Kerala?"
+    },
+    "30": {
+      "question": "What is the primary goal of the Aardram Mission?"
+    },
+    "31": {
+      "question": "Which of the following is NOT a factor contributing to Kerala’s increasing drought frequency?"
+    },
+    "32": {
+      "question": "Which of the following statements best defines the nature and scope of Science and Technology?"
+    },
+    "33": {
+      "question": "What is a primary objective of national policies on Science and Technology and innovations?"
+    },
+    "34": {
+      "question": "Who is popularly known as the “Missile Man of India” for his significant contributions to defense technology and innovation?"
+    },
+    "35": {
+      "question": "Which government initiative is primarily aimed at promoting the use of ICT?"
+    },
+    "36": {
+      "question": "Netiquette refers to:"
+    },
+    "37": {
+      "question": "Which of the following best describes the benefits of Artificial Intelligence and Robotics?"
+    },
+    "38": {
+      "question": "What role does ICT play in governance?"
+    },
+    "39": {
+      "question": "Which of the following is NOT part of astronaut training for Gaganyaan?"
+    },
+    "40": {
+      "question": "Which of the following is NOT a challenge in developing Reusable Launch Vehicles (RLV)?"
+    },
+    "41": {
+      "question": "Which is India’s first experimental satellite launch vehicle, capable of placing 40 kg class payloads in Low Earth Orbit (LEO)?"
+    },
+    "42": {
+      "question": "Which is the world’s largest solar park?"
+    },
+    "43": {
+      "question": "Which is the largest nuclear power station in India?"
+    },
+    "44": {
+      "question": "This is not an objective of National Green Hydrogen Mission"
+    },
+    "45": {
+      "question": "Which are the sources for Selenium contamination in India among the following?\n(i) Industrial sources\n(ii) Agricultural Practices\n(iii) Ground water",
+      "fixedOrder": true
+    },
+    "46": {
+      "question": "The alternatives for ozone-depleting substances have caused for\n(i) Production of ozone in the atmosphere\n(ii) Increase in Greenhouse effect\n(iii) Increase in the production of compounds with high global warming potential Which of the statement(s) given above is correct?",
+      "fixedOrder": true
+    },
+    "47": {
+      "question": "Which are the major objectives of Kyoto protocol?\n(i) to achieve stabilisation in Greenhouse gas concentration\n(ii) to control persistent organic pollutants\n(iii) to reduce ozone depletion\n(iv) to ensure that food production is not threatened",
+      "fixedOrder": true
+    },
+    "48": {
+      "question": "Development projects can be started within 10km of a protected forest such as a sanctuary and National Park.\n(i) The statement is incorrect\n(ii) Clearance from the National Board for Wildlife is required\n(iii) Permission from the State Forest Department is required\n(iv) Permission from the State Forest Department is not required Which of the statement(s) given above is correct?",
+      "fixedOrder": true
+    },
+    "49": {
+      "question": "“Eco-Sensitive Zones (‘ESZ’)” are\n(i) the areas notified under Environment (Protection) Act, 1986 around National Parks and sanctuaries, etc\n(ii) the areas notified under Wild Life (Protection) Act, 1972 around National Parks and sanctuaries, etc\n(iii) the areas notified under Forest (conservation) Act, 1980 around National Parks and sanctuaries, etc Which of the statement(s) given above is correct?",
+      "fixedOrder": true
+    },
+    "50": {
+      "question": "Which statement(s) on Carbon offset is correct?\n(i) Carbon offsets are credits for reductions in green house emissions\n(ii) Carbon offsets are tradable unused quota of GHG emissions permitted to the countries\n(iii) Carbon offsets are quantified and sold in metric tons of carbon dioxide equivalent\n(iv) Carbon offsets are total emissions of GHGs over a period of time by an individual",
+      "fixedOrder": true
+    },
+    "51": {
+      "question": "Choose an appropriate synonym for the word ‘deference’ in the sentence. The young lawyer spoke with deference to the judge, acknowledging her years of experience and wisdom."
+    },
+    "52": {
+      "question": "Complete the sentence using the present perfect tense form and mark your answer in the response sheet. They ___________ each other since their childhood."
+    },
+    "53": {
+      "question": "Choose appropriate connectives and mark your answer in the response sheet. ___________ the opportunity arises, seize it without hesitating ________ fearing __________ you might fail."
+    },
+    "54": {
+      "question": "Convert the sentence into complex sentence and mark your answer in the response sheet. He was indifferent and they punished him."
+    },
+    "55": {
+      "question": "Complete the sentence using a suitable preposition and mark your answer in the response sheet. I filled the tank, but unfortunately I filled it ___________ the wrong kind of fuel."
+    },
+    "56": {
+      "question": "Choose an appropriate phrasal verb and mark your answer in the response sheet. They were walking too fast, I could not ___________ with them."
+    },
+    "57": {
+      "question": "Fill in with appropriate pronouns. It’s an interesting book; I read this long ago. It is not mine, it is ___________."
+    },
+    "58": {
+      "question": "Rewrite the sentence using correct punctuation and mark your answer in the response sheet. Even though it was late almost midnight she continued reading her book unable to put it down knowing that she would regret staying up so late."
+    },
+    "59": {
+      "question": "Correct the error if any in the given sentence and mark your answer in the response sheet. The sceneries are beautiful.",
+      "fixedOrder": true
+    },
+    "60": {
+      "question": "Complete the sentence using the correct verb form and mark your answer in the response sheet. The life span of certain species ___________ very short."
+    },
+    "61": {
+      "question": "Add a suitable question tag and mark your answer in the response sheet. We used to study together."
+    },
+    "62": {
+      "question": "Insert the most suitable adverb of cause and mark your answer in the response sheet. He was late for the meeting, __________ he missed the initial proceedings of the event."
+    },
+    "63": {
+      "question": "Use the adjective provided in the bracket in appropriate position and mark your answer in the response sheet. She found books to be her only source of happiness (rare)."
+    },
+    "64": {
+      "question": "Choose the correct active voice and mark your answer in the response sheet. The lesson was explained by the teacher clearly."
+    },
+    "65": {
+      "question": "Use the appropriate relative pronoun to complete the sentence and mark your answer in the response sheet. That is the girl ___________ we met yesterday."
+    },
+    "66": {
+      "question": "Insert the correct tense forms and mark your answer in the response sheet. When they realised I _________ at them, they _________ away."
+    },
+    "67": {
+      "question": "Select an appropriate idiom and complete the sentence and mark your answer in the response sheet. She didn’t mean to ___________, but she accidentally revealed the surprise party details."
+    },
+    "68": {
+      "question": "Find the antonym for the word ‘concealed’ in the sentence. They concealed the matter."
+    },
+    "69": {
+      "question": "Choose the correct word order and mark your answer in the response sheet. park/the/to/went/children/the/yesterday."
+    },
+    "70": {
+      "question": "Convert the reported speech and mark your answer in the response sheet. She said, “I met him yesterday”."
+    },
+    "71": {
+      "question": "വസന്തർത്തു എന്ന പദം ശരിയായി പിരിച്ചെഴുതുന്നതെങ്ങിനെ?"
+    },
+    "72": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ശരിയായ പ്രയോഗമേത്?"
+    },
+    "73": {
+      "question": "സമൃദ്ധി എന്ന പദം പിരിച്ചെഴുതുന്നതെങ്ങിനെ?"
+    },
+    "74": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ തെറ്റായ പ്രയോഗമേത്?"
+    },
+    "75": {
+      "question": "കാറ്റ് എന്നർത്ഥം വരാത്ത പദമേത്?"
+    },
+    "76": {
+      "question": "വേറിട്ട പദജോടി ഏത്?"
+    },
+    "77": {
+      "question": "തെറ്റായ പദമേത്?"
+    },
+    "78": {
+      "question": "ശരിയായ പ്രയോഗമേത്?"
+    },
+    "79": {
+      "question": "ശരിയായ പദമേത്?"
+    },
+    "80": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ പരകീയമല്ലാത്ത മലയാള പദമേത്?"
+    },
+    "81": {
+      "question": "ഭൂമിയെ സംബന്ധിച്ചത് എന്നർത്ഥം വരുന്ന ഒറ്റപ്പദമേത്?"
+    },
+    "82": {
+      "question": "കില്ലില്ലയേ ഭ്രമരവര്യനെ നീ വരിച്ചു തെല്ലെങ്കിലും ശലഭമേനിയെ മാനിയാതെ – ഈ വരികളിൽ വണ്ട് എന്നർത്ഥം വരുന്ന പദമേത്?"
+    },
+    "83": {
+      "question": "പുരോഗതി എന്ന പദത്തിന്റെ ഏറ്റവും അനുയോജ്യമായ വിപരീത പദമേത്?"
+    },
+    "84": {
+      "question": "അറിയാനുള്ള ആഗ്രഹം എന്ന അർത്ഥത്തിൽ പ്രയോഗിക്കുന്ന പദമേത്?"
+    },
+    "85": {
+      "question": "ജനനം മുതൽ മരണം വരെ എന്ന അർത്ഥത്തിൽ പ്രയോഗിക്കുന്ന ഒറ്റപ്പദം"
+    },
+    "86": {
+      "question": "വിദ്വാൻ എന്ന പദത്തിന്റെ സ്ത്രീലിംഗ പദമേത്?"
+    },
+    "87": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ബഹുവചനാർത്ഥമില്ലാത്തതേത്?"
+    },
+    "88": {
+      "question": "ജലം എന്നർത്ഥം വരുന്ന പദമേത്?"
+    },
+    "89": {
+      "question": "“ആധുനികതയ്ക്കുശേഷം അതിന്റെ തന്നെ പ്രവണതകളെ നിലനിർത്തിക്കൊണ്ട് ഉത്തരാധുനികമായതു കണ്ടെത്താൻ ശ്രമിക്കുന്ന സാഹിത്യപഠനമേഖലയിൽ ഘടനാവാദികൾ തുറന്നിട്ട പരിഷ്കാര നടപടികൾ എന്നും പ്രസക്തമാണ്” ഈ വാക്യത്തിലെ പ്രധാന ആശയം എന്താണ്?"
+    },
+    "90": {
+      "question": "ആവിഷ്ക്കാര സ്വാതന്ത്യ്രം എന്ന പദം ശരിയായി വിഗ്രഹിക്കുന്നതെങ്ങിനെ?"
+    },
+    "91": {
+      "question": "“ഞായറോടൊപ്പമുണർന്നു ഞാൻ” – ഈ വരികളിലെ ഞായർ എന്ന പദത്തിനർത്ഥം"
+    },
+    "92": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ശരിയായ വാക്യമേത്?"
+    },
+    "93": {
+      "question": "No Objection Certificate എന്നതിന് സമാനമായി ഔദ്യോഗികാവശ്യത്തിന് ഉപയോഗിക്കുന്ന മലയാളപദമേത്?"
+    },
+    "94": {
+      "question": "അന്യത്ര സേവനം എന്നതിന് സമാനമായ ഇംഗ്ലീഷ് പദമേത്?"
+    },
+    "95": {
+      "question": "‘തീയില്ലാതെ പുകയില്ല’ – എന്ന ശൈലിയുടെ അർത്ഥം"
+    },
+    "96": {
+      "question": "‘Rome was not built in a day’ എന്ന പഴഞ്ചൊല്ലുകൊണ്ട് അർത്ഥമാക്കുന്നത്"
+    },
+    "97": {
+      "question": "‘Where there is a will there is a way’ – ഈ ചൊല്ലിന് ഏറ്റവും സമാനമായ മലയാളത്തിലെ പഴഞ്ചൊല്ലേത്?"
+    },
+    "98": {
+      "question": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ തെറ്റായ ഭാഗമേത്? മലയാളത്തിലെ പ്രശസ്ത കവിയായ കുഞ്ഞിരാമൻ നായരുടെ ഷഷ്ഠിപൂർത്തിയോടനുബന്ധിച്ചാണ് ആറ്റൂർ രവിവർമ്മ തന്റെ മികച്ച കവിതകളിലൊന്നായ മേഘരൂപൻ എഴുതിയത്."
+    },
+    "99": {
+      "question": "‘ഔദ്യോഗിക കൃത്യനിർവ്വഹണത്തിൽ വീഴ്ചവരുത്തിയതിനാൽ അവനെ താല്ക്കാലികമായി ജോലിയിൽ നിന്ന് മാറ്റിനിർത്തുന്നു’ – ഈ വാക്യത്തിന്റെ ശരിയായ വിവർത്തനം ഏതാണ്?"
+    },
+    "100": {
+      "question": "സാമാന്യം എന്ന പദത്തിന്റെ വിപരീതാർത്ഥത്തിൽ പ്രയോഗിക്കുന്നത്"
+    }
+  },
+  "factCheck": {
+    "15": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "UNDP Human Development Report 2023-24: India's HDI for 2022 is 0.644 (rank 134 of 193), GDI 0.852, life expectancy 67.7 years.",
+      "sources": [
+        "https://www.undp.org/india/press-releases/india-shows-progress-human-development-index-ranks-134-out-193-countries",
+        "https://www.undp.org/india/human-development-index-india"
+      ]
+    },
+    "16": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "CGA provisional accounts 2023-24: fiscal deficit 5.6%, revenue deficit 2.6%, effective revenue deficit 1.6% of GDP; the primary deficit (2.0%) is the remaining option.",
+      "sources": [
+        "https://cga.nic.in/MonthlyReport/Published/3/2023-2024.aspx",
+        "https://theprint.in/economy/fiscal-deficit-in-fy24-improves-to-5-6-pc-on-better-tax-mop-up/2110636"
+      ]
+    },
+    "19": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "RBI, 27 Dec 2024: CAD 1.2% of GDP in Q2 2024-25 and 1.3% in Q2 2023-24; the merchandise trade deficit in Q2 2024-25 was US$ 75.3 billion, not 95.3.",
+      "sources": [
+        "https://website.rbi.org.in/web/rbi/-/press-releases/developments-in-india-s-balance-of-payments-during-the-second-quarter-july-september-of-2024-25"
+      ]
+    },
+    "24": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "NITI Aayog SDG India Index 2023-24: Kerala tops Goal 2 (Zero Hunger) and Goal 4 (Quality Education, with Delhi).",
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2032857",
+        "https://www.onmanorama.com/news/kerala/2024/07/18/sustainable-development-goals-india-index-kerala-analysis.html"
+      ]
+    }
+  },
+  "topics": {
+    "1": "economics",
+    "2": "economics",
+    "3": "economics",
+    "4": "economics",
+    "5": "economics",
+    "6": "economics",
+    "7": "economics",
+    "8": "economics",
+    "9": "economics",
+    "10": "economics",
+    "11": "economics",
+    "12": "economics",
+    "13": "economics",
+    "14": "economics",
+    "15": "economics",
+    "16": "economics",
+    "17": "economics",
+    "18": "economics",
+    "19": "economics",
+    "20": "kerala-economy",
+    "21": "kerala-economy",
+    "22": "kerala-economy",
+    "23": "kerala-economy",
+    "24": "kerala-economy",
+    "25": "kerala-economy",
+    "26": "kerala-economy",
+    "27": "kerala-economy",
+    "28": "kerala-economy",
+    "29": "kerala-economy",
+    "30": "kerala-economy",
+    "31": "kerala-economy",
+    "32": "science-tech",
+    "33": "science-tech",
+    "34": "science-tech",
+    "35": "science-tech",
+    "36": "science-tech",
+    "37": "science-tech",
+    "38": "science-tech",
+    "39": "science-tech",
+    "40": "science-tech",
+    "41": "science-tech",
+    "42": "science-tech",
+    "43": "science-tech",
+    "44": "science-tech",
+    "45": "environment",
+    "46": "environment",
+    "47": "environment",
+    "48": "environment",
+    "49": "environment",
+    "50": "environment",
+    "51": "english",
+    "52": "english",
+    "53": "english",
+    "54": "english",
+    "55": "english",
+    "56": "english",
+    "57": "english",
+    "58": "english",
+    "59": "english",
+    "60": "english",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "malayalam",
+    "82": "malayalam",
+    "83": "malayalam",
+    "84": "malayalam",
+    "85": "malayalam",
+    "86": "malayalam",
+    "87": "malayalam",
+    "88": "malayalam",
+    "89": "malayalam",
+    "90": "malayalam",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

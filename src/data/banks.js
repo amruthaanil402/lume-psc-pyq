@@ -60,6 +60,8 @@ import * as pharmacistTopics from "./pharmacist/topics";
 import { papers as pharmacistPapers } from "./pharmacist/questions";
 import * as ksebTopics from "./kseb/topics";
 import { papers as ksebPapers } from "./kseb/questions";
+import * as kasTopics from "./kas/topics";
+import { papers as kasPapers } from "./kas/questions";
 
 export const banks = {
   ldc: {
@@ -331,5 +333,14 @@ export const banks = {
     topicGroups: ksebTopics.topicGroups,
     topics: ksebTopics.topics,
     papers: ksebPapers,
+  },
+  kas: {
+    id: "kas",
+    name: "Kerala Administrative Service (KAS)",
+    short: "KAS",
+    syllabusRef: kasTopics.SYLLABUS_REF,
+    topicGroups: kasTopics.topicGroups,
+    topics: kasTopics.topics,
+    papers: kasPapers,
   },
 };

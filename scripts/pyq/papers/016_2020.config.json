@@ -1,0 +1,448 @@
+{
+  "title": "KAS Officer (Junior Time Scale) Trainee, Preliminary Paper II, 22 Feb 2020 (Question Code 016/2020)",
+  "idPrefix": "kas-2020-016",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "KAS Prelims Paper II",
+    "category": "",
+    "date": "2020-02-22",
+    "paperCode": "016/2020",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2020-02/16-2020-M-Q.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2020-03/16_2020m.pdf"
+  },
+  "exclude": {
+    "3": "deleted by the PSC",
+    "6": "deleted by the PSC",
+    "7": "deleted by the PSC",
+    "12": "disputable key: the Prime Minister is the ex officio Chairperson of NITI Aayog, so (ii) is also correct; the key says only (i)",
+    "14": "dated (“at present”)",
+    "40": "dated: the Small Satellite Launch Vehicle is no longer upcoming (first flight 2022)",
+    "43": "dated ranking: solar power has since overtaken wind as India's largest renewable capacity",
+    "44": "2019 current affairs",
+    "62": "deleted by the PSC",
+    "81": "disputable key: സമ്പത് + ലബ്ധി is usually joined as സമ്പല്ലബ്ധി; the key gives സമ്പദ്ലബ്ധി",
+    "90": "the sentence parts are marked by letters printed under the line, which the text does not keep",
+    "95": "needs the underlined word",
+    "97": "the passage does not state Kerala's linguistic-minority share"
+  },
+  "fixes": {
+    "1": {
+      "question": "“By and large land reforms in India enacted so far and those contemplated in the near future ... are in the right direction; and yet due to lack of implementation the actual results are far from satisfactory”. This is the view of:"
+    },
+    "2": {
+      "question": "State the correct answer. A unique objective of the Eighth Plan is:"
+    },
+    "3": {
+      "question": "Arrange the Finance Commission Chairmen in the ascending order."
+    },
+    "4": {
+      "question": "In which of the following Industrial policies were the major changes introduced ?\n(i) Liberalisation of licensed capacity.\n(ii) Relaxation of industrial licensing.\n(iii) Industrialisation of backward areas. Select the correct answer using the codes given below."
+    },
+    "5": {
+      "question": "Which of the following could be said to have prevented the ‘trickle down’ effects in Indian economy ?\n(i) Increased dependence of agriculture on purchased inputs and privately managed irrigation.\n(ii) More employment of labour by larger landholding farmers.\n(iii) Lowered participation of women in agricultural workforce due to new technology.\n(iv) The failure of the Green Revolution."
+    },
+    "6": {
+      "question": "Which of the following statements is not correct about Pradhan Mantri Kaushal Vikas Yojna?"
+    },
+    "7": {
+      "question": "Land Reform does not refer to:"
+    },
+    "8": {
+      "question": "The second national commission on labour was set-up on 15th October, 1999 under the chairmanship of Ravindra Verma and the report was submitted on 29th June, 2002. Which of the following is not a recommendation of the report?"
+    },
+    "9": {
+      "question": "Consider the following statements. The knife-edge problem in the Harrod-Domar growth model implies a constant\n(i) Rate of population growth\n(ii) Output\n(iii) Rate of saving\n(iv) Capital-output ratio Of the statements:"
+    },
+    "10": {
+      "question": "Consider the following statements :\n(i) Minimum support price is announced by the State governments.\n(ii) Minimum support price is announced well before sowing.\n(iii) Minimum support price is announced at the time of harvest.\n(iv) Minimum support price is announced by the Central government. Of the statements:"
+    },
+    "11": {
+      "question": "Which constitutional amendment is done to pass the GST bill?"
+    },
+    "12": {
+      "question": "Which of the following statement is/are correct about the NITI Aayog ?\n(i) The aim of NITI Aayog is to achieve Sustainable Development Goals and to enhance cooperative federalism in the country.\n(ii) The Prime Minister of India is the ex officio Chairperson of the NITI Aayog.\n(iii) There are 8 full time members in the NITI Aayog.",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Imagine that the sex ratio in Kerala decreases from 2011 census to 2021 census; which could hypothetically be the reason/s among the following ?\n(i) There is a mass male return migration.\n(ii) There is mass exodus of females to other countries.\n(iii) There is a decrease in the female feticide.",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Regions are categorised into different stages with respect to its achievements in growth and human development. At present which stage does Kerala State belong to among the following?"
+    },
+    "15": {
+      "question": "Kerala State is considered to be very particular in constituting Finance Commissions on a regular basis. Consider the following with respect to the fundamental Terms of Reference of these Commissions :\n(i) Recommending devolution of fund from State to Local Governments.\n(ii) Preparing memorandum to Union Finance Commission to assist the State finances. Which of the statements given above is/are correct?",
+      "fixedOrder": true
+    },
+    "16": {
+      "question": "Kerala’s achievement in health sector is widely acknowledged. Now consider the following statements :\n(i) There is a syndrome of low mortality and high morbidity.\n(ii) There is a syndrome of high mortality and low morbidity. Which of the above statements is/are not correct?",
+      "fixedOrder": true
+    },
+    "17": {
+      "question": "Which among the following is not a mission put forward through the recent Nava Keralam Karma Padhathi (NKKP) of Government of Kerala?"
+    },
+    "18": {
+      "question": "Infrastructure fund mobilisation structures of KIFFB is approved by :\n(i) Reserve Bank of India\n(ii) Securities Exchange Board of India Which of the above is/are correct?",
+      "fixedOrder": true
+    },
+    "19": {
+      "question": "Consider the following statements regarding land use pattern in Kerala in 2017-18.\n(i) Largest area is under forest coverage.\n(ii) Largest is Cultivated Area.\n(iii) Largest area is put to non-agriculture uses. Which of the above statement is/are correct?",
+      "fixedOrder": true
+    },
+    "20": {
+      "question": "Consider the following statements.\n(i) Compared to Primary and Secondary Sectors, Services sector share is dominating in Kerala’s GSDP.\n(ii) But in terms of employment/workforce, secondary sector is dominating. Which of the above is/are correct?",
+      "fixedOrder": true
+    },
+    "21": {
+      "question": "Consider the following schemes and its beneficiaries.\nSchemes Beneficiaries\n(i) Swapna Saphalyam NRKs\n(ii) Santhwana Women\n(iii) Insight Projects PWDs\n(iv) Aswasakiranam Endosulfan victims Which is/are not correctly matched?"
+    },
+    "22": {
+      "question": "K-SWIFT initiative of Government of Kerala is related to:"
+    },
+    "23": {
+      "question": "Loka Kerala Sabha comprises of :\n(i) Legislators and Parliamentarians from Kerala.\n(ii) Elected Expatriates of Kerala abroad.\n(iii) Elected Expatriates of Kerala in other Indian states. Which of the above is/are correct?",
+      "fixedOrder": true
+    },
+    "24": {
+      "question": "In its achievements in Sustainable Development Goals (SDGs), Kerala was ranked first by NITI Aayog. Which among the following is/are the main reasons for this rank ?\n(i) Health\n(ii) Education\n(iii) Gender equality Select the correct answer from below:",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "Which of the following statements is/are true in relation to science and technology ?\n(i) Today’s science is tomorrow’s technology.\n(ii) The border between science and technology is well defined today.\n(iii) S & T developments of social/economic relevance are potential innovations."
+    },
+    "26": {
+      "question": "Which of the following indicates the best system of public health in India ?\n(i) National Health Mission\n(ii) Union Ministry of Health and Family Welfare\n(iii) Primary Health Centers, Community Health Centers and Government Hospitals"
+    },
+    "27": {
+      "question": "The following refers to a recent development in technology. “It makes it possible to easily alter DNA sequences and modify Gene function. It can therefore correct genetic defects and improve crops, but with associated ethical problems.” Which of the following is the recent development referred to above?"
+    },
+    "28": {
+      "question": "A famous book titled ‘10% Human’ argues that human cells are just 10% of body. The rest 90% cells are now considered key to our health. These 90% cells are mainly:"
+    },
+    "29": {
+      "question": "Nehru’s vision of S & T resulted in development of IITs and CSIR laboratories. Even though innovations from academic system in India may be very modest, CSIR laboratories with 38 National Laboratories and 4600 Scientists and 8000 S & T personal have impressive output. Which of the following are products from CSIR ?\n(i) Saheli (female oral contraceptive)\n(ii) Sree Chithra Heart Valve\n(iii) Indelible ink applied on forefingers to mark voters in elections\n(iv) Coconut de-husking device"
+    },
+    "30": {
+      "question": "Chandrayaan-2 was a mixture of success and set-back. Which of the following statements are applicable to Chandrayaan-2 mission ?\n(i) It aimed at exploring south pole of the moon.\n(ii) To further study the evidence of water molecule found by Chandrayaan-1.\n(iii) To soft land Vikram lander on the lunar surface and to relay information to earth.\n(iv) The location of crash landing of Vikram has later been identified."
+    },
+    "31": {
+      "question": "Consider the following statements in the context of Artificial Intelligence.\n(i) Perceptron specifies all actions that need to be undertaken and specifies the order only when required.\n(ii) Inductive machine learning derives the conclusion and then improves it based on the previous decisions.\n(iii) Training scenario and feedback does not affect the performance of learner system.\n(iv) Pattern matching allows computers to understand associations and relationships between objects and events. Which of the statement(s) given above is/are correct?",
+      "fixedOrder": true
+    },
+    "32": {
+      "question": "With reference to the Information and Communication Technology (ICT), consider the following statements.\n(i) The data related to various kinds of information with more precision and accuracy has been provided by ICT.\n(ii) Through ICT, it is possible to identify the critical areas for competitive advantages in corporate sectors.\n(iii) ICT products affect the process of environmental footprint of other products and activities across the economy.\n(iv) The manufacturing system facilitated by ICT is energy intensive, standardized as well as departmentalized. Which of the statement(s) given above is/are correct?",
+      "fixedOrder": true
+    },
+    "33": {
+      "question": "Consider the following statements in the context of session hijacking.\n(i) It is compromising a user’s session to exploit their data and perform malicious activities or misusing their credentials.\n(ii) The most common method of session hijacking is IP spoofing where the attacker acts as one of the authenticated users.\n(iii) Session hijacking can be prevented by using packet sniffers and cross site scripting.\n(iv) To protect the network with session hijacking, the defender has to implement security measures at Application as well as Network level. Which of the statement(s) given above is/are correct?",
+      "fixedOrder": true
+    },
+    "34": {
+      "question": "Which one of the following schemes, deals with the generation of Digital Life Certificates?"
+    },
+    "35": {
+      "question": "Which one of the following has been launched by the Central Government for providing softwares for the detection of malicious programs and free tools to remove these programs?"
+    },
+    "36": {
+      "question": "The location of the planned prime landing site for Vikram Lander on Chandrayaan-2 was SLS54, which is located at 70.9S and 22.8E on the Moon. Consider the following statements regarding the selection of the potential landing site.\n(i) Visible to Earth for radio communication.\n(ii) Water ice has been mapped at the site earlier by Lunar Reconnaisance Orbiter mission.\n(iii) Local terrain features such that they don’t shadow the site for long durations. Which of the following statements above is/are correct?"
+    },
+    "37": {
+      "question": "The first dedicated Indian astronomy mission aimed at studying celestial sources in X-ray, optical and ultraviolet spectral bands simultaneously is:"
+    },
+    "38": {
+      "question": "Which one of the following statements is correct?"
+    },
+    "39": {
+      "question": "The second spaceport of ISRO to launch rockets is proposed at the following location:"
+    },
+    "40": {
+      "question": "The upcoming smaller counterpart of PSLV rocket is:"
+    },
+    "41": {
+      "question": "“Consistent availability of sufficient energy in various forms at affordable prices” is the definition of:"
+    },
+    "42": {
+      "question": "The online platform established by the Ministry of New and Renewable Energy for Installation of Solar Photovoltaic:"
+    },
+    "43": {
+      "question": "In India the largest amount of installed grid interactive renewable power capacity is associated with:"
+    },
+    "44": {
+      "question": "At the headquarters of which international organisation was the Gandhi Solar Park (GSP) recently inaugurated?"
+    },
+    "45": {
+      "question": "With reference to the cause of ozone layer depletion which of the following statement is incorrect?"
+    },
+    "46": {
+      "question": "With reference to an initiative called ‘The Economics of Ecosystems and Biodiversity (TEEB)’ which of the following statements is/are correct ?\n(i) It is an initiative hosted by UNEP/IMF and World Economic Forum.\n(ii) It is a global initiative that focuses on drawing attention to the economic benefits of biodiversity.\n(iii) It presents an approach that can help decision makers recognize, demonstrate and capture the value of ecosystem and biodiversity. Select the correct answer:"
+    },
+    "47": {
+      "question": "Biomass gasification is considered to be one of the sustainable solutions to the power crisis in India. In this context, which of the following statements is/are correct ?\n(i) Coconut shells, groundnut shells and rice husk can be used in biomass gasification.\n(ii) The combustible gases generated from biomass gasification consist of hydrogen and carbon dioxide only.\n(iii) The combustible gases generated from biomass gasification can be used for direct heat generation but not in internal combustion engines. Which of the statements given above is/are correct?"
+    },
+    "48": {
+      "question": "Assertion (A) : Biosphere constitutes an excellent life-support system which is sustainable and can fulfil all human needs.\nReason (R) : The size and productivity of the biosphere is limited by availability of water, nutrients and environmental conditions. Identify the correct code :",
+      "fixedOrder": true
+    },
+    "49": {
+      "question": "Which is the first industry using plasma technology for the disposal of hazardous waste for the conservation of the environment and natural resources?"
+    },
+    "50": {
+      "question": "Radioactive waste management in our country is governed under:"
+    },
+    "53": {
+      "question": "Rearrange the parts P, Q, R and S to produce the correct sentence. I saw\nP : after having an hour of long gazing\nQ : a beautiful, unmatched, invaluable, sweets’ sweet\nR : my grandma\nS : who has happened to be"
+    },
+    "54": {
+      "question": "Read the following four sentences and rearrange them to make a coherent and logical paragraph.\n1. Some money had to be sent to my parents.\n2. After that, I spent almost an hour at the Post Office.\n3. Therefore, I went to bank to withdraw some money.\n4. However, I had no money with me. Which sentence should come third in the paragraph ?",
+      "fixedOrder": true
+    },
+    "55": {
+      "question": "Read the following four sentences and rearrange them to make a coherent and logical paragraph.\n1. Some money had to be sent to my parents.\n2. After that, I spent almost an hour at the Post Office.\n3. Therefore, I went to bank to withdraw some money.\n4. However, I had no money with me. Which sentence should come first in the paragraph ?",
+      "fixedOrder": true
+    },
+    "56": {
+      "question": "Read the following four sentences and rearrange them to make a coherent and logical paragraph.\n1. Some money had to be sent to my parents.\n2. After that, I spent almost an hour at the Post Office.\n3. Therefore, I went to bank to withdraw some money.\n4. However, I had no money with me. Which sentence should come fourth in the paragraph ?",
+      "fixedOrder": true
+    },
+    "57": {
+      "question": "Read the following four sentences and rearrange them to make a coherent and logical paragraph.\n1. Some money had to be sent to my parents.\n2. After that, I spent almost an hour at the Post Office.\n3. Therefore, I went to bank to withdraw some money.\n4. However, I had no money with me. Which sentence should come second in the paragraph ?",
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "Choose an appropriate verb form. The roof may have been leaking for the past few weeks but you do not have to worry about it any longer. It __________ now."
+    },
+    "59": {
+      "question": "Choose an appropriate verb form. Over the last fifty years, mobiles __________ dramatically."
+    },
+    "60": {
+      "question": "Identify the sentence pattern: When everything fails, God helps you."
+    },
+    "61": {
+      "question": "Identify the appropriate connective. __________ Ragu is rich, he is a miser."
+    },
+    "62": {
+      "question": "Are you wearing anything __________ your shirt."
+    },
+    "63": {
+      "question": "Read the passage and answer the question. A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of men. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age. Which of the following is opposite in meaning to the word ‘adversity’ occurring in the passage ?"
+    },
+    "64": {
+      "question": "Read the passage and answer the question. A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of men. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age. The statement, “a good book may be among the best of friends,” in the passage means that :"
+    },
+    "65": {
+      "question": "Read the passage and answer the question. A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of men. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age. According to the passage, a man may usually be known by the books he reads because :"
+    },
+    "66": {
+      "question": "Find the correct meaning of the idiomatic expression: To fly off the handle"
+    },
+    "67": {
+      "question": "Complete the sentence using the appropriate form of the pronoun. We are eagerly expecting __________."
+    },
+    "68": {
+      "question": "Choose the passive voice of the sentence: Who is creating this mess ?"
+    },
+    "69": {
+      "question": "Choose the word which is the exact opposite of QUIESCENT."
+    },
+    "70": {
+      "question": "Choose the indirect speech of the sentence: The man said, “No, I refused to confess guilt.”"
+    },
+    "71": {
+      "question": "ശരിയായ പദമേത്?"
+    },
+    "72": {
+      "question": "ദീനന്റെ ഭാവം - ഒറ്റപ്പദമെഴുതുക."
+    },
+    "73": {
+      "question": "‘കലപ്പ’യ്ക്ക് പര്യായമല്ലാത്തത് ഏത്?"
+    },
+    "74": {
+      "question": "വിപരീതപദമെഴുതുക - ‘അണിമ’"
+    },
+    "75": {
+      "question": "‘കാക്ക’ എന്നർത്ഥം വരുന്ന പദമേത്?"
+    },
+    "76": {
+      "question": "‘ഒറ്റുകാരൻ’ എന്നർത്ഥമുള്ള ശൈലി:"
+    },
+    "77": {
+      "question": "ബാഹ്യാലങ്കാരത്തിന്റെ ആവശ്യകത ധ്വനിപ്പിക്കുന്ന പഴഞ്ചൊല്ല് കണ്ടെത്തുക."
+    },
+    "78": {
+      "question": "‘Makeshift’ ന് തുല്യമായ പ്രയോഗമേത്?"
+    },
+    "79": {
+      "question": "‘Flash in the pan’ - ഉചിതമായ മലയാള ശൈലി കണ്ടെത്തുക."
+    },
+    "80": {
+      "question": "ചേർത്തെഴുതുക: ശരത് + ചന്ദ്രൻ"
+    },
+    "81": {
+      "question": "സമ്പത് + ലബ്ധി"
+    },
+    "82": {
+      "question": "പിരിച്ചെഴുതുക: കുരുത്തോല"
+    },
+    "83": {
+      "question": "പിരിച്ചെഴുതുക: വീണീടിനാളാകുലാൽ"
+    },
+    "84": {
+      "question": "അലിംഗ ബഹുവചനരൂപമേത്?"
+    },
+    "85": {
+      "question": "പഴഞ്ചൊല്ലേത്?"
+    },
+    "86": {
+      "question": "എതിർലിംഗം കണ്ടെത്തുക: ശ്രോതാവ്"
+    },
+    "87": {
+      "question": "എതിർലിംഗം കണ്ടെത്തുക: ഏകാകിനി"
+    },
+    "88": {
+      "question": "‘മഴ പെയ്തെങ്കിലും ഉഷ്ണം ശമിച്ചില്ല’ - ഈ വാക്യത്തിലെ ഘടകമേത്?"
+    },
+    "89": {
+      "question": "വികലമായ പ്രയോഗമേത്?"
+    },
+    "90": {
+      "question": "തന്നിരിക്കുന്ന വാക്യത്തിൽ തെറ്റായ ഭാഗമേത് ? ഈ മഹാനായ കലാകാരന്റെ / സർഗസൃഷ്ടിപരമായ / (A) (B) ശേഷിയെക്കുറിച്ചു ചിന്തിക്കുമ്പോൾ / അത്ഭുതം തോന്നും. (C) (D) 91. ശരിയായ വാക്യപ്രയോഗം കണ്ടെത്തുക."
+    },
+    "91": {
+      "question": "ശരിയായ വാക്യപ്രയോഗം കണ്ടെത്തുക."
+    },
+    "92": {
+      "question": "‘I am afraid I can’t help you’ - ശരിയായ മലയാള പരിഭാഷയേത്?"
+    },
+    "93": {
+      "question": "‘ഈ നിവേദനം തുടർനടപടികൾക്കായി സമർപ്പിക്കുന്നു’ - ശരിയായ ഇംഗ്ലീഷ് പരിഭാഷയേത്?"
+    },
+    "94": {
+      "question": "താഴെ കൊടുത്തിരിക്കുന്ന ഗദ്യഭാഗത്തിന്റെ ശരിയായ സംഗ്രഹമേത് ? “എങ്ങനെയാണ് നമുക്ക് അന്യരിൽ നിന്ന് മര്യാദയോടെയുള്ള പെരുമാറ്റം ലഭിക്കുമെന്ന് ഉറപ്പുവരുത്തുക” – ശിഷ്യൻ ചോദിച്ചു. “അതിന് ഒരു വഴിയുണ്ട്, ഞാൻ പറയാം. നമ്മൾ അന്യരോട് മര്യാദയോടെ പെരുമാറിയാൽ അവർ നമ്മളോടും അങ്ങനെ തന്നെ പെരുമാറും എന്നതിൽ സംശയമില്ല.” ഗുരു വിശദീകരിച്ചു."
+    },
+    "95": {
+      "question": "എനിക്ക് ആ വിളക്ക് വേണം. അടിവരയിട്ട വാക്ക് ഊന്നൽ കൊടുക്കുന്നത് ഏതർത്ഥത്തിനാണ്?"
+    },
+    "96": {
+      "question": "ഖണ്ഡിക വായിച്ച് ഉത്തരം കണ്ടെത്തുക. കൈകാര്യം ചെയ്യാൻ കഴിയാത്തത്ര വിഷമകരമല്ല കേരളത്തിലെ ഭാഷാബഹുത്വം. ഒരു ഭാഷപോലും 50 ശതമാനം ജനങ്ങളുടെ മാതൃഭാഷയല്ലാത്ത സംസ്ഥാനങ്ങൾ ഇന്ത്യയിലുണ്ട്. ചിലയിടങ്ങളിൽ മൂന്നോ നാലോ ഭാഷകൾ തുല്യപദവിയോടെ നില്ക്കുന്നുണ്ട്. അവിടങ്ങളിൽ അനേകം ഭാഷകൾക്ക് ഔദ്യോഗിക ഭാഷാപദവി നൽകുന്നുമുണ്ട്. കേരളം ഇക്കാര്യത്തിൽ വ്യത്യസ്തമാണ്. കേരളം ആകെപ്പാടെ ഒരു ബഹുഭാഷാപ്രദേശമല്ല. ഡി. പി. പട്ടനായക് ഇന്ത്യയിലെ സംസ്ഥാനങ്ങളെ മൂന്നു തരത്തിൽ വിഭജിക്കുന്നുണ്ട്.\n1. 85 മുതൽ 95 ശതമാനം വരെ ആളുകൾ മാതൃഭാഷ സംസാരിക്കുന്ന സംസ്ഥാനങ്ങൾ.\n2. 85 ശതമാനത്തിൽ കുറഞ്ഞ ആളുകൾ സംസാരിക്കുന്ന മാതൃഭാഷയുള്ള സംസ്ഥാനങ്ങൾ - ആസാം, കർണ്ണാടക തുടങ്ങിയവ.\n3. 20 ശതമാനം പോലും ഒരു ഭാഷയും സംസാരിക്കാത്ത സംസ്ഥാനങ്ങൾ - നാഗാലാന്റ്, അരുണാചൽ പ്രദേശ് എന്നിവ. ഇതിൽ കേരളം ആദ്യത്തേതിനേക്കാൾ മുകളിൽ വരുന്നുണ്ട്. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഏറ്റവും കൂടുതൽ ശതമാനം ആളുകൾ മാതൃഭാഷയായി ഉപയോഗിക്കുന്ന ഔദ്യോഗിക ഭാഷ മലയാളമാണ്. കർണ്ണാടകത്തിൽ കന്നഡ 65 ശതമാനം ആളുകളുടെയും ആന്ധ്രയിൽ തെലുങ്ക് 83 ശതമാനം ആളുകളുടെയും തമിഴ്നാട്ടിൽ തമിഴ് 90 ശതമാനം ആളുകളുടെയും മാതൃഭാഷയായിരിക്കുമ്പോൾ കേരളത്തിൽ മലയാളം 96 ശതമാനത്തിലേറെ ആളുകളുടെയും മാതൃഭാഷയാണ്. ഭാഷാന്യൂനപക്ഷം കർണ്ണാടകയിൽ 35 ശതമാനവും ആന്ധ്രയിൽ 17 ശതമാനവും തമിഴ്നാട്ടിൽ 10 ശതമാനവുമാണ്. കണക്കുകൾ ഇങ്ങിനെയായിരിക്കെ ന്യൂനപക്ഷ ഭാഷകളോട് കേരളം കാണിച്ചുപോന്ന കരുതൽ ഭരണഘടനാനുസൃതവും നമ്മുടെ ജനാധിപത്യബോധത്തിന്റെ പ്രകടനവുമാണ്. രാഷ്ട്രം എന്നത് ഭരണകൂടമോ പ്രദേശമോ അല്ല. ജനങ്ങളാണ് എന്നതാണ് നമ്മുടെ ജനായത്ത ഭരണഘടന സ്വീകരിക്കുന്ന നിലപാട്. അതുകൊണ്ടുതന്നെ മാതൃഭാഷ പഠനമാധ്യമമായും ഭരണപരമായ എഴുത്തുകുത്തുകൾക്കും ഉപയോഗിക്കാനുള്ള ജനങ്ങളുടെ അവകാശം ഭരണഘടന സംരക്ഷിക്കുന്നുണ്ട്. ഒരു സംസ്ഥാനത്ത് പ്രബലഭാഷാ വിഭാഗത്തിൽ നിന്ന് വ്യത്യസ്തമായ മാതൃഭാഷ ഉപയോഗിക്കുന്നവരെയാണ് ഭാഷാന്യൂനപക്ഷങ്ങൾ എന്നു പറയുന്നത്. അവർക്ക് മാതൃഭാഷ പ്രാഥമിക വിദ്യാഭ്യാസഘട്ടത്തിലെ മാധ്യമമെന്ന നിലയിലും സർക്കാരുമായുള്ള വിനിമയങ്ങൾക്കും ഉപയോഗിക്കാനുള്ള അവകാശമുണ്ട് എന്നത് ഭരണഘടന പ്രത്യേകം എടുത്തുപറയുന്നു. ഭൂരിപക്ഷത്തിന്റെ ഭാഷ സ്വാഭാവികമായും ഭരണഭാഷയും പഠന മാധ്യമവും ആകും എന്ന സങ്കല്പത്തിലാണ് ഇക്കാര്യം മാത്രം ഭരണഘടന പ്രത്യേകം ഊന്നുന്നത്. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഏറ്റവും കൂടുതൽ ശതമാനം ആളുകൾ മാതൃഭാഷയായി ഉപയോഗിക്കുന്ന ഔദ്യോഗിക ഭാഷയേത് ?"
+    },
+    "97": {
+      "question": "കേരളത്തിൽ ഭാഷാന്യൂനപക്ഷങ്ങൾ എത്ര ശതമാനമാണ്?"
+    },
+    "98": {
+      "question": "ഖണ്ഡിക വായിച്ച് ഉത്തരം കണ്ടെത്തുക. കൈകാര്യം ചെയ്യാൻ കഴിയാത്തത്ര വിഷമകരമല്ല കേരളത്തിലെ ഭാഷാബഹുത്വം. ഒരു ഭാഷപോലും 50 ശതമാനം ജനങ്ങളുടെ മാതൃഭാഷയല്ലാത്ത സംസ്ഥാനങ്ങൾ ഇന്ത്യയിലുണ്ട്. ചിലയിടങ്ങളിൽ മൂന്നോ നാലോ ഭാഷകൾ തുല്യപദവിയോടെ നില്ക്കുന്നുണ്ട്. അവിടങ്ങളിൽ അനേകം ഭാഷകൾക്ക് ഔദ്യോഗിക ഭാഷാപദവി നൽകുന്നുമുണ്ട്. കേരളം ഇക്കാര്യത്തിൽ വ്യത്യസ്തമാണ്. കേരളം ആകെപ്പാടെ ഒരു ബഹുഭാഷാപ്രദേശമല്ല. ഡി. പി. പട്ടനായക് ഇന്ത്യയിലെ സംസ്ഥാനങ്ങളെ മൂന്നു തരത്തിൽ വിഭജിക്കുന്നുണ്ട്.\n1. 85 മുതൽ 95 ശതമാനം വരെ ആളുകൾ മാതൃഭാഷ സംസാരിക്കുന്ന സംസ്ഥാനങ്ങൾ.\n2. 85 ശതമാനത്തിൽ കുറഞ്ഞ ആളുകൾ സംസാരിക്കുന്ന മാതൃഭാഷയുള്ള സംസ്ഥാനങ്ങൾ - ആസാം, കർണ്ണാടക തുടങ്ങിയവ.\n3. 20 ശതമാനം പോലും ഒരു ഭാഷയും സംസാരിക്കാത്ത സംസ്ഥാനങ്ങൾ - നാഗാലാന്റ്, അരുണാചൽ പ്രദേശ് എന്നിവ. ഇതിൽ കേരളം ആദ്യത്തേതിനേക്കാൾ മുകളിൽ വരുന്നുണ്ട്. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഏറ്റവും കൂടുതൽ ശതമാനം ആളുകൾ മാതൃഭാഷയായി ഉപയോഗിക്കുന്ന ഔദ്യോഗിക ഭാഷ മലയാളമാണ്. കർണ്ണാടകത്തിൽ കന്നഡ 65 ശതമാനം ആളുകളുടെയും ആന്ധ്രയിൽ തെലുങ്ക് 83 ശതമാനം ആളുകളുടെയും തമിഴ്നാട്ടിൽ തമിഴ് 90 ശതമാനം ആളുകളുടെയും മാതൃഭാഷയായിരിക്കുമ്പോൾ കേരളത്തിൽ മലയാളം 96 ശതമാനത്തിലേറെ ആളുകളുടെയും മാതൃഭാഷയാണ്. ഭാഷാന്യൂനപക്ഷം കർണ്ണാടകയിൽ 35 ശതമാനവും ആന്ധ്രയിൽ 17 ശതമാനവും തമിഴ്നാട്ടിൽ 10 ശതമാനവുമാണ്. കണക്കുകൾ ഇങ്ങിനെയായിരിക്കെ ന്യൂനപക്ഷ ഭാഷകളോട് കേരളം കാണിച്ചുപോന്ന കരുതൽ ഭരണഘടനാനുസൃതവും നമ്മുടെ ജനാധിപത്യബോധത്തിന്റെ പ്രകടനവുമാണ്. രാഷ്ട്രം എന്നത് ഭരണകൂടമോ പ്രദേശമോ അല്ല. ജനങ്ങളാണ് എന്നതാണ് നമ്മുടെ ജനായത്ത ഭരണഘടന സ്വീകരിക്കുന്ന നിലപാട്. അതുകൊണ്ടുതന്നെ മാതൃഭാഷ പഠനമാധ്യമമായും ഭരണപരമായ എഴുത്തുകുത്തുകൾക്കും ഉപയോഗിക്കാനുള്ള ജനങ്ങളുടെ അവകാശം ഭരണഘടന സംരക്ഷിക്കുന്നുണ്ട്. ഒരു സംസ്ഥാനത്ത് പ്രബലഭാഷാ വിഭാഗത്തിൽ നിന്ന് വ്യത്യസ്തമായ മാതൃഭാഷ ഉപയോഗിക്കുന്നവരെയാണ് ഭാഷാന്യൂനപക്ഷങ്ങൾ എന്നു പറയുന്നത്. അവർക്ക് മാതൃഭാഷ പ്രാഥമിക വിദ്യാഭ്യാസഘട്ടത്തിലെ മാധ്യമമെന്ന നിലയിലും സർക്കാരുമായുള്ള വിനിമയങ്ങൾക്കും ഉപയോഗിക്കാനുള്ള അവകാശമുണ്ട് എന്നത് ഭരണഘടന പ്രത്യേകം എടുത്തുപറയുന്നു. ഭൂരിപക്ഷത്തിന്റെ ഭാഷ സ്വാഭാവികമായും ഭരണഭാഷയും പഠന മാധ്യമവും ആകും എന്ന സങ്കല്പത്തിലാണ് ഇക്കാര്യം മാത്രം ഭരണഘടന പ്രത്യേകം ഊന്നുന്നത്. 80 ശതമാനത്തിലധികം ആളുകൾ സംസാരിക്കുന്ന മാതൃഭാഷയുള്ള സംസ്ഥാനങ്ങളിൽ പെടാത്തത് ഏത് ?"
+    },
+    "99": {
+      "question": "ഖണ്ഡിക വായിച്ച് ഉത്തരം കണ്ടെത്തുക. കൈകാര്യം ചെയ്യാൻ കഴിയാത്തത്ര വിഷമകരമല്ല കേരളത്തിലെ ഭാഷാബഹുത്വം. ഒരു ഭാഷപോലും 50 ശതമാനം ജനങ്ങളുടെ മാതൃഭാഷയല്ലാത്ത സംസ്ഥാനങ്ങൾ ഇന്ത്യയിലുണ്ട്. ചിലയിടങ്ങളിൽ മൂന്നോ നാലോ ഭാഷകൾ തുല്യപദവിയോടെ നില്ക്കുന്നുണ്ട്. അവിടങ്ങളിൽ അനേകം ഭാഷകൾക്ക് ഔദ്യോഗിക ഭാഷാപദവി നൽകുന്നുമുണ്ട്. കേരളം ഇക്കാര്യത്തിൽ വ്യത്യസ്തമാണ്. കേരളം ആകെപ്പാടെ ഒരു ബഹുഭാഷാപ്രദേശമല്ല. ഡി. പി. പട്ടനായക് ഇന്ത്യയിലെ സംസ്ഥാനങ്ങളെ മൂന്നു തരത്തിൽ വിഭജിക്കുന്നുണ്ട്.\n1. 85 മുതൽ 95 ശതമാനം വരെ ആളുകൾ മാതൃഭാഷ സംസാരിക്കുന്ന സംസ്ഥാനങ്ങൾ.\n2. 85 ശതമാനത്തിൽ കുറഞ്ഞ ആളുകൾ സംസാരിക്കുന്ന മാതൃഭാഷയുള്ള സംസ്ഥാനങ്ങൾ - ആസാം, കർണ്ണാടക തുടങ്ങിയവ.\n3. 20 ശതമാനം പോലും ഒരു ഭാഷയും സംസാരിക്കാത്ത സംസ്ഥാനങ്ങൾ - നാഗാലാന്റ്, അരുണാചൽ പ്രദേശ് എന്നിവ. ഇതിൽ കേരളം ആദ്യത്തേതിനേക്കാൾ മുകളിൽ വരുന്നുണ്ട്. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഏറ്റവും കൂടുതൽ ശതമാനം ആളുകൾ മാതൃഭാഷയായി ഉപയോഗിക്കുന്ന ഔദ്യോഗിക ഭാഷ മലയാളമാണ്. കർണ്ണാടകത്തിൽ കന്നഡ 65 ശതമാനം ആളുകളുടെയും ആന്ധ്രയിൽ തെലുങ്ക് 83 ശതമാനം ആളുകളുടെയും തമിഴ്നാട്ടിൽ തമിഴ് 90 ശതമാനം ആളുകളുടെയും മാതൃഭാഷയായിരിക്കുമ്പോൾ കേരളത്തിൽ മലയാളം 96 ശതമാനത്തിലേറെ ആളുകളുടെയും മാതൃഭാഷയാണ്. ഭാഷാന്യൂനപക്ഷം കർണ്ണാടകയിൽ 35 ശതമാനവും ആന്ധ്രയിൽ 17 ശതമാനവും തമിഴ്നാട്ടിൽ 10 ശതമാനവുമാണ്. കണക്കുകൾ ഇങ്ങിനെയായിരിക്കെ ന്യൂനപക്ഷ ഭാഷകളോട് കേരളം കാണിച്ചുപോന്ന കരുതൽ ഭരണഘടനാനുസൃതവും നമ്മുടെ ജനാധിപത്യബോധത്തിന്റെ പ്രകടനവുമാണ്. രാഷ്ട്രം എന്നത് ഭരണകൂടമോ പ്രദേശമോ അല്ല. ജനങ്ങളാണ് എന്നതാണ് നമ്മുടെ ജനായത്ത ഭരണഘടന സ്വീകരിക്കുന്ന നിലപാട്. അതുകൊണ്ടുതന്നെ മാതൃഭാഷ പഠനമാധ്യമമായും ഭരണപരമായ എഴുത്തുകുത്തുകൾക്കും ഉപയോഗിക്കാനുള്ള ജനങ്ങളുടെ അവകാശം ഭരണഘടന സംരക്ഷിക്കുന്നുണ്ട്. ഒരു സംസ്ഥാനത്ത് പ്രബലഭാഷാ വിഭാഗത്തിൽ നിന്ന് വ്യത്യസ്തമായ മാതൃഭാഷ ഉപയോഗിക്കുന്നവരെയാണ് ഭാഷാന്യൂനപക്ഷങ്ങൾ എന്നു പറയുന്നത്. അവർക്ക് മാതൃഭാഷ പ്രാഥമിക വിദ്യാഭ്യാസഘട്ടത്തിലെ മാധ്യമമെന്ന നിലയിലും സർക്കാരുമായുള്ള വിനിമയങ്ങൾക്കും ഉപയോഗിക്കാനുള്ള അവകാശമുണ്ട് എന്നത് ഭരണഘടന പ്രത്യേകം എടുത്തുപറയുന്നു. ഭൂരിപക്ഷത്തിന്റെ ഭാഷ സ്വാഭാവികമായും ഭരണഭാഷയും പഠന മാധ്യമവും ആകും എന്ന സങ്കല്പത്തിലാണ് ഇക്കാര്യം മാത്രം ഭരണഘടന പ്രത്യേകം ഊന്നുന്നത്. ജനായത്ത ഭരണഘടനയനുസരിച്ച് രാഷ്ട്രമെന്നാൽ എന്താണ് ?"
+    },
+    "100": {
+      "question": "ഖണ്ഡിക വായിച്ച് ഉത്തരം കണ്ടെത്തുക. കൈകാര്യം ചെയ്യാൻ കഴിയാത്തത്ര വിഷമകരമല്ല കേരളത്തിലെ ഭാഷാബഹുത്വം. ഒരു ഭാഷപോലും 50 ശതമാനം ജനങ്ങളുടെ മാതൃഭാഷയല്ലാത്ത സംസ്ഥാനങ്ങൾ ഇന്ത്യയിലുണ്ട്. ചിലയിടങ്ങളിൽ മൂന്നോ നാലോ ഭാഷകൾ തുല്യപദവിയോടെ നില്ക്കുന്നുണ്ട്. അവിടങ്ങളിൽ അനേകം ഭാഷകൾക്ക് ഔദ്യോഗിക ഭാഷാപദവി നൽകുന്നുമുണ്ട്. കേരളം ഇക്കാര്യത്തിൽ വ്യത്യസ്തമാണ്. കേരളം ആകെപ്പാടെ ഒരു ബഹുഭാഷാപ്രദേശമല്ല. ഡി. പി. പട്ടനായക് ഇന്ത്യയിലെ സംസ്ഥാനങ്ങളെ മൂന്നു തരത്തിൽ വിഭജിക്കുന്നുണ്ട്.\n1. 85 മുതൽ 95 ശതമാനം വരെ ആളുകൾ മാതൃഭാഷ സംസാരിക്കുന്ന സംസ്ഥാനങ്ങൾ.\n2. 85 ശതമാനത്തിൽ കുറഞ്ഞ ആളുകൾ സംസാരിക്കുന്ന മാതൃഭാഷയുള്ള സംസ്ഥാനങ്ങൾ - ആസാം, കർണ്ണാടക തുടങ്ങിയവ.\n3. 20 ശതമാനം പോലും ഒരു ഭാഷയും സംസാരിക്കാത്ത സംസ്ഥാനങ്ങൾ - നാഗാലാന്റ്, അരുണാചൽ പ്രദേശ് എന്നിവ. ഇതിൽ കേരളം ആദ്യത്തേതിനേക്കാൾ മുകളിൽ വരുന്നുണ്ട്. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഏറ്റവും കൂടുതൽ ശതമാനം ആളുകൾ മാതൃഭാഷയായി ഉപയോഗിക്കുന്ന ഔദ്യോഗിക ഭാഷ മലയാളമാണ്. കർണ്ണാടകത്തിൽ കന്നഡ 65 ശതമാനം ആളുകളുടെയും ആന്ധ്രയിൽ തെലുങ്ക് 83 ശതമാനം ആളുകളുടെയും തമിഴ്നാട്ടിൽ തമിഴ് 90 ശതമാനം ആളുകളുടെയും മാതൃഭാഷയായിരിക്കുമ്പോൾ കേരളത്തിൽ മലയാളം 96 ശതമാനത്തിലേറെ ആളുകളുടെയും മാതൃഭാഷയാണ്. ഭാഷാന്യൂനപക്ഷം കർണ്ണാടകയിൽ 35 ശതമാനവും ആന്ധ്രയിൽ 17 ശതമാനവും തമിഴ്നാട്ടിൽ 10 ശതമാനവുമാണ്. കണക്കുകൾ ഇങ്ങിനെയായിരിക്കെ ന്യൂനപക്ഷ ഭാഷകളോട് കേരളം കാണിച്ചുപോന്ന കരുതൽ ഭരണഘടനാനുസൃതവും നമ്മുടെ ജനാധിപത്യബോധത്തിന്റെ പ്രകടനവുമാണ്. രാഷ്ട്രം എന്നത് ഭരണകൂടമോ പ്രദേശമോ അല്ല. ജനങ്ങളാണ് എന്നതാണ് നമ്മുടെ ജനായത്ത ഭരണഘടന സ്വീകരിക്കുന്ന നിലപാട്. അതുകൊണ്ടുതന്നെ മാതൃഭാഷ പഠനമാധ്യമമായും ഭരണപരമായ എഴുത്തുകുത്തുകൾക്കും ഉപയോഗിക്കാനുള്ള ജനങ്ങളുടെ അവകാശം ഭരണഘടന സംരക്ഷിക്കുന്നുണ്ട്. ഒരു സംസ്ഥാനത്ത് പ്രബലഭാഷാ വിഭാഗത്തിൽ നിന്ന് വ്യത്യസ്തമായ മാതൃഭാഷ ഉപയോഗിക്കുന്നവരെയാണ് ഭാഷാന്യൂനപക്ഷങ്ങൾ എന്നു പറയുന്നത്. അവർക്ക് മാതൃഭാഷ പ്രാഥമിക വിദ്യാഭ്യാസഘട്ടത്തിലെ മാധ്യമമെന്ന നിലയിലും സർക്കാരുമായുള്ള വിനിമയങ്ങൾക്കും ഉപയോഗിക്കാനുള്ള അവകാശമുണ്ട് എന്നത് ഭരണഘടന പ്രത്യേകം എടുത്തുപറയുന്നു. ഭൂരിപക്ഷത്തിന്റെ ഭാഷ സ്വാഭാവികമായും ഭരണഭാഷയും പഠന മാധ്യമവും ആകും എന്ന സങ്കല്പത്തിലാണ് ഇക്കാര്യം മാത്രം ഭരണഘടന പ്രത്യേകം ഊന്നുന്നത്. പ്രബല ഭാഷാവിഭാഗത്തിൽ നിന്ന് വ്യത്യസ്തമായ മാതൃഭാഷ ഉപയോഗിക്കുന്നവരെ ഏത് പേരിലാണ് അറിയപ്പെടുന്നത് ?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "economics",
+    "2": "economics",
+    "3": "economics",
+    "4": "economics",
+    "5": "economics",
+    "6": "economics",
+    "7": "economics",
+    "8": "economics",
+    "9": "economics",
+    "10": "economics",
+    "11": "economics",
+    "12": "economics",
+    "13": "kerala-economy",
+    "14": "kerala-economy",
+    "15": "kerala-economy",
+    "16": "kerala-economy",
+    "17": "kerala-economy",
+    "18": "kerala-economy",
+    "19": "kerala-economy",
+    "20": "kerala-economy",
+    "21": "kerala-economy",
+    "22": "kerala-economy",
+    "23": "kerala-economy",
+    "24": "kerala-economy",
+    "25": "science-tech",
+    "26": "science-tech",
+    "27": "science-tech",
+    "28": "science-tech",
+    "29": "science-tech",
+    "30": "science-tech",
+    "31": "science-tech",
+    "32": "science-tech",
+    "33": "science-tech",
+    "34": "science-tech",
+    "35": "science-tech",
+    "36": "science-tech",
+    "37": "science-tech",
+    "38": "science-tech",
+    "39": "science-tech",
+    "40": "science-tech",
+    "41": "environment",
+    "42": "environment",
+    "43": "environment",
+    "44": "environment",
+    "45": "environment",
+    "46": "environment",
+    "47": "environment",
+    "48": "environment",
+    "49": "environment",
+    "50": "environment",
+    "51": "english",
+    "52": "english",
+    "53": "english",
+    "54": "english",
+    "55": "english",
+    "56": "english",
+    "57": "english",
+    "58": "english",
+    "59": "english",
+    "60": "english",
+    "61": "english",
+    "62": "english",
+    "63": "english",
+    "64": "english",
+    "65": "english",
+    "66": "english",
+    "67": "english",
+    "68": "english",
+    "69": "english",
+    "70": "english",
+    "71": "malayalam",
+    "72": "malayalam",
+    "73": "malayalam",
+    "74": "malayalam",
+    "75": "malayalam",
+    "76": "malayalam",
+    "77": "malayalam",
+    "78": "malayalam",
+    "79": "malayalam",
+    "80": "malayalam",
+    "81": "malayalam",
+    "82": "malayalam",
+    "83": "malayalam",
+    "84": "malayalam",
+    "85": "malayalam",
+    "86": "malayalam",
+    "87": "malayalam",
+    "88": "malayalam",
+    "89": "malayalam",
+    "90": "malayalam",
+    "91": "malayalam",
+    "92": "malayalam",
+    "93": "malayalam",
+    "94": "malayalam",
+    "95": "malayalam",
+    "96": "malayalam",
+    "97": "malayalam",
+    "98": "malayalam",
+    "99": "malayalam",
+    "100": "malayalam"
+  }
+}

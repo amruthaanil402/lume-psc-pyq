@@ -1,0 +1,466 @@
+{
+  "title": "KAS Officer (Junior Time Scale) Trainee, Preliminary Paper I, 22 Feb 2020 (Question Code 015/2020)",
+  "idPrefix": "kas-2020-015",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "exam": "KAS Prelims Paper I",
+    "category": "",
+    "date": "2020-02-22",
+    "paperCode": "015/2020",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2020-02/015-2020-q.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2020-03/015_2020.pdf"
+  },
+  "exclude": {
+    "1": "deleted by the PSC",
+    "67": "deleted by the PSC",
+    "72": "the son's time works out to 100/11 ≈ 9.09 days; the key rounds it to 9",
+    "77": "the series rule is unclear and the keyed term does not follow from it",
+    "79": "deleted by the PSC",
+    "83": "the keyed stream speed (20 km/h) does not follow from the data as worded",
+    "89": "options C and D are printed identically"
+  },
+  "fixes": {
+    "1": {
+      "question": "Which kingdom had matriarchy in South India?"
+    },
+    "2": {
+      "question": "Which script was introduced in South India by Ashoka?"
+    },
+    "3": {
+      "question": "Mark the correct statement:\n1. \"Mughal rule began and ended at Panipat\".\n2. Marathas were defeated in the Third Battle of Panipat.\n3. French rule began with Panipat.\n4. French power ended with Panipat.",
+      "fixedOrder": true
+    },
+    "4": {
+      "question": "Growth of vernacular literature in Medieval India was the greatest contribution of"
+    },
+    "5": {
+      "question": "Mark the correct statement:\n1. Nizamuddin Auliya was the contemporary of Muhammad Tughluq.\n2. Tulsidas was influenced by Shaikh Salim Chishti.",
+      "fixedOrder": true
+    },
+    "6": {
+      "question": "Which ruler of South India planted the Tree of Liberty?"
+    },
+    "7": {
+      "question": "Mark the incorrect statement:\n1. Ashtapradhan is associated with Shivaji.\n2. Shivaji was the organiser of Maratha Rajya.\n3. Sulh-i-kul was the idea of Shivaji.\n4. Treaty of Purandar took place with Shivaji."
+    },
+    "8": {
+      "question": "Mahmud Gawan was the minister of"
+    },
+    "9": {
+      "question": "Which ruler used marble in his buildings?"
+    },
+    "10": {
+      "question": "Who wrote the book 'A Nation in the Making'?"
+    },
+    "11": {
+      "question": "Which among the following is not a work of Pandit Karuppan?"
+    },
+    "12": {
+      "question": "Consider the following pairs:\nOrganization Founder\n1. Vidyaposhini Sahodaran Ayyappan\n2. Ananda Maha Sabha Vagbhadananda Which of the pairs given above is/are correctly matched?",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Consider the following statements:\n1. She was nominated to Cochin legislative assembly to advise about the Namboothiri Bill.\n2. She was an elected member of Malabar District Board\n3. She was related with Paliyam Satyagraha\n4. She wrote the book 'Akalathiruttu'. Which among the above statement/statements regarding Arya Pallom is/are correct?",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "With reference to the Cochin Nair Act of 1937-38, consider the following statements:\n1. It abolished Marumakkathayam and joint families.\n2. It prohibited the marriage of a female less than 16 years of age and male less than 21 years of age.\n3. It also prohibited the practice of polygamy. Which of the statement/statements given above is/are correct?",
+      "fixedOrder": true
+    },
+    "15": {
+      "question": "Name the former Chief Minister of Kerala who got opportunity to become member of Cochin Praja Mandal, Thiru-Kochi, Kerala Legislative Assemblies and Rajya Sabha."
+    },
+    "16": {
+      "question": "The Kerala Panchayat Raj Bill 1994 was passed by the assembly during the tenure of which Minister for Local Administration:"
+    },
+    "17": {
+      "question": "Regarding the second coalition ministry of EMS Namboothiripad, consider the following statements:\n1. The Ministry took office in the year 1966.\n2. It consisted of CPI(M), CPI, the Muslim League, the RSP, the Karshaka Thozhilali Party and the Kerala Socialist Party.\n3. C.H. Muhammed Koya was the Minister for Education. Which of the above statements are correct?",
+      "fixedOrder": true
+    },
+    "18": {
+      "question": "The person who resigned from the Aikya Kerala Committee with the belief that State headed by a Rajapramukh will not be helpful to the formation of a democratic State."
+    },
+    "19": {
+      "question": "Which among the following political parties participated in the Vimochana Samaram?",
+      "fixedOrder": true
+    },
+    "20": {
+      "question": "Name the first MLA who lost the seat as a result of a court order."
+    },
+    "21": {
+      "question": "Which one of the following events is related with the 2nd World War period (1939-45)?"
+    },
+    "22": {
+      "question": "Consider the following pairs:\nIdeas Ideology\n1. NATO Capitalism\n2. SEATO Communism\n3. NAM Neo-Colonialism\n4. AUTARKY International Trade Which of the pairs given above are correctly matched?",
+      "fixedOrder": true
+    },
+    "23": {
+      "question": "Consider the following statements:\n1. The process of victory of anti-colonial struggles and achievement of freedom by colonies came to be known as decolonisation.\n2. These struggles were won only by means of force and violence.\n3. Anti-colonial struggles achieved their first success in Africa and then in Asia. Which of the statements given above is/are correct?",
+      "fixedOrder": true
+    },
+    "24": {
+      "question": "Consider the following statements:\n1. The International Labour Organization (ILO) was established after the 1st World War to secure social justice.\n2. The ILO was part of the Treaty of Versailles of 1919.\n3. The ILO became the first specialised agency of the UN in 1946.\n4. India is a founder-member of the ILO. Which of the statements given above is/are correct?",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "With reference to the consequences of the Industrial Revolution, which of the following statements is/are correct?\n1. Subjugation of agricultural countries of the world\n2. Increased unautomated production\n3. Rise in per capita income. Select the correct answer using the codes given below:",
+      "fixedOrder": true
+    },
+    "26": {
+      "question": "Consider the following statements:\n1. Globalization is an ongoing process starting from the dawn of civilization.\n2. Some scholars find origins of globalization in the expansion of imperialism in Asia and Africa by European powers.\n3. Globalization came about with the revolution in transport and communication technologies during 19th and 20th centuries.\n4. The process of globalization was increasingly felt only in 1970s. Which of the statements given above is/are correct?",
+      "fixedOrder": true
+    },
+    "27": {
+      "question": "With reference to the Industrial Revolution in England, which one of the following statements is correct?",
+      "fixedOrder": true
+    },
+    "28": {
+      "question": "With reference to the politico-economic theory of Communism, which one of the following statements is not correct?"
+    },
+    "29": {
+      "question": "With reference to colonization, which one of the following statements is NOT correct?",
+      "fixedOrder": true
+    },
+    "30": {
+      "question": "With reference to the resolution on Partition Plan of Palestine State of 1947, which one of the following statements is correct?"
+    },
+    "31": {
+      "question": "Consider the following statements:\n1. In Kerala, the megaliths are burial sites.\n2. Iron objects and pottery are the main items found from megalithic burials in Kerala.\n3. 'Pattanam' is a megalithic burial site. Which of the above statement/s is/are not correct?",
+      "fixedOrder": true
+    },
+    "32": {
+      "question": "Which among the following is not related with medicine in Kerala?"
+    },
+    "33": {
+      "question": "With reference to the temple architecture of Kerala, consider the following statements:\n1. Pallava style of architecture influenced temple architecture in Kerala.\n2. Koothambalam is an important feature of Kerala temple architecture.\n3. Vimana is an important feature of Kerala temples. Which of the above is/are not correct?",
+      "fixedOrder": true
+    },
+    "34": {
+      "question": "Consider the following:\n1. Mampalli copper plate of Shri Vallabhan Kota is the first record that used Kollam Era.\n2. Parthivapuram copper plate refers to the grants of land to 'Salai'.\n3. Jewish copper plate speaks of a grant to Joseph Rabban. Which of the above statement/statements is/are correct?",
+      "fixedOrder": true
+    },
+    "35": {
+      "question": "Consider the following pairs:\nWork Author\n1. Kokila Sandesa Uddanda Sastrikal\n2. Ascharya Choodamani Saktibhadra\n3. Bhashashtapathi Unnayi Varier Which of the above pairs is/are correctly matched?",
+      "fixedOrder": true
+    },
+    "36": {
+      "question": "Which among the following palace is famous for its mural painting 'Gajendramoksha'?"
+    },
+    "37": {
+      "question": "With reference to caste system in Kerala, consider the following statements:\n1. 'Mannappedi' and 'Pulappedi' were abolished by Sri Kerala Varma of Venad by issuing an order.\n2. 'Sankara Smriti' is a text dealing with caste rules and practices.\n3. 'Channar' agitation was a caste movement. Which of the statement/statements is/are correct?",
+      "fixedOrder": true
+    },
+    "38": {
+      "question": "Consider the following:\n1. Revathipattathanam was an annual scholarly assembly patronised by Zamorin of Calicut.\n2. 'Kadannirikkal' is an important aspect of Revathipattathanam.\n3. Head of Payyur family was the chief judge of Revathipattathanam. Which among the above statement/s is/are NOT correct?",
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "With reference to the evolution of the Malayalam language, consider the following statement/s:\n1. The word 'Jannal' came to the Malayalam language from Portuguese.\n2. 'Diwan' is a word that came to Malayalam from Arab language.\n3. 'Samkshepa Vedartham' is the first printed book in Malayalam. Which of the above is/are correct?",
+      "fixedOrder": true
+    },
+    "40": {
+      "question": "Consider the following:\n1. 'Parahita' system of astronomy existed in Kerala.\n2. Katapayadi system employed letters to denote numbers.\n3. 'Laghubhaskareeya Vyakhya' is an astronomical work. Which among the above statement/s are correct?",
+      "fixedOrder": true
+    },
+    "41": {
+      "question": "Which one of the following statements about the Private Bill in Indian Parliament is NOT correct?"
+    },
+    "42": {
+      "question": "Which of the following statements are correct regarding the federalism of India?\n1. Indian Federation is \"an indestructible Union of destructible states\"\n2. Indian Federation is \"an indestructible Union of indestructible states\"\n3. The term 'federation' has nowhere been used in the Constitution\n4. The Parliament can make laws on any matter in the State List for implementing the international treaties, agreements or conventions",
+      "fixedOrder": true
+    },
+    "43": {
+      "question": "Considering different schedules in the Constitution of India, which of the following pairs are correctly matched?\n1. Fifth Schedule : Provisions relating to the administration and control of Scheduled Areas and Scheduled Tribes\n2. Sixth Schedule : Allocation of seats in the Rajya Sabha to the States and Union Territories\n3. Ninth Schedule : Acts and Regulations of the state legislatures dealing with land reforms and abolition of the Zamindari system\n4. Tenth Schedule : Provisions relating to the administration of tribal areas in the States of Assam, Meghalaya, Tripura and Mizoram",
+      "fixedOrder": true
+    },
+    "44": {
+      "question": "Which of the following statements relating to Right to Property in the Constitution of India is NOT correct today?\n1. Right to Property is a Constitutional Right\n2. It is not a part of the basic structure of the Constitution\n3. It protects private property against executive action but not against legislative action\n4. In case of violation, the aggrieved person cannot move the High Court under Article 226.",
+      "fixedOrder": true
+    },
+    "45": {
+      "question": "In India, a Bill is not to be deemed to be a Money Bill, if it contains provision for–––––"
+    },
+    "46": {
+      "question": "Which among the following statement is NOT correct regarding the election of the Vice-President of India?"
+    },
+    "47": {
+      "question": "Which one among the following is added to fundamental duties through the 86th Amendment Act, 2002 of the Indian Constitution?"
+    },
+    "48": {
+      "question": "Which of the following pairs are correctly matched?\n1. Swaran Singh Committee : Fundamental Duties\n2. Balwant Rai Mehta Committee : Three-tier system of Panchayati Raj Institutions\n3. Rajamannar Committee : Two-tier system of Panchayati Raj Institutions\n4. Ashok Mehta Committee : Centre-State relations",
+      "fixedOrder": true
+    },
+    "49": {
+      "question": "Which writ among the following is a command issued by the court to a public official asking him to perform his official duties that he has failed or refused to perform, which can also be issued against any public body, a corporation, an inferior court, a tribunal or government for the same purpose?"
+    },
+    "50": {
+      "question": "Considering the powers of Lok Sabha and Rajya Sabha in the Indian Parliament which of the following statement is NOT correct?",
+      "fixedOrder": true
+    },
+    "51": {
+      "question": "Who among the following called Indian Federalism a \"co-operative federalism\"?"
+    },
+    "52": {
+      "question": "Which one among the following statement is NOT correct about the Comptroller and Auditor General of India?"
+    },
+    "53": {
+      "question": "'Per incurium' judgement means:"
+    },
+    "54": {
+      "question": "Which one of the following is NOT true of the doctrine of necessity as applied in administrative hearings?"
+    },
+    "55": {
+      "question": "In order to form a new State, which Schedule in the Constitution of India needs to be amended?"
+    },
+    "56": {
+      "question": "As per the Child Labour (Prohibition and Regulation) Act, 1986 a 'week' means a period of 7 days beginning at midnight of"
+    },
+    "57": {
+      "question": "'Recess' under Indian Constitutional Scheme means:"
+    },
+    "58": {
+      "question": "Match the provisions in the Indian Constitution (List-I) with the country from which they are adopted (List-II).\nList-I : 1. Concurrent List, 2. Suspension of Fundamental Rights during emergency, 3. Method of election of the President, 4. Residual Powers, 5. Amendment of the Constitution\nList-II : (a) Australia, (b) Germany, (c) Ireland, (d) Canada, (e) South Africa"
+    },
+    "59": {
+      "question": "Article 300A protects",
+      "fixedOrder": true
+    },
+    "60": {
+      "question": "'X' cuts a mango tree in a government land and sells the wood for money. He is liable under the Kerala Land Conservancy Act with",
+      "fixedOrder": true
+    },
+    "61": {
+      "question": "As per the Indian Constitution, the essential qualifications to become a Chief Election Commissioner are:",
+      "fixedOrder": true
+    },
+    "62": {
+      "question": "Which one of the following is NOT true with regard to India's reservation to the provisions of Convention on Elimination of All forms of Discrimination Against Women (CEDAW)?"
+    },
+    "63": {
+      "question": "Which of the following is NOT one of the core values of Public Administration?"
+    },
+    "64": {
+      "question": "\"Entropy\" is a law of nature in which all forms of organizations move towards"
+    },
+    "65": {
+      "question": "Under the Indian Constitution, the residuary powers are vested in:"
+    },
+    "66": {
+      "question": "The process of transmitting the idea or thought into meaningful symbols is called:"
+    },
+    "67": {
+      "question": "Which of the following violates the principle of Utility of Command?"
+    },
+    "68": {
+      "question": "The first Municipal Corporation was established in India at:"
+    },
+    "69": {
+      "question": "Which of the following is NOT a feature of good governance?"
+    },
+    "70": {
+      "question": "\"Leaders are born and not made\" is a perception based on:"
+    },
+    "71": {
+      "question": "Atul and his father were born in the months of December and September respectively. In 2017 both their birthdays fell on Sundays. If in 2020 Atul's birthday falls on a Thursday, his father's birthday will fall on"
+    },
+    "72": {
+      "question": "A man can plough a field alone in 20 days. His wife can plough it in 25 days. When they plough the field with their son they can plough it in 5 days. How many days would the son take if he were to plough the field alone?",
+      "fixedOrder": true
+    },
+    "73": {
+      "question": "Which of the following will be a point on a line that contains (–1, –1) and (2, 5)?"
+    },
+    "74": {
+      "question": "Radhika sold her treadmill on OLX to a customer at a loss of 6% to the original cost. If she had sold it for Rs. 1250/- more, she would have gained 4%. What is the original cost of the treadmill?"
+    },
+    "75": {
+      "question": "In a college 200 students took admission in different subjects. 56 students took Biology, 62 took Maths, 84 took Psychology. 18 students took Biology and Maths, 20 took Biology and Psychology and 12 took Maths and Psychology. If 8 students took all three subjects how many students took none of these subjects?"
+    },
+    "76": {
+      "question": "Six persons are seated on a round dining table in such a way that Atul sits in front of Binoy, Elias sits between Atul and David, Firoz sits to the left of Binoy and Chaaya sits between Atul and Firoz. Who sits between Binoy and Elias?"
+    },
+    "77": {
+      "question": "Find the next number to the following .... 1, 1, 2, 4, 8, 12, 144, 1728, ......"
+    },
+    "78": {
+      "question": "In a certain code the numbers are coded as follows: '325' is coded as '105' '436' is coded as '137' and '547' is coded as '169'. What will be the code for 258?"
+    },
+    "79": {
+      "question": "How many squares and rectangles can be drawn by a set of 4 straight parallel lines perpendicular to another set of 4 parallel lines?"
+    },
+    "80": {
+      "question": "Sudha secured 48% of Radha's marks, and Sunil secured 60% of Radha's marks. What is 'p' if Sudha secured 'p' percent of Sunil's marks?"
+    },
+    "81": {
+      "question": "If PXQ means P is daughter of Q, P+Q means P is father of Q, P*Q means P is mother of Q, P–Q means P is brother of Q, then in the expression AXB*C-D X F, how are B and F related?"
+    },
+    "82": {
+      "question": "The ratio of Mother's age to the Son's age is 11:6. Five years ago the Mother's age was double the age of the Son. How many times the Son's age will the Mother's age be twenty years from now?"
+    },
+    "83": {
+      "question": "A group of men can row a canoe at 40 kilometers per hour in still water. After rowing for 2 hours the stream flows downhill and they take two more hours to reach a point. On the way back by the same route the time taken is two times the time taken for onward journey. What is the speed of the stream?"
+    },
+    "84": {
+      "question": "Give the next in the series. A9B, C49D, E121F,...."
+    },
+    "85": {
+      "question": "A person buys a house for 15 lacs and sells it for 20 lacs. After five years he buys the same house at 30 lacs and sells it for 40 lacs. What is the overall profit percent for that person over both the transactions?"
+    },
+    "86": {
+      "question": "Match the following:\na. Prime Meridian\nb. Tropic of Cancer\nc. International Date Line\nd. Arctic Circle\ne. Tropic of Capricorn\n1. 180° longitude\n2. 23½° N latitude\n3. 0° longitude\n4. 23½° S latitude\n5. 66½° N latitude"
+    },
+    "87": {
+      "question": "A ship sailing from the eastern extremity of the Aleutian Islands to Dutch Harbour crosses the 180° meridian at 23.30 hrs on January 1, 1999. What time and date will be recorded by the captain of the ship in his diary after one-hour journey from the point of crossing of the meridian?"
+    },
+    "88": {
+      "question": "Assertion (A): A Karst topography is characterized by the formation of stalactites and stalagmites.\nReason (R): Solution is a dominant process in the development of land forms in Karst Region.",
+      "fixedOrder": true
+    },
+    "89": {
+      "question": "Consider the following statements about the \"Roaring Forties\".\nI. They blow uninterrupted in the Northern and Southern Hemisphere.\nII. They blow with great strength and constancy.\nIII. Their direction is generally from North-West to East in the Southern Hemisphere.\nIV. Overcast skies, rain and raw weather are generally associated with them. Which of these statements are correct?"
+    },
+    "90": {
+      "question": "For short-term climatic predictions, which one of the following events, detected in the last decade, is associated with occasional weak monsoon rains in the Indian sub-continent?"
+    },
+    "91": {
+      "question": "Consider the following statements regarding the earthquakes:\nI. The intensity of earthquake is measured on Mercalli scale.\nII. The magnitude of an earthquake is a measure of energy released.\nIII. Earthquake magnitudes are based on direct measurements of the amplitude of seismic waves.\nIV. In the Richter scale, each whole number demonstrates a hundredfold increase in the amount of energy released. Which of these statements are correct?"
+    },
+    "92": {
+      "question": "Volcanic eruptions do not occur in the"
+    },
+    "93": {
+      "question": "Assertion (A): Anti-cyclonic conditions are formed in winter season when atmospheric pressure is high and air temperatures are low.\nReason (R): Winter rainfall in Northern India causes development of anti-cyclonic conditions with low temperature.",
+      "fixedOrder": true
+    },
+    "94": {
+      "question": "The characteristics of a cyclone include:\nI. Air convergence II. Upliftment of air\nIII. Centrifugal air flow IV. Circular air motion",
+      "fixedOrder": true
+    },
+    "95": {
+      "question": "Consider the following statements: \"Vulcanicity\" refers to\nI. all those processes in which molten rock material or magma rises into the crust.\nII. the greater bulk of the volcanic rocks of the earth's surface were erupted from volcanoes\nIII. the process of solidification of rock into crystalline or semi crystalline form from molten rock material after being poured out on the surface. Which of the statements given above are correct?"
+    },
+    "96": {
+      "question": "Consider the following statements regarding the Saharan dust.\n1. The Saharan dust : fertilize the Amazon rainforest.\n2. It provides mineral nutrients for phytoplankton in the Atlantic Ocean.\n3. It helped to build beaches across the Caribbean after being deposited for thousands of years.\n4. The Saharan dust : do not play any role in determining the intensity of hurricanes in the Atlantic Ocean. Which of the statements listed above are true?",
+      "fixedOrder": true
+    },
+    "97": {
+      "question": "Consider the following pairs:\nWaterfall River\n1. Chitrakoot : Indravati\n2. Dudhsagar : Zuari\n3. Jog : Sharavathi\n4. Athirapally : Chalakudy Which of the pairs given above are correctly matched?",
+      "fixedOrder": true
+    },
+    "98": {
+      "question": "Where is the Cherrapunji scarp located?"
+    },
+    "99": {
+      "question": "Given below is a list of towns in Southern Karnataka. Which town among these can be identified as a ghost town?"
+    },
+    "100": {
+      "question": "Consider the following statements:\n1. One of the largest flooded areas was those adjacent to the backwaters along the coast. Areas adjoining these wetlands that are normally flood-free were flooded to a large extent.\n2. The outlets to the sea, (pozhis/sand banks and spillways), did not have the capacity to evacuate high flood flows from the rivers, as they occurred, into the sea and thereby aggravating the floods.\n3. The flood situation in the coastal areas was intensified by the perigean spring tide, during 11–15 August 2018.\n4. Sustained strong onshore winds, resulting in abnormally high sea levels, hampered river outflow into the sea and intensified the flood. Which among the following statements, listed above, are true with regard to the Kerala floods of August 2018?",
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "2": "history",
+    "3": "history",
+    "4": "history",
+    "5": "history",
+    "6": "history",
+    "7": "history",
+    "8": "history",
+    "9": "history",
+    "10": "history",
+    "11": "history",
+    "12": "history",
+    "13": "history",
+    "14": "history",
+    "15": "history",
+    "16": "history",
+    "17": "history",
+    "18": "history",
+    "19": "history",
+    "20": "history",
+    "21": "world-history",
+    "22": "world-history",
+    "23": "world-history",
+    "24": "world-history",
+    "25": "world-history",
+    "26": "world-history",
+    "27": "world-history",
+    "28": "world-history",
+    "29": "world-history",
+    "30": "world-history",
+    "31": "kerala-culture",
+    "32": "kerala-culture",
+    "33": "kerala-culture",
+    "34": "kerala-culture",
+    "35": "kerala-culture",
+    "36": "kerala-culture",
+    "37": "kerala-culture",
+    "38": "kerala-culture",
+    "39": "kerala-culture",
+    "40": "kerala-culture",
+    "41": "constitution",
+    "42": "constitution",
+    "43": "constitution",
+    "44": "constitution",
+    "45": "constitution",
+    "46": "constitution",
+    "47": "constitution",
+    "48": "constitution",
+    "49": "constitution",
+    "50": "constitution",
+    "51": "constitution",
+    "52": "constitution",
+    "53": "constitution",
+    "54": "governance",
+    "55": "constitution",
+    "56": "governance",
+    "57": "constitution",
+    "58": "constitution",
+    "59": "constitution",
+    "60": "governance",
+    "61": "constitution",
+    "62": "governance",
+    "63": "governance",
+    "64": "governance",
+    "65": "constitution",
+    "66": "governance",
+    "68": "governance",
+    "69": "governance",
+    "70": "governance",
+    "71": "maths-reasoning",
+    "72": "maths-reasoning",
+    "73": "maths-reasoning",
+    "74": "maths-reasoning",
+    "75": "maths-reasoning",
+    "76": "maths-reasoning",
+    "77": "maths-reasoning",
+    "78": "maths-reasoning",
+    "79": "maths-reasoning",
+    "80": "maths-reasoning",
+    "81": "maths-reasoning",
+    "82": "maths-reasoning",
+    "83": "maths-reasoning",
+    "84": "maths-reasoning",
+    "85": "maths-reasoning",
+    "86": "geography",
+    "87": "geography",
+    "88": "geography",
+    "89": "geography",
+    "90": "geography",
+    "91": "geography",
+    "92": "geography",
+    "93": "geography",
+    "94": "geography",
+    "95": "geography",
+    "96": "geography",
+    "97": "geography",
+    "98": "geography",
+    "99": "geography",
+    "100": "geography"
+  }
+}
