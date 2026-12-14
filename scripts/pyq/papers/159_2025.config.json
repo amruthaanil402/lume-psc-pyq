@@ -1,0 +1,435 @@
+{
+  "title": "Pharmacist, Cat. 029/2025, 155/2025, 27 Nov 2025 (Question Code 159/2025)",
+  "idPrefix": "ph-2025-159",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "provisional",
+    "category": "029/2025, 155/2025",
+    "date": "2025-11-27",
+    "paperCode": "159/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-11/159-2025-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-11/Answer%20Key%20159-2025.pdf"
+  },
+  "exclude": {
+    "50": "disputable key: hydnocarpic acid is the main constituent of Hydnocarpus (chaulmoogra) oil; the key says Gynocardia oil",
+    "63": "disputable key: the chairman of the Drugs Technical Advisory Board is the Director General of Health Services, not the Drugs Controller",
+    "64": "disputable key: the Pharmacy Act gives a State Pharmacy Council six elected members (019/2025 Q79 is keyed six); this key says seven",
+    "68": "refers to section 21 of the IPC, which was replaced by the Bharatiya Nyaya Sanhita on 1 July 2024",
+    "78": "disputable key: the bin card and the stores ledger are the records of the perpetual inventory system; the key says 'data card'"
+  },
+  "fixes": {
+    "1": {
+      "question": "Surgical powders are sterilised by :"
+    },
+    "2": {
+      "question": "In an autoclave, water boils at a temperature :"
+    },
+    "3": {
+      "question": "Which among the following cannot be used for the sterilisation of packed materials?"
+    },
+    "4": {
+      "question": "Advantage of Ethylene oxide sterilisation"
+    },
+    "5": {
+      "question": "Air entrapment among the granules during compression may lead to"
+    },
+    "6": {
+      "question": "The disintegration time limit for conventional sugar coated tablet :"
+    },
+    "7": {
+      "question": "The polymer that can be used for enteric coating :"
+    },
+    "8": {
+      "question": "After compression, in a conventional tableting machine :"
+    },
+    "9": {
+      "question": "The smallest size of capsule shell :"
+    },
+    "10": {
+      "question": "Ideally, hard gelatin capsule shell should contain __________% of moisture."
+    },
+    "11": {
+      "question": "Pick out the correct statement :"
+    },
+    "12": {
+      "question": "pH range of Dextrose injection I.P :",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Which among the following is an antiperspirant?"
+    },
+    "14": {
+      "question": "Which among the following is not an ingredient of liquid paraffin emulsion I.P?"
+    },
+    "15": {
+      "question": "Which among the following is NOT a cationic emulsifying agent?"
+    },
+    "16": {
+      "question": "Pick out the wrong statement :"
+    },
+    "17": {
+      "question": "Indiffusible solid among the following :"
+    },
+    "18": {
+      "question": "Di calcium phosphate in tooth paste serve as a :"
+    },
+    "19": {
+      "question": "Pick out the wrong statement :"
+    },
+    "20": {
+      "question": "Among the following, the preservative concentration allowed in eye drops is lowest for :"
+    },
+    "21": {
+      "question": "The calcium compound used topically in the treatment of burns by hydrofluoric acid :"
+    },
+    "22": {
+      "question": "Substance added as a stabilizer for aqueous solutions of mild silver protein :"
+    },
+    "23": {
+      "question": "The concentration of iodine in strong iodine solution I.P. is :"
+    },
+    "24": {
+      "question": "Tartar emetic is :"
+    },
+    "25": {
+      "question": "Antidote for iron poisoning is :"
+    },
+    "26": {
+      "question": "Spirit of salt is the synonym for :"
+    },
+    "27": {
+      "question": "The content of chlorine in chlorinated lime should be not less than :"
+    },
+    "28": {
+      "question": "Sodium nitrite is an example of :"
+    },
+    "29": {
+      "question": "Drugs which expel bronchial secretions are called :"
+    },
+    "30": {
+      "question": "Argyria occurs due to excessive deposition of _________ in our body :"
+    },
+    "31": {
+      "question": "Drug of choice for treatment of typhoid fever :"
+    },
+    "32": {
+      "question": "Co-trimoxazole consists of trimethoprim and sulphamethoxazole in the ratio :"
+    },
+    "33": {
+      "question": "Fluorouracil is a :"
+    },
+    "34": {
+      "question": "Ototoxicity and nephrotoxicity are the main adverse effects of :"
+    },
+    "35": {
+      "question": "Example of Alpha-adrenergic blocker :"
+    },
+    "36": {
+      "question": "The antibiotic not produced by the genus streptomyces :"
+    },
+    "37": {
+      "question": "All of the following are antimalarial drugs except :"
+    },
+    "38": {
+      "question": "Librium is the trade name of :"
+    },
+    "39": {
+      "question": "____________ is a cholinesterase reactivator."
+    },
+    "40": {
+      "question": "Anti neoplastic antibiotic :"
+    },
+    "41": {
+      "question": "Commercial source of digoxin :"
+    },
+    "42": {
+      "question": "Family of Commiphora molmol :"
+    },
+    "43": {
+      "question": "Sulphuric acid and Froehde’s reagent with emetine gives :"
+    },
+    "44": {
+      "question": "Crow fig is the synonym of :"
+    },
+    "45": {
+      "question": "Tinnaveli senna consists of the dried leaf lets of :"
+    },
+    "46": {
+      "question": "The glycoside present in cinchona :"
+    },
+    "47": {
+      "question": "Number of secondary ridges present in fennel :"
+    },
+    "48": {
+      "question": "Which of the following is a diuretic drug?"
+    },
+    "49": {
+      "question": "Combined umbelliferon test is positive for :"
+    },
+    "50": {
+      "question": "Hydnocarpic acid is the main constituent present in :"
+    },
+    "51": {
+      "question": "Tranexamic acid is used in :"
+    },
+    "52": {
+      "question": "Clindamycin act by :"
+    },
+    "53": {
+      "question": "Cheese reaction is associated with :"
+    },
+    "54": {
+      "question": "Drugs or biological products which are used for the diagnosis or treatment of rare diseases are called as :"
+    },
+    "55": {
+      "question": "The specific antidote of methanol poisoning :"
+    },
+    "56": {
+      "question": "A purine nucleotide having rapid and short antiarrhythmic action :"
+    },
+    "57": {
+      "question": "Which of the following is a systemic antacid?"
+    },
+    "58": {
+      "question": "Example for loop diuretic is :"
+    },
+    "59": {
+      "question": "Which of the following Anticholinesterases used for the treatment of alzheimers diseases?"
+    },
+    "60": {
+      "question": "An example for alpha glucosidase inhibitor hypoglycemic drug :"
+    },
+    "61": {
+      "question": "Which of the following is not an ex-officio member of Pharmacy Council of India?"
+    },
+    "62": {
+      "question": "The Schedule of Life Period of Drug is:"
+    },
+    "63": {
+      "question": "The Chairman of the Drug Technical Advisory Board is:"
+    },
+    "64": {
+      "question": "The State Pharmacy Council should have the following no. of elected members:"
+    },
+    "65": {
+      "question": "Schedule ‘D’ as per D&C act is Concerned with:"
+    },
+    "66": {
+      "question": "If a drug contains color which is not prescribed is called :"
+    },
+    "67": {
+      "question": "Minimum Age Prescribed for registration as Pharmacist is:"
+    },
+    "68": {
+      "question": "Drug Inspector is appointed under the act of :"
+    },
+    "69": {
+      "question": "The Drug samples taken by Drug inspector for Analysis are sending to :"
+    },
+    "70": {
+      "question": "The schedule in D&C Act that deals with the standards of Disinfectant fluids are :"
+    },
+    "71": {
+      "question": "How much is the minimum space required to open a new Drug Store?"
+    },
+    "72": {
+      "question": "Given the following which is not an ideal place for Opening a New Drug Store :"
+    },
+    "73": {
+      "question": "Before allowing Credit, which of the following essential information must be obtained about the Client :",
+      "fixedOrder": true
+    },
+    "74": {
+      "question": "Inventory consists of the following :",
+      "fixedOrder": true
+    },
+    "75": {
+      "question": "Minimum Stock level is known :"
+    },
+    "76": {
+      "question": "Bin card is maintained by :",
+      "fixedOrder": true
+    },
+    "77": {
+      "question": "The level is below the minimum stock level is called:"
+    },
+    "78": {
+      "question": "According to perpetual inventory system the record is the following type :"
+    },
+    "79": {
+      "question": "Which techniques are used for sale promotion?",
+      "fixedOrder": true
+    },
+    "80": {
+      "question": "Mixed bank is a combination of :"
+    },
+    "81": {
+      "question": "Limulus Amoebocyte lysate test is used to detect :"
+    },
+    "82": {
+      "question": "–––––––––– is considered as suitable containers for parenterals."
+    },
+    "83": {
+      "question": "The size of multiple dose container parenteral is limited to –––––––––– ml by USP."
+    },
+    "84": {
+      "question": "Cryoprotectants is used in parenterals as :"
+    },
+    "85": {
+      "question": "Systematic review of randomized control trials is an example of –––––––––– source of drug information."
+    },
+    "86": {
+      "question": "––––––––––— is not a WHO drug selection criteria to add new drugs into drug formulary."
+    },
+    "87": {
+      "question": "Usually who will be the chairman of pharmacy and therapeutic committee :"
+    },
+    "88": {
+      "question": "Pharmacy and therapeutic committee should meet regularly atleast –––––––––– times in a year."
+    },
+    "89": {
+      "question": "Complete floor stock system is an example of ____ drug distribution.",
+      "fixedOrder": true
+    },
+    "90": {
+      "question": "In inventory control the term Reserve stock means :"
+    },
+    "91": {
+      "question": "__________ is a cause of pharmaco dynamic drug interactions."
+    },
+    "92": {
+      "question": "__________ is associated with the withdrawal of a medicine."
+    },
+    "93": {
+      "question": "__________ is an example of category X drugs for pregnancy."
+    },
+    "94": {
+      "question": "Poor bio availability means the drug is :"
+    },
+    "95": {
+      "question": "First line antidote for beta blocker toxicity is :"
+    },
+    "96": {
+      "question": "Normal HbA1C level is __________"
+    },
+    "97": {
+      "question": "A person is stage II hypertensive if his BP is __________ as per JNC-7 classification."
+    },
+    "98": {
+      "question": "Coma cocktail antidote refers to Intravenous administration of :"
+    },
+    "99": {
+      "question": "__________ is the antidote for organophosphates poisoning."
+    },
+    "100": {
+      "question": "Urea breath test is to diagnose :"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharmaceutics-1",
+    "2": "pharmaceutics-1",
+    "3": "pharmaceutics-1",
+    "4": "pharmaceutics-1",
+    "5": "pharmaceutics-1",
+    "6": "pharmaceutics-1",
+    "7": "pharmaceutics-1",
+    "8": "pharmaceutics-1",
+    "9": "pharmaceutics-1",
+    "10": "pharmaceutics-1",
+    "11": "pharmaceutics-2",
+    "12": "pharmaceutics-2",
+    "13": "pharmaceutics-2",
+    "14": "pharmaceutics-2",
+    "15": "pharmaceutics-2",
+    "16": "pharmaceutics-2",
+    "17": "pharmaceutics-2",
+    "18": "pharmaceutics-2",
+    "19": "pharmaceutics-2",
+    "20": "pharmaceutics-2",
+    "21": "pharm-chemistry-1",
+    "22": "pharm-chemistry-1",
+    "23": "pharm-chemistry-1",
+    "24": "pharm-chemistry-1",
+    "25": "pharm-chemistry-1",
+    "26": "pharm-chemistry-1",
+    "27": "pharm-chemistry-1",
+    "28": "pharm-chemistry-1",
+    "29": "pharm-chemistry-1",
+    "30": "pharm-chemistry-1",
+    "31": "pharm-chemistry-2",
+    "32": "pharm-chemistry-2",
+    "33": "pharm-chemistry-2",
+    "34": "pharm-chemistry-2",
+    "35": "pharm-chemistry-2",
+    "36": "pharm-chemistry-2",
+    "37": "pharm-chemistry-2",
+    "38": "pharm-chemistry-2",
+    "39": "pharm-chemistry-2",
+    "40": "pharm-chemistry-2",
+    "41": "pharmacognosy",
+    "42": "pharmacognosy",
+    "43": "pharmacognosy",
+    "44": "pharmacognosy",
+    "45": "pharmacognosy",
+    "46": "pharmacognosy",
+    "47": "pharmacognosy",
+    "48": "pharmacognosy",
+    "49": "pharmacognosy",
+    "50": "pharmacognosy",
+    "51": "pharmacology",
+    "52": "pharmacology",
+    "53": "pharmacology",
+    "54": "pharmacology",
+    "55": "pharmacology",
+    "56": "pharmacology",
+    "57": "pharmacology",
+    "58": "pharmacology",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "jurisprudence",
+    "62": "jurisprudence",
+    "63": "jurisprudence",
+    "64": "jurisprudence",
+    "65": "jurisprudence",
+    "66": "jurisprudence",
+    "67": "jurisprudence",
+    "68": "jurisprudence",
+    "69": "jurisprudence",
+    "70": "jurisprudence",
+    "71": "store-management",
+    "72": "store-management",
+    "73": "store-management",
+    "74": "store-management",
+    "75": "store-management",
+    "76": "store-management",
+    "77": "store-management",
+    "78": "store-management",
+    "79": "store-management",
+    "80": "store-management",
+    "81": "hospital-pharmacy",
+    "82": "hospital-pharmacy",
+    "83": "hospital-pharmacy",
+    "84": "hospital-pharmacy",
+    "85": "hospital-pharmacy",
+    "86": "hospital-pharmacy",
+    "87": "hospital-pharmacy",
+    "88": "hospital-pharmacy",
+    "89": "hospital-pharmacy",
+    "90": "store-management",
+    "91": "clinical-pharmacy",
+    "92": "clinical-pharmacy",
+    "93": "clinical-pharmacy",
+    "94": "clinical-pharmacy",
+    "95": "clinical-pharmacy",
+    "96": "clinical-pharmacy",
+    "97": "clinical-pharmacy",
+    "98": "clinical-pharmacy",
+    "99": "clinical-pharmacy",
+    "100": "clinical-pharmacy"
+  }
+}

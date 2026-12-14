@@ -581,6 +581,32 @@ export default [
     }
   },
   {
+    "id": "jhi-2021-090-q024",
+    "topic": "first-aid",
+    "lang": "en",
+    "question": "Yellow, in the four colour code triage system during disaster management, indicates",
+    "options": [
+      "Medium priority",
+      "Transfer",
+      "High priority",
+      "Ambulatory"
+    ],
+    "answer": 0,
+    "source": {
+      "type": "pyq",
+      "exam": "Junior Health Inspector",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "306/2020, 443/2020–452/2020",
+      "date": "2021-07-23",
+      "paperCode": "090/2021",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-07/QUE_2.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-08/090_2021.pdf",
+      "qNo": 24
+    }
+  },
+  {
     "id": "jhi-2021-090-q025",
     "topic": "first-aid",
     "lang": "en",
@@ -892,6 +918,33 @@ export default [
       "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-07/QUE_2.pdf",
       "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-08/090_2021.pdf",
       "qNo": 38
+    }
+  },
+  {
+    "id": "jhi-2021-090-q040",
+    "topic": "communicable",
+    "lang": "en",
+    "question": "Which of the following concept is iceberg of disease ?",
+    "options": [
+      "Physician sees symptomatic cases",
+      "Physician does not see pre-symptomatic cases",
+      "Both (A) and (B)",
+      "None"
+    ],
+    "answer": 2,
+    "fixedOrder": true,
+    "source": {
+      "type": "pyq",
+      "exam": "Junior Health Inspector",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "306/2020, 443/2020–452/2020",
+      "date": "2021-07-23",
+      "paperCode": "090/2021",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-07/QUE_2.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-08/090_2021.pdf",
+      "qNo": 40
     }
   },
   {

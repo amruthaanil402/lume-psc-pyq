@@ -1807,6 +1807,32 @@ export default [
     }
   },
   {
+    "id": "jhi-2021-011-q077",
+    "topic": "management-law",
+    "lang": "en",
+    "question": "Panchayati Raj System was initially introduced in",
+    "options": [
+      "Kerala",
+      "Sikkim",
+      "Punjab",
+      "Rajasthan"
+    ],
+    "answer": 3,
+    "source": {
+      "type": "pyq",
+      "exam": "Junior Health Inspector",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "provisional",
+      "category": "172/2019, 173/2019, 174/2019, 175/2019, 421/2019",
+      "date": "2021-01-12",
+      "paperCode": "011/2021",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/011_2021_set_a.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/provisional_answer_key__junior_health_inspector_grii_.pdf",
+      "qNo": 77
+    }
+  },
+  {
     "id": "jhi-2021-011-q079",
     "topic": "management-law",
     "lang": "en",

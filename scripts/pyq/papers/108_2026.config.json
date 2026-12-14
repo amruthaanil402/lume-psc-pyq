@@ -1,0 +1,447 @@
+{
+  "title": "Pharmacist Grade II (Health Services / Oil Palm India Ltd.), Cat. 367/2025, 641/2025, 728/2025, online test, 2 Jun 2026 (Question Code 108/2026/OL)",
+  "idPrefix": "ph-2026-108",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "",
+    "districts": [],
+    "keyType": "final",
+    "category": "367/2025, 641/2025, 728/2025",
+    "date": "2026-06-02",
+    "paperCode": "108/2026/OL",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-07/108-2026_0.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-07/108-2026_0.pdf"
+  },
+  "exclude": {
+    "84": "disputable key: the light blockage method counts particulate matter in injections; the keyed 'hydraulic oils' option does not fit the question",
+    "92": "disputable key: an imbalance between myocardial oxygen supply and demand is ischaemia (angina); infarction is its result"
+  },
+  "fixes": {
+    "1": {
+      "question": "The death rate of micro organisms in sterilization can be determined by plotting a graph between:",
+      "fixedOrder": true
+    },
+    "2": {
+      "question": "In a tablet machine the function of cam track:"
+    },
+    "3": {
+      "question": "Injections containing fixed oils as vehicle can be sterilized by",
+      "fixedOrder": true
+    },
+    "4": {
+      "question": "Slugging method is used for :",
+      "fixedOrder": true
+    },
+    "5": {
+      "question": "Avicel is a tradename for :"
+    },
+    "6": {
+      "question": "The hardness of a tablet depends on:",
+      "fixedOrder": true
+    },
+    "7": {
+      "question": "Primogel and Explotab are used as"
+    },
+    "8": {
+      "question": "Composition of Attapulgite include which of the following:",
+      "fixedOrder": true
+    },
+    "9": {
+      "question": "A native colloidal hydrated silicate use to prepare suspension is:"
+    },
+    "10": {
+      "question": "Tyndallization is done at 80°C for:",
+      "fixedOrder": true
+    },
+    "11": {
+      "question": "The concentration of chelating agent used for the stabilization of thiomersal in polio myelitis vaccine is :"
+    },
+    "12": {
+      "question": "The importance of pH value of injection is due to following:",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Which of the following as diluent undergo Maillard reaction :"
+    },
+    "14": {
+      "question": "Capsule number 3 has which of the following capacity in milligram:"
+    },
+    "15": {
+      "question": "Select the acrylate polymer from the following :"
+    },
+    "16": {
+      "question": "Which of the following process is not used for filling soft gelatin capsules ?"
+    },
+    "17": {
+      "question": "Irreversible instability of emulsion is known as :"
+    },
+    "18": {
+      "question": "Ophthalmic products should have pH in the range of :"
+    },
+    "19": {
+      "question": "Name the emulsifying agent used in vitamin K1 injection :"
+    },
+    "20": {
+      "question": "Inadequate spreading of coating solution before drying causes"
+    },
+    "21": {
+      "question": "Papain act as"
+    },
+    "22": {
+      "question": "Which among the following tests is used to identify Aloe ?"
+    },
+    "23": {
+      "question": "Dover’s powder contain"
+    },
+    "24": {
+      "question": "Which among the following drugs contain euginol as active ingredient ?"
+    },
+    "25": {
+      "question": "Which among the following drugs is used to treat congestive heart failure ?"
+    },
+    "26": {
+      "question": "Vinca belongs to the family"
+    },
+    "27": {
+      "question": "Narcotic effect of Nutmeg is due to"
+    },
+    "28": {
+      "question": "Ephedra is used as"
+    },
+    "29": {
+      "question": "Shark liver oil contains"
+    },
+    "30": {
+      "question": "Which among the following drugs is used to treat migraine ?"
+    },
+    "31": {
+      "question": "Which one is the correct composition of Ammoniated mercury ?"
+    },
+    "32": {
+      "question": "Assay of Boric acid I.p is carried out by"
+    },
+    "33": {
+      "question": "The only official solution of iodine that contains no alcohol",
+      "fixedOrder": true
+    },
+    "34": {
+      "question": "Which of the following statements are correct about Hydrogen peroxide\ni) Colourless gas at room temperature.\nii) Powerful oxidising and weak reducing agent.\niii) Its stability is increased by making it slightly acid and addition of small quantities of preservatives.",
+      "fixedOrder": true
+    },
+    "35": {
+      "question": "Chlorinated lime is popularly known as"
+    },
+    "36": {
+      "question": "Iodine is mostly obtained from",
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "All are expectorants and emetics except"
+    },
+    "38": {
+      "question": "Sodium hydroxide pellets should be kept in well closed bottles because it is",
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "Which statements are correct about ferrous sulphate B.P.\ni) Pale green in colour\nii) Effloresces in dry air\niii) Undergoes slow oxidation on exposure to moist air",
+      "fixedOrder": true
+    },
+    "40": {
+      "question": "Which of the following compound is slowly decomposed in light and turning black"
+    },
+    "41": {
+      "question": "The antitubercular activity of which one of the following drugs is stereospecific"
+    },
+    "42": {
+      "question": "Which one of the following antiseptics belongs to cationic surfactants"
+    },
+    "43": {
+      "question": "____________ is the only 8-aminoquinoline currently in use for the treatment of Malaria"
+    },
+    "44": {
+      "question": "Co-trimoxazole is a fixed dose combination of ______________"
+    },
+    "45": {
+      "question": "Which of the following statements are correct about tetracycline\ni) Amphoteric in nature.\nii) Forms stable chelate complexes with calcium, magnesium and Iron.\niii) Exhibits bacteriostatic effect via the inhibition of protein synthesis.",
+      "fixedOrder": true
+    },
+    "46": {
+      "question": "Which of the following statements are correct about Adrenaline\ni) Light sensitive and easily oxidised\nii) Orally active\niii) Potent vasoconstrictor and cardiac stimulant",
+      "fixedOrder": true
+    },
+    "47": {
+      "question": "Which one of the following drugs is a non-selective alpha-adrenergic receptor antagonist"
+    },
+    "48": {
+      "question": "____________ is an anti-cholinergic drug used in all types of Parkinson disease"
+    },
+    "49": {
+      "question": "Haloperidol belongs to which chemical class of antipsychotics."
+    },
+    "50": {
+      "question": "Which one of the following drugs is not an anticancer drug."
+    },
+    "51": {
+      "question": "Which drug belongs to angiotensin receptor blocker"
+    },
+    "52": {
+      "question": "Name of the drug that act by inhibiting the enzyme Na + K + ATPase"
+    },
+    "53": {
+      "question": "Which drug is used to counteract hypokalemia due to the use of loop diuretics"
+    },
+    "54": {
+      "question": "Antidote used to treat acute paracetamol poisoning"
+    },
+    "55": {
+      "question": "Febuxostat is a"
+    },
+    "56": {
+      "question": "Mention the name of an inhaled Corticosteroid (ICS)"
+    },
+    "57": {
+      "question": "Name one Non Nucleoside reverse transcriptase inhibitor used in antiretroviral therapy"
+    },
+    "58": {
+      "question": "Metronidazole is used in",
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "Which one is the example of Antimetabolite used in cancer chemotherapy Pharmacology"
+    },
+    "60": {
+      "question": "Aripiprazole is"
+    },
+    "61": {
+      "question": "'Schedule B ' to the Rules under Drugs & cosmetics Act deals with ......"
+    },
+    "62": {
+      "question": "The Ex-Officio member of Pharmacy Council of India is ......."
+    },
+    "63": {
+      "question": "When the drug is not labeled in the prescribed manner, then it is deemed to be",
+      "fixedOrder": true
+    },
+    "64": {
+      "question": "The form in which the Drugs Inspector give intimation to person from whom the drug sample is taken for the purpose of test or analysis is .............."
+    },
+    "65": {
+      "question": "The Schedule for the standards for cosmetics is:"
+    },
+    "66": {
+      "question": "Digitalis and its preparations belongs to"
+    },
+    "67": {
+      "question": "The Drugs & Magic Remedies Acts and Rules came in force in the year __________"
+    },
+    "68": {
+      "question": "The crude resin obtained from the Hemp plant is"
+    },
+    "69": {
+      "question": "List of ayurvedic poison is related to schedule ?"
+    },
+    "70": {
+      "question": "Pharmacy Council of India is reconstituted every ________"
+    },
+    "71": {
+      "question": "Which one of the following is not an ideal place for opening a new drug store"
+    },
+    "72": {
+      "question": "The minimum space required to open a new combined whole sale and retail drug store is as per drug and cosmetic act and rules"
+    },
+    "73": {
+      "question": "The level which is below the Buffer stock Level is called ___________"
+    },
+    "74": {
+      "question": "Bin card is maintained by __________",
+      "fixedOrder": true
+    },
+    "75": {
+      "question": "Which among the following items in ABC analysis requires loose control and high safety stocks ?",
+      "fixedOrder": true
+    },
+    "76": {
+      "question": "The full form of the financial institution, IDBI is",
+      "fixedOrder": true
+    },
+    "77": {
+      "question": "Which one the following is a short term finance ?"
+    },
+    "78": {
+      "question": "In the window display of advertising, the colours have attention value in the following order:"
+    },
+    "79": {
+      "question": "The tenders which are invited from all parts of the world is called:",
+      "fixedOrder": true
+    },
+    "80": {
+      "question": "The original licence or renewal licence to sell drug on whole sale/retail basis is valid up to a period of:",
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "One of the disadvantage of floor stock system is"
+    },
+    "82": {
+      "question": "This is not the property of membrane filter"
+    },
+    "83": {
+      "question": "In the formulation of parenteral, Cresol 0.3% is:"
+    },
+    "84": {
+      "question": "The light blockage method gives an automatic evaluation of :"
+    },
+    "85": {
+      "question": "Ratio of oil : water : gum for the pharmacy emulsion of cinnamon oil"
+    },
+    "86": {
+      "question": "Which of the following is not correct about hospital formulary ?"
+    },
+    "87": {
+      "question": "Member secretary responsible for preparing the agenda and minutes of PTC meeting in a hospital is:"
+    },
+    "88": {
+      "question": "Indexing and Abstracting services of literature are:"
+    },
+    "89": {
+      "question": "Sharp instruments are sterilized by"
+    },
+    "90": {
+      "question": "In Absorbent Cotton Wool (IP) \"Water soluble substances\" should not be :"
+    },
+    "91": {
+      "question": "Viral cause of Hepatitis may be"
+    },
+    "92": {
+      "question": "Imbalance between supply and demand of oxygen to myocardium results in"
+    },
+    "93": {
+      "question": "Manifestation of Hypothyroidism"
+    },
+    "94": {
+      "question": "The following is not a renal function test ?"
+    },
+    "95": {
+      "question": "Drugs inhibit the metabolism of Tricyclic antidepressants"
+    },
+    "96": {
+      "question": "NSAIDs interact with"
+    },
+    "97": {
+      "question": "Iatrogenic disease occurs by Phenothiazines:"
+    },
+    "98": {
+      "question": "18-55 days of gestation is"
+    },
+    "99": {
+      "question": "Treatment for acute poisoning of mercury"
+    },
+    "100": {
+      "question": "If two or more dosage forms of the same drug contain the same labelled quantities of the drug, these are called"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharmaceutics-1",
+    "2": "pharmaceutics-1",
+    "3": "pharmaceutics-1",
+    "4": "pharmaceutics-1",
+    "5": "pharmaceutics-1",
+    "6": "pharmaceutics-1",
+    "7": "pharmaceutics-1",
+    "8": "pharmaceutics-1",
+    "9": "pharmaceutics-2",
+    "10": "pharmaceutics-1",
+    "11": "pharmaceutics-2",
+    "12": "pharmaceutics-2",
+    "13": "pharmaceutics-1",
+    "14": "pharmaceutics-1",
+    "15": "pharmaceutics-1",
+    "16": "pharmaceutics-1",
+    "17": "pharmaceutics-2",
+    "18": "pharmaceutics-2",
+    "19": "pharmaceutics-2",
+    "20": "pharmaceutics-1",
+    "21": "pharmacognosy",
+    "22": "pharmacognosy",
+    "23": "pharmacognosy",
+    "24": "pharmacognosy",
+    "25": "pharmacognosy",
+    "26": "pharmacognosy",
+    "27": "pharmacognosy",
+    "28": "pharmacognosy",
+    "29": "pharmacognosy",
+    "30": "pharmacognosy",
+    "31": "pharm-chemistry-1",
+    "32": "pharm-chemistry-1",
+    "33": "pharm-chemistry-1",
+    "34": "pharm-chemistry-1",
+    "35": "pharm-chemistry-1",
+    "36": "pharm-chemistry-1",
+    "37": "pharm-chemistry-1",
+    "38": "pharm-chemistry-1",
+    "39": "pharm-chemistry-1",
+    "40": "pharm-chemistry-1",
+    "41": "pharm-chemistry-2",
+    "42": "pharm-chemistry-2",
+    "43": "pharm-chemistry-2",
+    "44": "pharm-chemistry-2",
+    "45": "pharm-chemistry-2",
+    "46": "pharm-chemistry-2",
+    "47": "pharm-chemistry-2",
+    "48": "pharm-chemistry-2",
+    "49": "pharm-chemistry-2",
+    "50": "pharm-chemistry-2",
+    "51": "pharmacology",
+    "52": "pharmacology",
+    "53": "pharmacology",
+    "54": "pharmacology",
+    "55": "pharmacology",
+    "56": "pharmacology",
+    "57": "pharmacology",
+    "58": "pharmacology",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "jurisprudence",
+    "62": "jurisprudence",
+    "63": "jurisprudence",
+    "64": "jurisprudence",
+    "65": "jurisprudence",
+    "66": "jurisprudence",
+    "67": "jurisprudence",
+    "68": "jurisprudence",
+    "69": "jurisprudence",
+    "70": "jurisprudence",
+    "71": "store-management",
+    "72": "store-management",
+    "73": "store-management",
+    "74": "store-management",
+    "75": "store-management",
+    "76": "store-management",
+    "77": "store-management",
+    "78": "store-management",
+    "79": "store-management",
+    "80": "jurisprudence",
+    "81": "hospital-pharmacy",
+    "82": "pharmaceutics-2",
+    "83": "pharmaceutics-2",
+    "84": "pharmaceutics-2",
+    "85": "pharmaceutics-2",
+    "86": "hospital-pharmacy",
+    "87": "hospital-pharmacy",
+    "88": "hospital-pharmacy",
+    "89": "hospital-pharmacy",
+    "90": "hospital-pharmacy",
+    "91": "clinical-pharmacy",
+    "92": "clinical-pharmacy",
+    "93": "clinical-pharmacy",
+    "94": "clinical-pharmacy",
+    "95": "clinical-pharmacy",
+    "96": "clinical-pharmacy",
+    "97": "clinical-pharmacy",
+    "98": "clinical-pharmacy",
+    "99": "clinical-pharmacy",
+    "100": "clinical-pharmacy"
+  }
+}

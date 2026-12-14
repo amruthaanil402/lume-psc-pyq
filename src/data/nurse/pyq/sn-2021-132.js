@@ -1545,7 +1545,7 @@ export default [
     "id": "sn-2021-132-q062",
     "topic": "child-health",
     "lang": "en",
-    "question": "An informed consent given by a child below",
+    "question": "An informed consent given by a child below ______ years of age is considered invalid legally.",
     "options": [
       "7",
       "12",
@@ -1571,7 +1571,7 @@ export default [
     "id": "sn-2021-132-q063",
     "topic": "child-health",
     "lang": "en",
-    "question": "The age group who are most at risk for stressful experience as a result of illness and hospitalization is",
+    "question": "The age group who are most at risk for stressful experience as a result of illness and hospitalization is _______",
     "options": [
       "Toddler",
       "Preschooler",
@@ -1597,7 +1597,7 @@ export default [
     "id": "sn-2021-132-q064",
     "topic": "child-health",
     "lang": "en",
-    "question": "Giving other foods and liquids in addition to breast milk or nonhuman milk to an infant is",
+    "question": "Giving other foods and liquids in addition to breast milk or nonhuman milk to an infant is _______",
     "options": [
       "Partial breast feeding",
       "Artificial feeding",
@@ -1649,7 +1649,7 @@ export default [
     "id": "sn-2021-132-q066",
     "topic": "child-health",
     "lang": "en",
-    "question": "The age at which children can localize pain is",
+    "question": "The age at which children can localize pain is _______",
     "options": [
       "At birth",
       "≥ 1 year",
@@ -1701,7 +1701,7 @@ export default [
     "id": "sn-2021-132-q068",
     "topic": "child-health",
     "lang": "en",
-    "question": "The most common cause of cardiac arrest in infants and young children is",
+    "question": "The most common cause of cardiac arrest in infants and young children is ______",
     "options": [
       "Anaphylaxis",
       "Cardiac arrhythmia",
@@ -1727,7 +1727,7 @@ export default [
     "id": "sn-2021-132-q069",
     "topic": "child-health",
     "lang": "en",
-    "question": "The most severe complication after fracture reduction in children is",
+    "question": "The most severe complication after fracture reduction in children is ______",
     "options": [
       "Osteomyelitis",
       "Compartment syndrome",
@@ -1753,7 +1753,7 @@ export default [
     "id": "sn-2021-132-q070",
     "topic": "child-health",
     "lang": "en",
-    "question": "A child who is on immunosuppressive therapy can take live vaccines after",
+    "question": "A child who is on immunosuppressive therapy can take live vaccines after ______ time of stopping of immunosuppressant drugs",
     "options": [
       "1 week",
       "4 weeks",
@@ -2516,7 +2516,7 @@ export default [
       "Range",
       "Median",
       "Standard deviation",
-      "Quartile deviation"
+      "Quartile deviation ____________"
     ],
     "answer": 1,
     "source": {

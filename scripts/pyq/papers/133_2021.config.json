@@ -1,0 +1,440 @@
+{
+  "title": "Pharmacist cum Dresser Gr III (Traco Cable Company) & Pharmacist Gr II (Insurance Medical Services), 22 Dec 2021 (Question Code 133/2021)",
+  "idPrefix": "ph-2021-133",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "provisional",
+    "category": "",
+    "date": "2021-12-22",
+    "paperCode": "133/2021",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-12/qp_0.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-12/pkey.pdf"
+  },
+  "exclude": {
+    "3": "disputable key: size 000 is the largest capsule for human use; the veterinary sizes are 10, 11 and 12",
+    "16": "the question calls Kala-azar schistosomiasis (Kala-azar is visceral leishmaniasis)",
+    "35": "disputable key: Terminalia arjuna is a cardiotonic; 'diuretic in cirrhosis' is not its use in the syllabus",
+    "62": "dated: asks for the latest amendment of the Drugs and Cosmetics Act and Rules",
+    "72": "disputable key: checking the accuracy of recorded transactions is auditing; the key says accountancy",
+    "89": "the statements and options do not match the EXCEPT wording, so the key cannot be checked",
+    "100": "the key gives the correct statements, although the question asks for the incorrect one"
+  },
+  "fixes": {
+    "1": {
+      "question": "Which of the following statements is not true for dry heat method of sterilisation?"
+    },
+    "2": {
+      "question": "Enteric coating is given to tablets in order to"
+    },
+    "3": {
+      "question": "If a capsule is numbered as 000 which means"
+    },
+    "4": {
+      "question": "Which one of the following is a correct statement regarding soft gelatin capsule?"
+    },
+    "5": {
+      "question": "For the evaluation of tablet, a test used to measure the amount of time required for the drug substance in tablet to go into solution under specified condition is known as"
+    },
+    "6": {
+      "question": "Unequal distribution of colour on a tablet with light and dark areas standing out in a uniform surface is known as"
+    },
+    "7": {
+      "question": "Mechanism of killing microorganisms by gaseous sterilisation is"
+    },
+    "8": {
+      "question": "Role of Glycerin or sorbitol in the manufacturing of capsule shell as"
+    },
+    "9": {
+      "question": "Sterilisation by heating with a bactericide"
+    },
+    "10": {
+      "question": "During the formulation of tablet the purpose of adding magnesium stearate as"
+    },
+    "11": {
+      "question": "Lugol's solution is"
+    },
+    "12": {
+      "question": "Which one of the following is a common ingredient in ear drops as dewaxing agent?"
+    },
+    "13": {
+      "question": "Penicillamine is an antidote used in the poisoning of"
+    },
+    "14": {
+      "question": "An oxidative antimicrobial agent is"
+    },
+    "15": {
+      "question": "Which of the following is an incorrect statement regarding ammonium chloride?"
+    },
+    "16": {
+      "question": "Which one of the following is used for the treatment of schistosomiasis (Kala-azar) and administered intravenously?"
+    },
+    "17": {
+      "question": "A sulphur compound which is a common ingredient in shampoos and lotions for the treatment of dandruff and seborrhoeic dermatitis"
+    },
+    "18": {
+      "question": "Green vitriol is"
+    },
+    "19": {
+      "question": "Prolonged use of silver preparation may lead to a condition known as"
+    },
+    "20": {
+      "question": "An organic mercury compound which is commonly used as antiseptic/antifungal agent is"
+    },
+    "21": {
+      "question": "Viscosity builders used in Ophthalmic formulation"
+    },
+    "22": {
+      "question": "Thickening of a shampoo may be carried by addition of"
+    },
+    "23": {
+      "question": "Eye Ointment base should melt at",
+      "fixedOrder": true
+    },
+    "24": {
+      "question": "For preparation of emulsions using fixed oil the ratio of oil: water : Gum"
+    },
+    "25": {
+      "question": "Suspensions are biphasic liquid dosage form of medicament in which the finely divided solid particles ranging from"
+    },
+    "26": {
+      "question": "Example for semi-synthetic thickening agents in suspension"
+    },
+    "27": {
+      "question": "Which among the ingredients is used for the preparation of concentrated Haemodialysis fluid B.P.C.?"
+    },
+    "28": {
+      "question": "Examples of liquid Anti perspirants"
+    },
+    "29": {
+      "question": "Hair remover is otherwise called",
+      "fixedOrder": true
+    },
+    "30": {
+      "question": "Rubber closures are washed with hot solution of"
+    },
+    "31": {
+      "question": "Vasaka contains _________ % w/w of vasicine calculated on the dried basis"
+    },
+    "32": {
+      "question": "Tulsi comes under category"
+    },
+    "33": {
+      "question": "Peppermint oil is obtained by"
+    },
+    "34": {
+      "question": "Powdered ergot when treated with ________ solution develops strong odour of trimethylamine"
+    },
+    "35": {
+      "question": "Terminalia Arjuna is used as"
+    },
+    "36": {
+      "question": "Active constituent of Rhubarb"
+    },
+    "37": {
+      "question": "Anti-sweetening agent in Gymnema sylvestre"
+    },
+    "38": {
+      "question": "Ergotoxine test gives __________ colour"
+    },
+    "39": {
+      "question": "Triphala and chyavanprash contain"
+    },
+    "40": {
+      "question": "Main triglycerides in castor oil"
+    },
+    "41": {
+      "question": "The antiseptic which is an acridine derivative"
+    },
+    "42": {
+      "question": "Co-trimoxazole contains sulphamethoxazole and trimethoprim in the ratio"
+    },
+    "43": {
+      "question": "The heterocyclic system present in isoniazid"
+    },
+    "44": {
+      "question": "The Penicillin which has an isoxazole ring in its structure"
+    },
+    "45": {
+      "question": "Which among the following is a butyrophenone derivative?"
+    },
+    "46": {
+      "question": "A tricyclic antidepressant which belongs to the category of dibenzocycloheptenes"
+    },
+    "47": {
+      "question": "Which of the following drug is a non-catecholamine?",
+      "fixedOrder": true
+    },
+    "48": {
+      "question": "A synthetic anticholinergic drug which is an ester carrying xanthene heterocycle"
+    },
+    "49": {
+      "question": "4-Chloro – N – furfuryl – 5-sulphamoyl anthranilic acid is"
+    },
+    "50": {
+      "question": "An antineoplastic agent which is a pyrimidine analogue is"
+    },
+    "51": {
+      "question": "The ratio of Carbidopa–Levodopa combination used in the treatment of parkinsonism is"
+    },
+    "52": {
+      "question": "Respiratory depression due to morphine overdose can be reversed by"
+    },
+    "53": {
+      "question": "Myasthenia gravis, a chronic neuromuscular disease is diagnosed by intravenous injection of"
+    },
+    "54": {
+      "question": "A prostaglandin derivative used in the treatment of glaucoma is"
+    },
+    "55": {
+      "question": "Which of the following drug is a Serotonin-2 (5-HT2) antagonist?"
+    },
+    "56": {
+      "question": "An antihypertensive drug which is not an arteriolar vasodilator"
+    },
+    "57": {
+      "question": "Which of the following is an antiretroviral drug?"
+    },
+    "58": {
+      "question": "An oral hypoglycemic agent, which comes under the category of second-generation sulphonyl urea is"
+    },
+    "59": {
+      "question": "The antibiotic which binds to 30S subunit of the bacterial ribosome and inhibit protein synthesis"
+    },
+    "60": {
+      "question": "A selective Beta-1 antagonist"
+    },
+    "61": {
+      "question": "Which schedule specifies the retailer to keep a copy of the prescription for two years while selling certain class of drugs?"
+    },
+    "62": {
+      "question": "The latest amendment of Drugs and Cosmetics Act 1940, and Rules 1945 is upto"
+    },
+    "63": {
+      "question": "Good laboratory practices and requirements of premises and equipment is specified in"
+    },
+    "64": {
+      "question": "As per the Drugs and Magic Remedies Act-1954, which of the diseases, disorder or condition cannot be claimed to be cured?",
+      "fixedOrder": true
+    },
+    "65": {
+      "question": "The register of pharmacists also known as the Central Register as per the Pharmacy Act-1948 contains",
+      "fixedOrder": true
+    },
+    "66": {
+      "question": "Manufacturer of cosmetics to conform to the latest Bureau of Indian Standards requirements is specified in"
+    },
+    "67": {
+      "question": "Narcotic Drugs and Psychotropic Substances Act was enacted in the year"
+    },
+    "68": {
+      "question": "The number of registered pharmacists nominated by respective state government in a state council is"
+    },
+    "69": {
+      "question": "Whoever contravenes any of the provisions of the Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954 is punishable up to the maximum imprisonment of"
+    },
+    "70": {
+      "question": "Good manufacturing practices for Ayurvedic, Siddha and Unani medicines is specified in"
+    },
+    "71": {
+      "question": "One among the below is not an objective of sales promotion"
+    },
+    "72": {
+      "question": "The science to examine and check the accuracy of the recorded transactions is called"
+    },
+    "73": {
+      "question": "Reference check of the personnel is the process under"
+    },
+    "74": {
+      "question": "A Co-operative society is required to be registered under the Co-operative Societies Act."
+    },
+    "75": {
+      "question": "An industry manufacturing a chemical by a standardized chemical reaction is called"
+    },
+    "76": {
+      "question": "If a customer is allowed to draw cheques even if there is no balance in his account is called"
+    },
+    "77": {
+      "question": "Which type of cash book is needed to receive or allow cash discount in a business transactions?"
+    },
+    "78": {
+      "question": "The sum of money or goods withdrawn by the proprietor from business for his personal use is called"
+    },
+    "79": {
+      "question": "The loan sanctioned against the pledge of the property of the company is called"
+    },
+    "80": {
+      "question": "ABC analysis is used to"
+    },
+    "81": {
+      "question": "Ryles tube is used for"
+    },
+    "82": {
+      "question": "Method for monitoring particulate matter in parenteral products"
+    },
+    "83": {
+      "question": "Pore size of membrane filter used in test for sterility"
+    },
+    "84": {
+      "question": "The guidelines for inclusion or non-inclusion of drugs in the hospital formulary are framed by"
+    },
+    "85": {
+      "question": "Computer based system of the U.S., National Library of Medicine (NLM) that allows rapid access to store biomedical information"
+    },
+    "86": {
+      "question": "New England Journal of Medicine is which type of drug information resource?"
+    },
+    "87": {
+      "question": "Thermo labile powders are sterilized by"
+    },
+    "88": {
+      "question": "Following statements of unit dose system are correct\n(i) Patient receives improved service round the clock and charged for only administered doses\n(ii) Allowing nurses more time for direct patient care\n(iii) Medication errors are decreased\n(iv) Eliminates wastage of drugs and pilferage",
+      "fixedOrder": true
+    },
+    "89": {
+      "question": "All of the following statements about parenteral products are true EXCEPT\n(i) The drug product is easier to remove from vials than ampule.\n(ii) Ampules are intended for multiple use\n(iii) Large volume parenterals are infusion solutions.",
+      "fixedOrder": true
+    },
+    "90": {
+      "question": "In A, B, C analysis of inventory control, \"A class\" items are about ____ of the total items in number and nearly ____ of the annual consumption value of the items"
+    },
+    "91": {
+      "question": "Teratogenic drugs, EXCEPT"
+    },
+    "92": {
+      "question": "The international drug monitoring centre is at"
+    },
+    "93": {
+      "question": "Which of the following organisms can cause peptic ulcer disease?"
+    },
+    "94": {
+      "question": "The term coronary artery disease is used to designate all of the following conditions, EXCEPT"
+    },
+    "95": {
+      "question": "Normal safety range of potassium in adult blood is"
+    },
+    "96": {
+      "question": "Burton's line is a clinical sign found in patients with chronic poisoning of"
+    },
+    "97": {
+      "question": "Metabolic acidosis can be corrected by"
+    },
+    "98": {
+      "question": "Warfarin-Metronidazole drug interaction is due to"
+    },
+    "99": {
+      "question": "Bioavailability may be determined by using\n(i) Plasma drug concentration versus time profile\n(ii) Urinary drug excretion studies\n(iii) Measurement of an acute pharmacological effect\n(iv) Clinical studies or in-vitro studies",
+      "fixedOrder": true
+    },
+    "100": {
+      "question": "Following statements concerning drug addition are correct EXCEPT\n(i) An overpowering desire or compulsion to continue taking the drug and to obtain it by any means\n(ii) A tendency to decrease the dose\n(iii) Psychic/physical dependence on the effect of the drugs",
+      "fixedOrder": true
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharmaceutics-1",
+    "2": "pharmaceutics-1",
+    "3": "pharmaceutics-1",
+    "4": "pharmaceutics-1",
+    "5": "pharmaceutics-1",
+    "6": "pharmaceutics-1",
+    "7": "pharmaceutics-1",
+    "8": "pharmaceutics-1",
+    "9": "pharmaceutics-1",
+    "10": "pharmaceutics-1",
+    "11": "pharm-chemistry-1",
+    "12": "pharm-chemistry-1",
+    "13": "pharm-chemistry-1",
+    "14": "pharm-chemistry-1",
+    "15": "pharm-chemistry-1",
+    "16": "pharm-chemistry-1",
+    "17": "pharm-chemistry-1",
+    "18": "pharm-chemistry-1",
+    "19": "pharm-chemistry-1",
+    "20": "pharm-chemistry-1",
+    "21": "pharmaceutics-2",
+    "22": "pharmaceutics-2",
+    "23": "pharmaceutics-2",
+    "24": "pharmaceutics-2",
+    "25": "pharmaceutics-2",
+    "26": "pharmaceutics-2",
+    "27": "pharmaceutics-2",
+    "28": "pharmaceutics-2",
+    "29": "pharmaceutics-2",
+    "30": "pharmaceutics-2",
+    "31": "pharmacognosy",
+    "32": "pharmacognosy",
+    "33": "pharmacognosy",
+    "34": "pharmacognosy",
+    "35": "pharmacognosy",
+    "36": "pharmacognosy",
+    "37": "pharmacognosy",
+    "38": "pharmacognosy",
+    "39": "pharmacognosy",
+    "40": "pharmacognosy",
+    "41": "pharm-chemistry-2",
+    "42": "pharm-chemistry-2",
+    "43": "pharm-chemistry-2",
+    "44": "pharm-chemistry-2",
+    "45": "pharm-chemistry-2",
+    "46": "pharm-chemistry-2",
+    "47": "pharm-chemistry-2",
+    "48": "pharm-chemistry-2",
+    "49": "pharm-chemistry-2",
+    "50": "pharm-chemistry-2",
+    "51": "pharmacology",
+    "52": "pharmacology",
+    "53": "pharmacology",
+    "54": "pharmacology",
+    "55": "pharmacology",
+    "56": "pharmacology",
+    "57": "pharmacology",
+    "58": "pharmacology",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "jurisprudence",
+    "62": "jurisprudence",
+    "63": "jurisprudence",
+    "64": "jurisprudence",
+    "65": "jurisprudence",
+    "66": "jurisprudence",
+    "67": "jurisprudence",
+    "68": "jurisprudence",
+    "69": "jurisprudence",
+    "70": "jurisprudence",
+    "71": "store-management",
+    "72": "store-management",
+    "73": "store-management",
+    "74": "store-management",
+    "75": "store-management",
+    "76": "store-management",
+    "77": "store-management",
+    "78": "store-management",
+    "79": "store-management",
+    "80": "store-management",
+    "81": "hospital-pharmacy",
+    "82": "hospital-pharmacy",
+    "83": "hospital-pharmacy",
+    "84": "hospital-pharmacy",
+    "85": "hospital-pharmacy",
+    "86": "hospital-pharmacy",
+    "87": "hospital-pharmacy",
+    "88": "hospital-pharmacy",
+    "89": "hospital-pharmacy",
+    "90": "store-management",
+    "91": "clinical-pharmacy",
+    "92": "clinical-pharmacy",
+    "93": "clinical-pharmacy",
+    "94": "clinical-pharmacy",
+    "95": "clinical-pharmacy",
+    "96": "clinical-pharmacy",
+    "97": "clinical-pharmacy",
+    "98": "clinical-pharmacy",
+    "99": "clinical-pharmacy",
+    "100": "clinical-pharmacy"
+  }
+}

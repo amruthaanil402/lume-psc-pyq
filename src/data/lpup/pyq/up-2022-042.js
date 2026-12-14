@@ -1797,7 +1797,7 @@ export default [
     "id": "up-2022-042-q085",
     "topic": "english",
     "lang": "en",
-    "question": "This has been a wonderful event, and I stand before you to speak",
+    "question": "This has been a wonderful event, and I stand before you to speak _____ all of us tonight.",
     "options": [
       "besides",
       "for",
@@ -1822,7 +1822,7 @@ export default [
     "id": "up-2022-042-q086",
     "topic": "english",
     "lang": "en",
-    "question": "He is",
+    "question": "He is _____ best actor I know.",
     "options": [
       "a",
       "an",
@@ -1898,7 +1898,7 @@ export default [
     "id": "up-2022-042-q089",
     "topic": "english",
     "lang": "en",
-    "question": "There used to be a time when I",
+    "question": "There used to be a time when I _____ run three miles at a stretch.",
     "options": [
       "can",
       "will",

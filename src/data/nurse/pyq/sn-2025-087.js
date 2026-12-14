@@ -2096,7 +2096,7 @@ export default [
     "id": "sn-2025-087-q082",
     "topic": "education-research",
     "lang": "en",
-    "question": "",
+    "question": "________ is a teaching method that encourages critical thinking of learners, analyse the situation and apply principles to reach a valid conclusion.",
     "options": [
       "Micro teaching",
       "Programmed instruction",
@@ -2122,7 +2122,7 @@ export default [
     "id": "sn-2025-087-q083",
     "topic": "education-research",
     "lang": "en",
-    "question": "One speaker addresses large audience is",
+    "question": "One speaker addresses large audience is ______ method of teaching.",
     "options": [
       "Lecture",
       "Symposium",
@@ -2252,7 +2252,7 @@ export default [
     "id": "sn-2025-087-q088",
     "topic": "education-research",
     "lang": "en",
-    "question": "",
+    "question": "______ is a tool that assigns a numeric score on a continuum with respect to the attribute being measured.",
     "options": [
       "Structured questionnaire",
       "Scale",
@@ -2272,6 +2272,60 @@ export default [
       "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/87-25%20%28Set-A%29.pdf",
       "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf",
       "qNo": 88
+    }
+  },
+  {
+    "id": "sn-2025-087-q089",
+    "topic": "education-research",
+    "lang": "en",
+    "question": "The level of significance represented as P is the probability of making",
+    "options": [
+      "Type I error",
+      "Type II error",
+      "Both (A) and (B)",
+      "None of the above"
+    ],
+    "answer": 0,
+    "fixedOrder": true,
+    "source": {
+      "type": "pyq",
+      "exam": "Staff Nurse",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "202/2024, 332/2024, 469/2024, 523/2024",
+      "date": "2025-07-18",
+      "paperCode": "087/2025",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/87-25%20%28Set-A%29.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf",
+      "qNo": 89
+    }
+  },
+  {
+    "id": "sn-2025-087-q090",
+    "topic": "education-research",
+    "lang": "en",
+    "question": "Blood Pressure value is _______ type of data.",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Both (A) and (B)",
+      "Continuous"
+    ],
+    "answer": 3,
+    "fixedOrder": true,
+    "source": {
+      "type": "pyq",
+      "exam": "Staff Nurse",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "202/2024, 332/2024, 469/2024, 523/2024",
+      "date": "2025-07-18",
+      "paperCode": "087/2025",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-07/87-25%20%28Set-A%29.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf",
+      "qNo": 90
     }
   },
   {

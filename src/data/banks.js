@@ -56,6 +56,8 @@ import * as nurseTopics from "./nurse/topics";
 import { papers as nursePapers } from "./nurse/questions";
 import * as jhiTopics from "./jhi/topics";
 import { papers as jhiPapers } from "./jhi/questions";
+import * as pharmacistTopics from "./pharmacist/topics";
+import { papers as pharmacistPapers } from "./pharmacist/questions";
 
 export const banks = {
   ldc: {
@@ -309,5 +311,14 @@ export const banks = {
     topicGroups: jhiTopics.topicGroups,
     topics: jhiTopics.topics,
     papers: jhiPapers,
+  },
+  pharmacist: {
+    id: "pharmacist",
+    name: "Pharmacist",
+    short: "Pharmacist",
+    syllabusRef: pharmacistTopics.SYLLABUS_REF,
+    topicGroups: pharmacistTopics.topicGroups,
+    topics: pharmacistTopics.topics,
+    papers: pharmacistPapers,
   },
 };

@@ -1940,7 +1940,7 @@ export default [
     "id": "lp-2022-045-q087",
     "topic": "english",
     "lang": "en",
-    "question": "Fill in the blank with suitable article, if required. Choose from the alternatives given : I hope to reach home in",
+    "question": "Fill in the blank with suitable article, if required. Choose from the alternatives given : I hope to reach home in _____ hour.",
     "options": [
       "a",
       "an",

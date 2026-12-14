@@ -12,9 +12,13 @@ const AR = /[\u0600-\u06FF]/; // Arabic (HSA Arabic)
 // Devanagari text is Hindi unless the config sets devanagariLang (HSA Sanskrit: "sa").
 // config "replace": [["⟨†⟩", "പ്ല"], …] = glyphs convert.mjs could not map, fixed for the whole paper
 const replaceAll = (s) => (cfg.replace ?? []).reduce((t, [from, to]) => t.split(from).join(to), s);
+// A run of em dashes is either the rule above "SPACE FOR ROUGH WORK" / a page footer (drop it and the rest) or a
+// fill-in blank inside the question ("————— are called guide keys."), which becomes "_____".
+const dashRule = (s) =>
+  s.replace(/—{3,}([\s\S]*)$/, (m, rest) =>
+    !rest.trim() || /ROUGH WORK/i.test(rest) || /^\s*[A\d\s\-–\/M]{0,24}$/.test(rest) ? "" : "_____" + dashRule(rest));
 const tidy = (s) =>
-  replaceAll(s)
-    .replace(/———+.*$/s, "")
+  dashRule(replaceAll(s))
     .replace(/\s*-\s*o\s*0\s*o\s*-.*$/s, "")
     .replace(/\s*SPACE FOR ROUGH WORK.*$/is, "")
     .replace(/\s*\d*\s*A?\s*\d{2,3}\/20\d\d\s*-\s*M\s*[AM]?\s*$/, "") // "036/2023-M A", "38/2023-M M"
@@ -87,7 +91,7 @@ for (const q of qs) {
 }
 
 const header = `// ${cfg.title}
-// Generated from the official Kerala PSC question paper (booklet ${cfg.source.booklet}) and answer key.
+// Generated from the official Kerala PSC ${cfg.source.booklet ? `question paper (booklet ${cfg.source.booklet}) and answer key.` : "online-test answer key, which carries the question text."}
 // Paper: ${cfg.source.paperUrl}
 // Key (${cfg.source.keyType}): ${cfg.source.keyUrl}
 // Left out: ${Object.entries(cfg.exclude).map(([n, why]) => `Q${n} (${why})`).join(", ")}

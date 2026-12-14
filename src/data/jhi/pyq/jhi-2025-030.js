@@ -1769,6 +1769,33 @@ export default [
     }
   },
   {
+    "id": "jhi-2025-030-q074",
+    "topic": "management-law",
+    "lang": "en",
+    "question": "What comes under secondary and tertiary in the pyramid of health services ?",
+    "options": [
+      "University hospitals",
+      "Community dispensaries",
+      "Regional health services",
+      "(A) and (C) only"
+    ],
+    "answer": 3,
+    "fixedOrder": true,
+    "source": {
+      "type": "pyq",
+      "exam": "Junior Health Inspector",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "089/2024, 174/2024, 175/2024, 611/2024, 694/2024, 695/2024, 696/2024, 697/2024",
+      "date": "2025-04-25",
+      "paperCode": "030/2025",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-04/30-25%20%28Set-A%29.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/junior_health_inspector_final_key-1.pdf",
+      "qNo": 74
+    }
+  },
+  {
     "id": "jhi-2025-030-q075",
     "topic": "management-law",
     "lang": "en",

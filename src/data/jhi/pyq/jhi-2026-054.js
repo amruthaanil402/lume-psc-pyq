@@ -1,5 +1,5 @@
 // Junior Health Inspector Grade II (Health Services), Cat. 166/2025, 167/2025, 855/2025, online test, 7 Apr 2026 (Question Code 054/2026/OL)
-// Generated from the official Kerala PSC question paper (booklet ) and answer key.
+// Generated from the official Kerala PSC online-test answer key, which carries the question text.
 // Paper: https://www.keralapsc.gov.in/sites/default/files/2026-04/54-2026.pdf
 // Key (final): https://www.keralapsc.gov.in/sites/default/files/2026-04/54-2026.pdf
 // Left out: Q41 (disputable key: no listed method is almost 100% effective; the key says oral pills), Q79 (disputable key: in Kerala municipalities the Secretary is usually named as the registrar of births and deaths), Q85 (disputable wording: the risk figure for a child of schizophrenic parents is a percentage, not a multiple), Q89 (disputable key: 'split personality' is dissociative identity disorder, not schizophrenia)

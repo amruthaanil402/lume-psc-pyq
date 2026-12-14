@@ -1651,7 +1651,7 @@ export default [
     "id": "p12-2022-084-q071",
     "topic": "english",
     "lang": "en",
-    "question": "Gold, as well as iron,\n(Use the correct form of the verb given in brackets, to fill the blank, from the options below)",
+    "question": "Gold, as well as iron, _____ (be) found in Mexico.\n(Use the correct form of the verb given in brackets, to fill the blank, from the options below)",
     "options": [
       "are",
       "is",
@@ -1677,7 +1677,7 @@ export default [
     "id": "p12-2022-084-q072",
     "topic": "english",
     "lang": "en",
-    "question": "Each of the players\n(Use the correct form of the verb in the bracket to fill up the blank, choose from the options below)",
+    "question": "Each of the players _____ (have) the same chances to win.\n(Use the correct form of the verb in the bracket to fill up the blank, choose from the options below)",
     "options": [
       "has",
       "had",
@@ -1703,7 +1703,7 @@ export default [
     "id": "p12-2022-084-q073",
     "topic": "english",
     "lang": "en",
-    "question": "Too much moisture in the air\n(Choose the best option to fill up the blanks)",
+    "question": "Too much moisture in the air _____ metal things to rust.\n(Choose the best option to fill up the blanks)",
     "options": [
       "causes",
       "cause",
@@ -1729,7 +1729,7 @@ export default [
     "id": "p12-2022-084-q074",
     "topic": "english",
     "lang": "en",
-    "question": "The bus stop is near",
+    "question": "The bus stop is near _____ (we) house. Choose the correct possessive pronoun to fill up the blank",
     "options": [
       "his",
       "my",
@@ -1755,7 +1755,7 @@ export default [
     "id": "p12-2022-084-q075",
     "topic": "english",
     "lang": "en",
-    "question": "Fill up with the correct reflexive pronoun. ‘We don’t need any help. We’ll do it",
+    "question": "Fill up with the correct reflexive pronoun. ‘We don’t need any help. We’ll do it _____’.",
     "options": [
       "himself",
       "themselves",
@@ -1781,7 +1781,7 @@ export default [
     "id": "p12-2022-084-q076",
     "topic": "english",
     "lang": "en",
-    "question": "You’re Spanish,",
+    "question": "You’re Spanish, _____ _____ ? Fill up the blanks with the correct question tag",
     "options": [
       "isn’t it?",
       "are you?",
@@ -1807,7 +1807,7 @@ export default [
     "id": "p12-2022-084-q077",
     "topic": "english",
     "lang": "en",
-    "question": "Let’s have a coffee,",
+    "question": "Let’s have a coffee, _____ _____ ? Fill up the blanks with the correct question tag",
     "options": [
       "shall we?",
       "should we?",
@@ -1833,7 +1833,7 @@ export default [
     "id": "p12-2022-084-q078",
     "topic": "english",
     "lang": "en",
-    "question": "Use the correct preposition to fill up the blank. ‘We will meet",
+    "question": "Use the correct preposition to fill up the blank. ‘We will meet _____ the airport’.",
     "options": [
       "at",
       "in",
@@ -1990,7 +1990,7 @@ export default [
     "id": "p12-2022-084-q088",
     "topic": "english",
     "lang": "en",
-    "question": "The",
+    "question": "The _____ of his mother was unbearable. Choose the correct word to bring out the correct meaning of the sentence.",
     "options": [
       "loss",
       "lose",
@@ -2042,7 +2042,7 @@ export default [
     "id": "p12-2022-084-q090",
     "topic": "english",
     "lang": "en",
-    "question": "She was a",
+    "question": "She was a _____ writer of novels and short stories. Choose the most suitable word to make the above statement meaningful.",
     "options": [
       "prolitic",
       "prolific",

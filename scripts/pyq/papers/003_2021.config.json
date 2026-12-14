@@ -1,0 +1,442 @@
+{
+  "title": "Pharmacist Grade II (SR for SC/ST), Health Services, 4 Jan 2021 (Question Code 003/2021)",
+  "idPrefix": "ph-2021-003",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "date": "2021-01-04",
+    "paperCode": "003/2021",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/question.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/003_2021.pdf"
+  },
+  "exclude": {
+    "22": "disputable key: the purgative principle of aloe is barbaloin (aloin); aloesin is a non-purgative chromone",
+    "28": "disputable key: azadirachtin is best known as an insect antifeedant; the key says insect repellent",
+    "66": "disputable key: under section 26A of the Pharmacy Act, Pharmacy Inspectors are appointed by the State Government"
+  },
+  "fixes": {
+    "1": {
+      "question": "In which theory is the acid an electron pair acceptor and the base an electron pair donor ?"
+    },
+    "2": {
+      "question": "Muriatic acid is the synonym of"
+    },
+    "3": {
+      "question": "2% W/V iodine and 2.5% W/V Potassium Iodide"
+    },
+    "4": {
+      "question": "Astringent compound exhibit the following properties except :"
+    },
+    "5": {
+      "question": "Flower of sulphur is the synonym of"
+    },
+    "6": {
+      "question": "Chlorine reacts with Calcium Hydroxide to produce"
+    },
+    "7": {
+      "question": "Which of the following is not used as expectorant ?"
+    },
+    "8": {
+      "question": "In the assay of Hydrogen Peroxide the indicator used is"
+    },
+    "9": {
+      "question": "Drugs that help in removing sputum from respiratory tract either by increasing fluidity of sputum or increasing the volume of fluid that have to be expelled from respiratory tract"
+    },
+    "10": {
+      "question": "The assay of Calcium Gluconate is conducted by which titration method ?"
+    },
+    "11": {
+      "question": "The sterilization technique in which the final container is heated at 80 C for one hour on each of three successive days"
+    },
+    "12": {
+      "question": "Unequal distribution of colour on a coloured tablet is known"
+    },
+    "13": {
+      "question": "In hot air oven the heat is transferred from source to the article by",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "The following compounds are used as binders and adhesives except :"
+    },
+    "15": {
+      "question": "Capsules that do not disintegrate in the stomach but break up in the intestine are known as"
+    },
+    "16": {
+      "question": "All the gases given below are used for gaseous sterilization except"
+    },
+    "17": {
+      "question": "The hygroscopic or eutectic substance that can be filled into hard gelatine capsules as adsorbent are",
+      "fixedOrder": true
+    },
+    "18": {
+      "question": "In hard gelatine capsule the approximate capacity in mg of capsule number “0” is"
+    },
+    "19": {
+      "question": "Which of the following is not used as enteric coating materials ?"
+    },
+    "20": {
+      "question": "In sterilization the time required at a given condition to achieve log reduction that is to kill 90 percent of organism is called"
+    },
+    "21": {
+      "question": "Irregular lumps in which nodular masses are embedded is the microscopic character of"
+    },
+    "22": {
+      "question": "Purgative action of aloe is due to"
+    },
+    "23": {
+      "question": "Legal test is the identification test for"
+    },
+    "24": {
+      "question": "Safrole is the chemical constituent present in"
+    },
+    "25": {
+      "question": "Chemical constituent of Nuxvomica which is a dog poison"
+    },
+    "26": {
+      "question": "Hydnocarpus oil is the synonym of"
+    },
+    "27": {
+      "question": "The water soluble chemical constituent of ergot is"
+    },
+    "28": {
+      "question": "Azadirachtin is the chemical constituent present in Neem act as"
+    },
+    "29": {
+      "question": "Which is used in cheese manufacturing as a substitute of rennin ?"
+    },
+    "30": {
+      "question": "Vitamin A can be synthesized from"
+    },
+    "31": {
+      "question": "Coalescence of the dispersed globules and separation of the disperse as a separate layer in an emulsion is called"
+    },
+    "32": {
+      "question": "An example of ointment prepared by chemical reaction method"
+    },
+    "33": {
+      "question": "Abrasive agent used in dentifrices"
+    },
+    "34": {
+      "question": "Antioxidant used in lipsticks"
+    },
+    "35": {
+      "question": "Non-aqueous oily vehicle used in parenteral depot formulations ?"
+    },
+    "36": {
+      "question": "Test which is used to ensure parenteral product is free from foreign particles"
+    },
+    "37": {
+      "question": "Percentage w/v of Benzalkonium chloride in eye drop used as preservative"
+    },
+    "38": {
+      "question": "Hair removed by chemical method is known as"
+    },
+    "39": {
+      "question": "Which is the pyrogen test for parenteral product ?"
+    },
+    "40": {
+      "question": "Lyophilisation is the another name of"
+    },
+    "41": {
+      "question": "The chemical nature of the antineoplastic drug cisplatin is"
+    },
+    "42": {
+      "question": "The mechanism of action of Ethacrynic acid as loop diuretic is due to",
+      "fixedOrder": true
+    },
+    "43": {
+      "question": "Identify the antiparkinsonian drug"
+    },
+    "44": {
+      "question": "Identify the antidote for cholinesterase inhibitors"
+    },
+    "45": {
+      "question": "IUPAC name for Salbutamol",
+      "fixedOrder": true
+    },
+    "46": {
+      "question": "Haloperidol – A tranquilizer belong to which class of drugs ?"
+    },
+    "47": {
+      "question": "Penicillin V is also known as"
+    },
+    "48": {
+      "question": "Identify an antitubercular drug which is chemically an aliphatic diamine."
+    },
+    "49": {
+      "question": "The antibiotic obtained from Streptomyces venezuelae"
+    },
+    "50": {
+      "question": "Co-trimoxazole contains two antibiotics. What are they ?"
+    },
+    "51": {
+      "question": "Identify the barbiturate used as general anaesthetic."
+    },
+    "52": {
+      "question": "Which of the following is used in obstetrical pain ?"
+    },
+    "53": {
+      "question": "Identify the method of metabolism of salicylates in our body."
+    },
+    "54": {
+      "question": "Drug of choice for trigeminal neuralgia."
+    },
+    "55": {
+      "question": "These compounds inhibit the reuptake of norepinephrine and serotonin into adrenergic neurons. What are they ?"
+    },
+    "56": {
+      "question": "Drug used in the diagnosis of Myasthenia gravis",
+      "fixedOrder": true
+    },
+    "57": {
+      "question": "Identify the calcium channel blocker."
+    },
+    "58": {
+      "question": "Loop diuretics act as"
+    },
+    "59": {
+      "question": "The following is not an antifungal drug :"
+    },
+    "60": {
+      "question": "Oral hypoglycaemic agent causing lactic acidosis as most serious complication"
+    },
+    "61": {
+      "question": "Schedule M1 deals with the requirements of factory premises for the manufacturing of"
+    },
+    "62": {
+      "question": "A license to sell stock and exhibit or offer for sale of distribute drugs specified in schedule C1 shall be issued in form"
+    },
+    "63": {
+      "question": "The drug Clofazimine comes under schedule"
+    },
+    "64": {
+      "question": "The place where the licensee employ the services of a qualified person but drugs are not compounded are called"
+    },
+    "65": {
+      "question": "The ER 1991 prescribes practical training for registration of pharmacist is"
+    },
+    "66": {
+      "question": "Pharmacy inspectors are appointed by"
+    },
+    "67": {
+      "question": "Who among the given is not the common member of PCI and DTAB ?"
+    },
+    "68": {
+      "question": "The schedule of drugs and magic remedies act 1954 includes which of the following diseases ?",
+      "fixedOrder": true
+    },
+    "69": {
+      "question": "Example of narcotic drug",
+      "fixedOrder": true
+    },
+    "70": {
+      "question": "Which of the following is a psychotropic substance ?",
+      "fixedOrder": true
+    },
+    "71": {
+      "question": "Which of the following method is used for sales promotion ?",
+      "fixedOrder": true
+    },
+    "72": {
+      "question": "B category items represent which of the following money value ?"
+    },
+    "73": {
+      "question": "A method of recording store balances after every receipt and issue to facilitate regular checking and to obviate closing down stock taking"
+    },
+    "74": {
+      "question": "Which of the following are essential qualities of a salesman ?",
+      "fixedOrder": true
+    },
+    "75": {
+      "question": "The scrap which can be anticipated during manufacturing is called"
+    },
+    "76": {
+      "question": "Mixed bank is a combination of"
+    },
+    "77": {
+      "question": "Given in the following are the sources of primary data except :"
+    },
+    "78": {
+      "question": "The minimum area required to open a wholesale drugstore is"
+    },
+    "79": {
+      "question": "The tender issued only in those cases where an item of a proprietary nature or where repetitive order is to be issued in short period"
+    },
+    "80": {
+      "question": "Creditorship securities which provide funds to the company on loan basis rather than capital basis is called"
+    },
+    "81": {
+      "question": "According to Indian Pharmacopoeia, the storage condition : “Store in refrigerator” means store between :"
+    },
+    "82": {
+      "question": "What is the principle of Limulus Amoebocyte Lysate (LAL) test for pyrogen ?"
+    },
+    "83": {
+      "question": "Who is the secretary of the Pharmacy and Therapeutics Committee (PTC) ?"
+    },
+    "84": {
+      "question": "Which of the following glass container has high hydrolytic resistance and a high thermal shock resistance ?",
+      "fixedOrder": true
+    },
+    "85": {
+      "question": "Choose the incorrect statements about HEPA filter :",
+      "fixedOrder": true
+    },
+    "86": {
+      "question": "The word “Ambulatory care” means",
+      "fixedOrder": true
+    },
+    "87": {
+      "question": "The time taken between placing of an order and receipt of items is known as"
+    },
+    "88": {
+      "question": "Which of the following criteria should be taken into consideration for entry or deletion of drugs in Hospital formulary ?",
+      "fixedOrder": true
+    },
+    "89": {
+      "question": "The appropriate pH range for ophthalmic preparations is"
+    },
+    "90": {
+      "question": "The process that eliminates many or all pathogenic micro-organisms, except bacterial spores, on inanimate objects is known as"
+    },
+    "91": {
+      "question": "Drug-induced foetal malformations are more if the drugs given in which of the following weeks of pregnancy ?"
+    },
+    "92": {
+      "question": "Red blood cell destruction can be triggered in individuals with Glucose-6-phosphate dehydrogenase (G6PD) deficiency by the following drugs except :"
+    },
+    "93": {
+      "question": "What are adverse drug reactions (ADRs) ?"
+    },
+    "94": {
+      "question": "Which of the following agents is an opioid antagonist ?"
+    },
+    "95": {
+      "question": "Which route of drug administration is most likely to undergo first-pass effect ?"
+    },
+    "96": {
+      "question": "Which one of the following drugs is used as an antidote in organophosphorus poisoning ?"
+    },
+    "97": {
+      "question": "What is the normal fasting blood sugar level range ?"
+    },
+    "98": {
+      "question": "The following food stuffs can cause hypertensive crisis during non-selective Mono Amino Oxidase (MAO) inhibitor therapy :",
+      "fixedOrder": true
+    },
+    "99": {
+      "question": "The following are the signs and symptoms of tuberculosis except :"
+    },
+    "100": {
+      "question": "The World Health Organization (WHO) programme for International Adverse Drug Reaction Monitoring is a worldwide collaboration of more than 150 countries whose aims are the safer use of medicines for patients everywhere and building a global culture of patient safety. The monitoring centre is situated at"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharm-chemistry-1",
+    "2": "pharm-chemistry-1",
+    "3": "pharm-chemistry-1",
+    "4": "pharm-chemistry-1",
+    "5": "pharm-chemistry-1",
+    "6": "pharm-chemistry-1",
+    "7": "pharm-chemistry-1",
+    "8": "pharm-chemistry-1",
+    "9": "pharm-chemistry-1",
+    "10": "pharm-chemistry-1",
+    "11": "pharmaceutics-1",
+    "12": "pharmaceutics-1",
+    "13": "pharmaceutics-1",
+    "14": "pharmaceutics-1",
+    "15": "pharmaceutics-1",
+    "16": "pharmaceutics-1",
+    "17": "pharmaceutics-1",
+    "18": "pharmaceutics-1",
+    "19": "pharmaceutics-1",
+    "20": "pharmaceutics-1",
+    "21": "pharmacognosy",
+    "22": "pharmacognosy",
+    "23": "pharmacognosy",
+    "24": "pharmacognosy",
+    "25": "pharmacognosy",
+    "26": "pharmacognosy",
+    "27": "pharmacognosy",
+    "28": "pharmacognosy",
+    "29": "pharmacognosy",
+    "30": "pharmacognosy",
+    "31": "pharmaceutics-2",
+    "32": "pharmaceutics-2",
+    "33": "pharmaceutics-2",
+    "34": "pharmaceutics-2",
+    "35": "pharmaceutics-2",
+    "36": "pharmaceutics-2",
+    "37": "pharmaceutics-2",
+    "38": "pharmaceutics-2",
+    "39": "pharmaceutics-2",
+    "40": "pharmaceutics-2",
+    "41": "pharm-chemistry-2",
+    "42": "pharm-chemistry-2",
+    "43": "pharm-chemistry-2",
+    "44": "pharm-chemistry-2",
+    "45": "pharm-chemistry-2",
+    "46": "pharm-chemistry-2",
+    "47": "pharm-chemistry-2",
+    "48": "pharm-chemistry-2",
+    "49": "pharm-chemistry-2",
+    "50": "pharm-chemistry-2",
+    "51": "pharmacology",
+    "52": "pharmacology",
+    "53": "pharmacology",
+    "54": "pharmacology",
+    "55": "pharmacology",
+    "56": "pharmacology",
+    "57": "pharmacology",
+    "58": "pharmacology",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "jurisprudence",
+    "62": "jurisprudence",
+    "63": "jurisprudence",
+    "64": "jurisprudence",
+    "65": "jurisprudence",
+    "66": "jurisprudence",
+    "67": "jurisprudence",
+    "68": "jurisprudence",
+    "69": "jurisprudence",
+    "70": "jurisprudence",
+    "71": "store-management",
+    "72": "store-management",
+    "73": "store-management",
+    "74": "store-management",
+    "75": "store-management",
+    "76": "store-management",
+    "77": "store-management",
+    "78": "store-management",
+    "79": "store-management",
+    "80": "store-management",
+    "81": "hospital-pharmacy",
+    "82": "hospital-pharmacy",
+    "83": "hospital-pharmacy",
+    "84": "hospital-pharmacy",
+    "85": "hospital-pharmacy",
+    "86": "hospital-pharmacy",
+    "87": "store-management",
+    "88": "hospital-pharmacy",
+    "89": "pharmaceutics-2",
+    "90": "hospital-pharmacy",
+    "91": "clinical-pharmacy",
+    "92": "clinical-pharmacy",
+    "93": "clinical-pharmacy",
+    "94": "clinical-pharmacy",
+    "95": "clinical-pharmacy",
+    "96": "clinical-pharmacy",
+    "97": "clinical-pharmacy",
+    "98": "clinical-pharmacy",
+    "99": "clinical-pharmacy",
+    "100": "clinical-pharmacy"
+  }
+}

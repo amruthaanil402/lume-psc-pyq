@@ -1239,7 +1239,7 @@ export default [
     "id": "pc-2023-127-q061",
     "topic": "english",
     "lang": "en",
-    "question": "Don’t look down",
+    "question": "Don’t look down _____ the poor.",
     "options": [
       "at",
       "below",
@@ -1264,7 +1264,7 @@ export default [
     "id": "pc-2023-127-q062",
     "topic": "english",
     "lang": "en",
-    "question": "This is",
+    "question": "This is _____ mountain in the area. Are you sure you can climb it?",
     "options": [
       "steep",
       "the steeper",
@@ -1289,7 +1289,7 @@ export default [
     "id": "pc-2023-127-q063",
     "topic": "english",
     "lang": "en",
-    "question": "Neither my friends nor the bookstore",
+    "question": "Neither my friends nor the bookstore _____ the book I need.",
     "options": [
       "do not have",
       "have",
@@ -1314,7 +1314,7 @@ export default [
     "id": "pc-2023-127-q064",
     "topic": "english",
     "lang": "en",
-    "question": "I tried to explain, but he refused",
+    "question": "I tried to explain, but he refused _____ and went on _____.",
     "options": [
       "to listen, grumbling",
       "listening, to grumble",
@@ -1364,7 +1364,7 @@ export default [
     "id": "pc-2023-127-q066",
     "topic": "english",
     "lang": "en",
-    "question": "A",
+    "question": "A _____ of sailors.",
     "options": [
       "Choir",
       "Board",
@@ -1389,7 +1389,7 @@ export default [
     "id": "pc-2023-127-q067",
     "topic": "english",
     "lang": "en",
-    "question": "Her iron will and",
+    "question": "Her iron will and _____ commitment put her on the top.",
     "options": [
       "docile",
       "knavery",

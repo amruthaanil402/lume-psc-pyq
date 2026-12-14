@@ -1,0 +1,439 @@
+{
+  "title": "Pharmacist Grade II, Cat. 012/2024, 335/2024, 12 Feb 2025 (Question Code 019/2025)",
+  "idPrefix": "ph-2025-019",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "012/2024, 335/2024",
+    "date": "2025-02-12",
+    "paperCode": "019/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-02/019-2025-A.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-02/final_answer_key_pharmacist_grii.pdf"
+  },
+  "exclude": {
+    "20": "disputable key: white soft paraffin is the usual base of eye ointments, but the key says it is avoided",
+    "26": "the subscripts of the four formulae were lost in extraction"
+  },
+  "fixes": {
+    "1": {
+      "question": "Sterilization by dry heat is effected usually by heating at :"
+    },
+    "2": {
+      "question": "Microorganisms that are very resistant to heat treatments are said to be :"
+    },
+    "3": {
+      "question": "Which among the following is not an example of bacteria proof filter?"
+    },
+    "4": {
+      "question": "Method of incorporation of disintegrants in tablets is :"
+    },
+    "5": {
+      "question": "Melting point of materials influence which tablet defect?"
+    },
+    "6": {
+      "question": "Capacity of the cylindrical vessel present in tablet dissolution test apparatus is usually :"
+    },
+    "7": {
+      "question": "Coacervation phase separation is a method used for which process?",
+      "fixedOrder": true
+    },
+    "8": {
+      "question": "Which source of sterilization is produced by passing of a high voltage through mercury vapor in evacuated glass tube?"
+    },
+    "9": {
+      "question": "Preservatives used in the formulation of capsule shell of hard gelatin capsule :"
+    },
+    "10": {
+      "question": "The moisture content of hard gelatin capsule shell is usually :",
+      "fixedOrder": true
+    },
+    "11": {
+      "question": "In the formulation of a suspension electrolytes are used commonly as :"
+    },
+    "12": {
+      "question": "Which of the following solids does not require a suspending agent when formulated into a suspension?"
+    },
+    "13": {
+      "question": "Surfactants with HLB value between 3 and 6 favor the formation of which type of emulsion?",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Optimum phase volume ratio for obtaining a stable emulsion is :"
+    },
+    "15": {
+      "question": "Sodium alkyl sulfosuccinate is used for which purpose in a dentifrice?"
+    },
+    "16": {
+      "question": "Which among the following is a permanent hair removal method for body hair?"
+    },
+    "17": {
+      "question": "Coulter counter is used for which evaluation test for parenteral preparation?"
+    },
+    "18": {
+      "question": "Which is not preferred as a vehicle among the following for the formulation of parenterals?"
+    },
+    "19": {
+      "question": "A popular vehicle which is isotonic with lachrymal fluid?"
+    },
+    "20": {
+      "question": "Which is an ingredient avoided in the formulation of ophthalmic ointment?",
+      "fixedOrder": true
+    },
+    "21": {
+      "question": "Which of the following statement regarding sodium hydroxide is correct?",
+      "fixedOrder": true
+    },
+    "22": {
+      "question": "Borate buffers are contraindicated for :"
+    },
+    "23": {
+      "question": "The official solution of Hydrogen Peroxide in the I.P. is :"
+    },
+    "24": {
+      "question": "Aqueous salt of Sodium Nitrite is :",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "Povidone – Iodine belongs to :"
+    },
+    "26": {
+      "question": "The chemical formula for Ammoniated Mercury is :"
+    },
+    "27": {
+      "question": "Ammonium Chloride may be used as :",
+      "fixedOrder": true
+    },
+    "28": {
+      "question": "Which of the following statement about Antimony Potassium Tartrate is true?",
+      "fixedOrder": true
+    },
+    "29": {
+      "question": "Calcium Gluconate can be administered by :",
+      "fixedOrder": true
+    },
+    "30": {
+      "question": "All of the following are also known as “Chlorinated Lime” except :"
+    },
+    "31": {
+      "question": "Chemical name of Dapsone is :"
+    },
+    "32": {
+      "question": "All of the following are Antifungal Antibiotics except :"
+    },
+    "33": {
+      "question": "Which of the following statement about proguanil is true?",
+      "fixedOrder": true
+    },
+    "34": {
+      "question": "Carbenicillin is an example of :"
+    },
+    "35": {
+      "question": "5-Fluorouracil is used in the treatment of :",
+      "fixedOrder": true
+    },
+    "36": {
+      "question": "Azathioprine is a heterocyclic derivative of :",
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "Mannitol is mainly used by intravenous infusion as :"
+    },
+    "38": {
+      "question": "Which one of the following can be administered orally?"
+    },
+    "39": {
+      "question": "Which of the following is a monoamine oxidase inhibiting antidepressant?"
+    },
+    "40": {
+      "question": "Which of the following is NOT a benzodiazepine derivative?"
+    },
+    "41": {
+      "question": "Which among the following is an isoquinoline alkaloid?"
+    },
+    "42": {
+      "question": "The toxic substance present in Nutmeg is :"
+    },
+    "43": {
+      "question": "Which among the following is a C-glycoside?"
+    },
+    "44": {
+      "question": "The oil which is used for the production of Vanillin?"
+    },
+    "45": {
+      "question": "Stomata present in Digitalis purpurea :"
+    },
+    "46": {
+      "question": "Which of the following does not possess narcotic activity?"
+    },
+    "47": {
+      "question": "Which among the following is known as ‘St. Antony’s Fire’?"
+    },
+    "48": {
+      "question": "The bitter glycoside present in Cinchona is :"
+    },
+    "49": {
+      "question": "Which among the following is used as an anti-inflammatory agent?"
+    },
+    "50": {
+      "question": "Cremocarp of Coriander fruit contains :"
+    },
+    "51": {
+      "question": "Which of the following drug is administered intravenously to induce anaesthesia?"
+    },
+    "52": {
+      "question": "An adverse effect of Penicillin is :"
+    },
+    "53": {
+      "question": "Which among the following is not a loop diuretic?"
+    },
+    "54": {
+      "question": "An adrenergic drug used as bronchodilator is :"
+    },
+    "55": {
+      "question": "The classification under which glibenclamide belongs :"
+    },
+    "56": {
+      "question": "An example for intermediate acting nondepolarizing neuromuscular blocking agent is :"
+    },
+    "57": {
+      "question": "Which among the following is an autocoid?"
+    },
+    "58": {
+      "question": "Antithrombotic dose of Aspirin is :"
+    },
+    "59": {
+      "question": "Which of the following drug produce ‘‘on-off effect’’ on long term therapy?"
+    },
+    "60": {
+      "question": "Therapeutic dose of isoniazid for adults is :"
+    },
+    "61": {
+      "question": "Obsolescent item is :"
+    },
+    "62": {
+      "question": "What is lead time?"
+    },
+    "63": {
+      "question": "Buffer stock items means :"
+    },
+    "64": {
+      "question": "Re-order level means :"
+    },
+    "65": {
+      "question": "The carrying cost includes the following except :"
+    },
+    "66": {
+      "question": "ABC analysis of inventory means :"
+    },
+    "67": {
+      "question": "The major legal requirements of procurement of drugs include :"
+    },
+    "68": {
+      "question": "The following statement is not correct about open tender :"
+    },
+    "69": {
+      "question": "In ABC Analysis A item covers :"
+    },
+    "70": {
+      "question": "Perpetual inventory system means :"
+    },
+    "71": {
+      "question": "Schedule FF is related with :"
+    },
+    "72": {
+      "question": "The objective of Pharmacy Act 1948 except :"
+    },
+    "73": {
+      "question": "As per schedule P sodium valproate tab should be stored in/at :"
+    },
+    "74": {
+      "question": "Amoxycillin clavulanic acid tab comes under :"
+    },
+    "75": {
+      "question": "The Drug and Magic Remedies Act is enacted in the year :"
+    },
+    "76": {
+      "question": "As per Narcotic drugs and psychotropic substance Act rules a person cultivates or sell, transport of Cannabis on first conviction is :"
+    },
+    "77": {
+      "question": "Schedule _____ of Drugs and Cosmetic Act contains a list of diseases and ailments which a drug may not claim to prevent or cure."
+    },
+    "78": {
+      "question": "The Drugs and Cosmetic Act was passed with main objective to :"
+    },
+    "79": {
+      "question": "In State Pharmacy Council how many members are elected from amongst themselves by registered pharmacists of the state?"
+    },
+    "80": {
+      "question": "For licence granted to sell by wholesale drugs, specified C and C(1) drugs form no is :"
+    },
+    "81": {
+      "question": "The safest and the most efficient means of delivering drugs from the pharmacy to the patients :",
+      "fixedOrder": true
+    },
+    "82": {
+      "question": "Model essential medicine list was prepared by :"
+    },
+    "83": {
+      "question": "One of the disadvantage of floor stock system :"
+    },
+    "84": {
+      "question": "For the calculation of the parameter economic order quantity, we are not using :"
+    },
+    "85": {
+      "question": "Water for injection is prepared by :"
+    },
+    "86": {
+      "question": "In sterile manufacturing, the solute benzalkonium chloride is used in the concentration of _____ per cent."
+    },
+    "87": {
+      "question": "Type I borosilicate glass container for parenteral preparation is composed of :"
+    },
+    "88": {
+      "question": "Indexing and abstracting sources are included in which type of literature in Drug Information :"
+    },
+    "89": {
+      "question": "Bandage cloth consists of cotton cloth of plain weave made from machine spun yarn of suitable count to comply with a bleached count between _____ for a warp."
+    },
+    "90": {
+      "question": "The member secretary in PTC :"
+    },
+    "91": {
+      "question": "The category of drugs which induces peptic ulcer?"
+    },
+    "92": {
+      "question": "The test which is used to detect antibody on cell surface :"
+    },
+    "93": {
+      "question": "The marker used to detect acute myocardial infarction :"
+    },
+    "94": {
+      "question": "Interaction of MAO inhibitors with tyramine will result in :"
+    },
+    "95": {
+      "question": "Potassium salts will not interact with :"
+    },
+    "96": {
+      "question": "The consequence of interaction between NSAID’s and methotrexate is :"
+    },
+    "97": {
+      "question": "The teratogenicity of indomethacin will result in :"
+    },
+    "98": {
+      "question": "Antidote of Acetaminophen :"
+    },
+    "99": {
+      "question": "Arsenic poisoning can be treated by :"
+    },
+    "100": {
+      "question": "If a structurally different drug provides the same therapeutic or clinical response as another drug, the two are considered as being :"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharmaceutics-1",
+    "2": "pharmaceutics-1",
+    "3": "pharmaceutics-1",
+    "4": "pharmaceutics-1",
+    "5": "pharmaceutics-1",
+    "6": "pharmaceutics-1",
+    "7": "pharmaceutics-1",
+    "8": "pharmaceutics-1",
+    "9": "pharmaceutics-1",
+    "10": "pharmaceutics-1",
+    "11": "pharmaceutics-2",
+    "12": "pharmaceutics-2",
+    "13": "pharmaceutics-2",
+    "14": "pharmaceutics-2",
+    "15": "pharmaceutics-2",
+    "16": "pharmaceutics-2",
+    "17": "pharmaceutics-2",
+    "18": "pharmaceutics-2",
+    "19": "pharmaceutics-2",
+    "20": "pharmaceutics-2",
+    "21": "pharm-chemistry-1",
+    "22": "pharm-chemistry-1",
+    "23": "pharm-chemistry-1",
+    "24": "pharm-chemistry-1",
+    "25": "pharm-chemistry-1",
+    "26": "pharm-chemistry-1",
+    "27": "pharm-chemistry-1",
+    "28": "pharm-chemistry-1",
+    "29": "pharm-chemistry-1",
+    "30": "pharm-chemistry-1",
+    "31": "pharm-chemistry-2",
+    "32": "pharm-chemistry-2",
+    "33": "pharm-chemistry-2",
+    "34": "pharm-chemistry-2",
+    "35": "pharm-chemistry-2",
+    "36": "pharm-chemistry-2",
+    "37": "pharm-chemistry-2",
+    "38": "pharm-chemistry-2",
+    "39": "pharm-chemistry-2",
+    "40": "pharm-chemistry-2",
+    "41": "pharmacognosy",
+    "42": "pharmacognosy",
+    "43": "pharmacognosy",
+    "44": "pharmacognosy",
+    "45": "pharmacognosy",
+    "46": "pharmacognosy",
+    "47": "pharmacognosy",
+    "48": "pharmacognosy",
+    "49": "pharmacognosy",
+    "50": "pharmacognosy",
+    "51": "pharmacology",
+    "52": "pharmacology",
+    "53": "pharmacology",
+    "54": "pharmacology",
+    "55": "pharmacology",
+    "56": "pharmacology",
+    "57": "pharmacology",
+    "58": "pharmacology",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "store-management",
+    "62": "store-management",
+    "63": "store-management",
+    "64": "store-management",
+    "65": "store-management",
+    "66": "store-management",
+    "67": "store-management",
+    "68": "store-management",
+    "69": "store-management",
+    "70": "store-management",
+    "71": "jurisprudence",
+    "72": "jurisprudence",
+    "73": "jurisprudence",
+    "74": "jurisprudence",
+    "75": "jurisprudence",
+    "76": "jurisprudence",
+    "77": "jurisprudence",
+    "78": "jurisprudence",
+    "79": "jurisprudence",
+    "80": "jurisprudence",
+    "81": "hospital-pharmacy",
+    "82": "hospital-pharmacy",
+    "83": "hospital-pharmacy",
+    "84": "store-management",
+    "85": "hospital-pharmacy",
+    "86": "hospital-pharmacy",
+    "87": "hospital-pharmacy",
+    "88": "hospital-pharmacy",
+    "89": "hospital-pharmacy",
+    "90": "hospital-pharmacy",
+    "91": "clinical-pharmacy",
+    "92": "clinical-pharmacy",
+    "93": "clinical-pharmacy",
+    "94": "clinical-pharmacy",
+    "95": "clinical-pharmacy",
+    "96": "clinical-pharmacy",
+    "97": "clinical-pharmacy",
+    "98": "clinical-pharmacy",
+    "99": "clinical-pharmacy",
+    "100": "clinical-pharmacy"
+  }
+}

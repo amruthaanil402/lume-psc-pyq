@@ -451,6 +451,33 @@ export default [
     }
   },
   {
+    "id": "sn-2024-045-q018",
+    "topic": "sociology",
+    "lang": "en",
+    "question": "The following question consists of two statements, one labelled as ‘Assertion A’ and the other labelled as ‘Reason R’. Examine the two statements and decide whether each is true and, if so, whether R is a correct explanation of A.\nAssertion (A) : Children pick up ways of behaving appropriately as per their culture from their friends, media and various other sources.\nReason (R) : Socialization is a complex process that takes place through various formal and informal means.",
+    "options": [
+      "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+      "(A) is true but (R) is false",
+      "Both (A) and (R) are false"
+    ],
+    "answer": 0,
+    "fixedOrder": true,
+    "source": {
+      "type": "pyq",
+      "exam": "Staff Nurse",
+      "booklet": "A",
+      "districts": [],
+      "keyType": "final",
+      "category": "273/2023, 302/2023, 437/2023, 462/2023",
+      "date": "2024-04-29",
+      "paperCode": "045/2024",
+      "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-04/45-24%20%28Set-A%29.pdf",
+      "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2024-06/045_2024.pdf",
+      "qNo": 18
+    }
+  },
+  {
     "id": "sn-2024-045-q019",
     "topic": "sociology",
     "lang": "en",
@@ -2357,7 +2384,7 @@ export default [
     "id": "sn-2024-045-q096",
     "topic": "administration",
     "lang": "en",
-    "question": "In an organization",
+    "question": "In an organization _______ is the time that elapses issuing replenishment order and receiving the material in stores.",
     "options": [
       "Replenishment time",
       "Lead time",

@@ -1079,7 +1079,7 @@ export default [
     "id": "ldt-2023-148-q049",
     "topic": "ms-word",
     "lang": "en",
-    "question": "",
+    "question": "_____ refer to text that are positioned slightly higher than the text on the line.",
     "options": [
       "Subscript",
       "Superscript",
@@ -1131,7 +1131,7 @@ export default [
     "id": "ldt-2023-148-q051",
     "topic": "typewriting",
     "lang": "en",
-    "question": "",
+    "question": "_____ and _____ are called guide keys.",
     "options": [
       "k and j",
       "n and m",
@@ -1157,7 +1157,7 @@ export default [
     "id": "ldt-2023-148-q052",
     "topic": "typewriting",
     "lang": "en",
-    "question": "Due to over tension of main spring",
+    "question": "Due to over tension of main spring _____ happened.",
     "options": [
       "Jerky movement",
       "Sluggish movement",
@@ -1263,7 +1263,7 @@ export default [
     "id": "ldt-2023-148-q057",
     "topic": "typewriting",
     "lang": "en",
-    "question": "",
+    "question": "_____ Wheel connect escapement wheel and the carriage rack.",
     "options": [
       "Pinion wheel",
       "Thumb wheel",
@@ -1290,7 +1290,7 @@ export default [
     "id": "ldt-2023-148-q058",
     "topic": "typewriting",
     "lang": "en",
-    "question": "",
+    "question": "_____ helps the carriage moves instantly to predetermined position.",
     "options": [
       "Shift key",
       "Master key",
@@ -1577,7 +1577,7 @@ export default [
     "id": "ldt-2023-148-q070",
     "topic": "english",
     "lang": "en",
-    "question": "She promised me to return in",
+    "question": "She promised me to return in _____ hour.",
     "options": [
       "an",
       "a",
@@ -1603,7 +1603,7 @@ export default [
     "id": "ldt-2023-148-q072",
     "topic": "english",
     "lang": "en",
-    "question": "“Did you forget what this project is designed",
+    "question": "“Did you forget what this project is designed _____?”",
     "options": [
       "of",
       "for",
@@ -1629,7 +1629,7 @@ export default [
     "id": "ldt-2023-148-q073",
     "topic": "english",
     "lang": "en",
-    "question": "The pack of elephants",
+    "question": "The pack of elephants _____ the lake late in the evening.",
     "options": [
       "made up",
       "made in",
@@ -1655,7 +1655,7 @@ export default [
     "id": "ldt-2023-148-q074",
     "topic": "english",
     "lang": "en",
-    "question": "“She keeps on repeating the mistake,",
+    "question": "“She keeps on repeating the mistake, _____”.",
     "options": [
       "doesn’t she?",
       "does she?",
@@ -1681,7 +1681,7 @@ export default [
     "id": "ldt-2023-148-q075",
     "topic": "english",
     "lang": "en",
-    "question": "I could give her the money, if she",
+    "question": "I could give her the money, if she _____ me.",
     "options": [
       "contacted",
       "contacting",
@@ -1811,7 +1811,7 @@ export default [
     "id": "ldt-2023-148-q080",
     "topic": "english",
     "lang": "en",
-    "question": "Five kilometres",
+    "question": "Five kilometres _____ a short distance.",
     "options": [
       "were",
       "is",

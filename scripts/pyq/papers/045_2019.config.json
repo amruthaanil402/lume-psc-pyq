@@ -1,0 +1,431 @@
+{
+  "title": "Pharmacist Gr II (Health Services / Insurance Medical Services), 6 Sep 2019 (Question Code 045/2019)",
+  "idPrefix": "ph-2019-045",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Pharmacist",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "provisional",
+    "category": "",
+    "date": "2019-09-06",
+    "paperCode": "045/2019",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2019-09/45_2019_a_pdf_qestion.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2019-09/45_19_pvl_key.pdf"
+  },
+  "exclude": {
+    "24": "the formulae in the options were lost in extraction",
+    "27": "disputable key: levamisole is an immunostimulant, not an immunosuppressant",
+    "62": "the formulae in the options were lost in extraction",
+    "88": "repeats Q33 (ondansetron, 5-HT3 receptors)",
+    "100": "repeats Q80 (mesna with cyclophosphamide)"
+  },
+  "fixes": {
+    "1": {
+      "question": "Number of neutrons in ⁵⁶₂₆Fe is :"
+    },
+    "2": {
+      "question": "Which of the following radiation have least penetrability?"
+    },
+    "3": {
+      "question": "Phytomenadione is :"
+    },
+    "4": {
+      "question": "The rate limiting step in glycolysis is catalyzed by the enzyme :"
+    },
+    "5": {
+      "question": "What is spirit of salt?"
+    },
+    "6": {
+      "question": "Which of the following is useful in Cyanide poisoning?"
+    },
+    "7": {
+      "question": "Nitrous Oxide is stored in :"
+    },
+    "8": {
+      "question": "True antagonist of morphine :"
+    },
+    "9": {
+      "question": "Ma-Huang is another name of :"
+    },
+    "10": {
+      "question": "An adulterant of digitalis leaves :"
+    },
+    "11": {
+      "question": "Which of the following is anti-oestrogen?"
+    },
+    "12": {
+      "question": "Uterine relaxants are also known as :"
+    },
+    "13": {
+      "question": "Through which route Ipratropium bromide is administered?"
+    },
+    "14": {
+      "question": "Which of the following is fourth generation cephalosporin?"
+    },
+    "15": {
+      "question": "Example for atypical antipsychotic :"
+    },
+    "16": {
+      "question": "Fluoxetine is an example for :"
+    },
+    "17": {
+      "question": "Digoxin acts by inhibiting :"
+    },
+    "18": {
+      "question": "Ankle oedema is a frequent adverse effect of :"
+    },
+    "19": {
+      "question": "Which of the following is potassium sparing diuretic?"
+    },
+    "20": {
+      "question": "Which vitamin is given along with INH to reduce risk of neurotoxicity?"
+    },
+    "21": {
+      "question": "The first Pharmacy council of India was started functioning in :"
+    },
+    "22": {
+      "question": "For the constitution of State Pharmacy Council, the respective State Government have to nominate _____ Government analyst(s)."
+    },
+    "23": {
+      "question": "Which of the defect in an emulsion make most unstable?"
+    },
+    "24": {
+      "question": "Approximate chemical formula of bleaching powder is :"
+    },
+    "25": {
+      "question": "Which antiviral drug is found to be useful in parkinsonism?"
+    },
+    "26": {
+      "question": "Who is responsible for preparation and maintenance of first register?"
+    },
+    "27": {
+      "question": "Which of the following drug shows immune-suppressant activity?"
+    },
+    "28": {
+      "question": "Neuroleptic agents are also known as :"
+    },
+    "29": {
+      "question": "Extrapyramidal side effects are common with :"
+    },
+    "30": {
+      "question": "Which of the opium alkaloid is benzyl isoquinoline derivative?"
+    },
+    "31": {
+      "question": "Weakly acidic drugs are better absorbed from :"
+    },
+    "32": {
+      "question": "Pick out the Choline esterase re-activator :"
+    },
+    "33": {
+      "question": "Ondansetron act by antagonism of :"
+    },
+    "34": {
+      "question": "Which one is an important drug in paracetamol poisoning?"
+    },
+    "35": {
+      "question": "Which of the following is a good uricosuric agent:"
+    },
+    "36": {
+      "question": "Example for ultra short acting barbiturate :"
+    },
+    "37": {
+      "question": "Oto and nephro toxicity is common with which class of antibiotics?"
+    },
+    "38": {
+      "question": "Which of the following is selective MAO-B inhibitor :"
+    },
+    "39": {
+      "question": "Which of the following is heparin antagonist?"
+    },
+    "40": {
+      "question": "Grey baby syndrome is associated with :"
+    },
+    "41": {
+      "question": "The chemical group of Glycyrrhizin is :"
+    },
+    "42": {
+      "question": "World diabetes day :"
+    },
+    "43": {
+      "question": "BCG vaccination gives protection against :"
+    },
+    "44": {
+      "question": "Curved, warty trichomes are present in :"
+    },
+    "45": {
+      "question": "Artemisinin is used as :"
+    },
+    "46": {
+      "question": "Which of the following is a peripherally acting muscle relaxant?"
+    },
+    "47": {
+      "question": "Example for Alpha Glucosidase Inhibitor :"
+    },
+    "48": {
+      "question": "Which of the following is called Indian Gum?"
+    },
+    "49": {
+      "question": "Which of the following emulsifiers have highest HLB value?"
+    },
+    "50": {
+      "question": "Example for aromatase inhibitor :"
+    },
+    "51": {
+      "question": "Chance of Ototoxicity is more with :"
+    },
+    "52": {
+      "question": "Which of the following is an essential amino acid?"
+    },
+    "53": {
+      "question": "Which of the following schedule deals with regulations and requirements for establishing and running a pharmacy?"
+    },
+    "54": {
+      "question": "License in Form 10 is issued for the import of :"
+    },
+    "55": {
+      "question": "Which class of drugs can be manufactured under loan license in Form 25A?"
+    },
+    "56": {
+      "question": "Ideal temperature for storage of freeze-dried BCG vaccine is :"
+    },
+    "57": {
+      "question": "Which of the following is a first line anti-tubercular drug ?"
+    },
+    "58": {
+      "question": "Equivalent weight of Potassium permanganate in alkaline medium is :"
+    },
+    "59": {
+      "question": "Which of the following is an inhalation anesthetic?"
+    },
+    "60": {
+      "question": "Fomepizole acts by inhibiting :"
+    },
+    "61": {
+      "question": "Universal antidote contains :"
+    },
+    "62": {
+      "question": "Molecular formula of Green vitriol is :"
+    },
+    "63": {
+      "question": "Two important uses of Apomorphine are :"
+    },
+    "64": {
+      "question": "At isoelectric pH, an amino acid will exist as :",
+      "fixedOrder": true
+    },
+    "65": {
+      "question": "The safety of a drug is more, if the therapeutic index is :",
+      "fixedOrder": true
+    },
+    "66": {
+      "question": "Which is called British anti-Lewisite?"
+    },
+    "67": {
+      "question": "Example for selective α2 adrenergic blocker :"
+    },
+    "68": {
+      "question": "Example for cardio-selective beta blocker :"
+    },
+    "69": {
+      "question": "Which of the following sulfonamide is applied topically?"
+    },
+    "70": {
+      "question": "Example for benzodiazepine antagonist :"
+    },
+    "71": {
+      "question": "Allopurinol act by inhibiting the enzyme :"
+    },
+    "72": {
+      "question": "How much of 10% KCl solution is required to prepare one Liter of 4% solution ?"
+    },
+    "73": {
+      "question": "Eugenol is a chief constituent in :"
+    },
+    "74": {
+      "question": "Which test is best suited for the identification of Anthraquinone C-glycosides?"
+    },
+    "75": {
+      "question": "When Klunge’s test was conducted with a sample of aloes, a wine red color was obtained. The sample may be :"
+    },
+    "76": {
+      "question": "Which of the following drug prevent mast cell degranulation?"
+    },
+    "77": {
+      "question": "Which of the following is an analeptic drug?"
+    },
+    "78": {
+      "question": "Gum hyperplasia is associated with long term use of :"
+    },
+    "79": {
+      "question": "Which class of drugs is associated with ‘cheese reaction’?"
+    },
+    "80": {
+      "question": "Which of the following drug is used to reduce the risk of cyclophosphamide induced hemorrhagic cystitis?"
+    },
+    "81": {
+      "question": "Which of the following local anesthetic is long acting?"
+    },
+    "82": {
+      "question": "Example for peripheral decarboxylase inhibitor"
+    },
+    "83": {
+      "question": "Example for atypical antidepressant :"
+    },
+    "84": {
+      "question": "Which family cinnamon belongs to?"
+    },
+    "85": {
+      "question": "Which of the following is not an aminoglycoside antibiotic?"
+    },
+    "86": {
+      "question": "The alkaloid colchicine is an :"
+    },
+    "87": {
+      "question": "Barbiturates acts through :"
+    },
+    "88": {
+      "question": "Ondansetron act by antagonizing :"
+    },
+    "89": {
+      "question": "The new WHO formula for ORS does not contain"
+    },
+    "90": {
+      "question": "Composition of Cotrimoxazole is :"
+    },
+    "91": {
+      "question": "Which is a selective estrogen receptor down regulator?"
+    },
+    "92": {
+      "question": "Vincristine is a ––––––––– type of alkaloid."
+    },
+    "93": {
+      "question": "Formula for primary emulsion of castor emulsion is :"
+    },
+    "94": {
+      "question": "Ideal temperature to store insulin is :"
+    },
+    "95": {
+      "question": "Omeprazole has to be taken :"
+    },
+    "96": {
+      "question": "Example for HMG COA reductase inhibitor :"
+    },
+    "97": {
+      "question": "Which of the following disease is waterborne?"
+    },
+    "98": {
+      "question": "Calorific value of carbohydrate is approximately equal to :"
+    },
+    "99": {
+      "question": "Which of the following is a non viral disease?"
+    },
+    "100": {
+      "question": "A drug combined with cyclophosphamide to reduce the risk of haemorrhagic cystitis is:"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "pharm-chemistry-1",
+    "2": "pharm-chemistry-1",
+    "3": "other-dpharm",
+    "4": "other-dpharm",
+    "5": "pharm-chemistry-1",
+    "6": "pharm-chemistry-1",
+    "7": "hospital-pharmacy",
+    "8": "pharmacology",
+    "9": "pharmacognosy",
+    "10": "pharmacognosy",
+    "11": "pharmacology",
+    "12": "pharmacology",
+    "13": "pharmacology",
+    "14": "pharm-chemistry-2",
+    "15": "pharmacology",
+    "16": "pharmacology",
+    "17": "pharmacology",
+    "18": "pharmacology",
+    "19": "pharmacology",
+    "20": "pharmacology",
+    "21": "jurisprudence",
+    "22": "jurisprudence",
+    "23": "pharmaceutics-2",
+    "24": "pharm-chemistry-1",
+    "25": "pharmacology",
+    "26": "jurisprudence",
+    "27": "pharmacology",
+    "28": "pharmacology",
+    "29": "pharmacology",
+    "30": "pharmacognosy",
+    "31": "pharmacology",
+    "32": "pharmacology",
+    "33": "pharmacology",
+    "34": "clinical-pharmacy",
+    "35": "pharmacology",
+    "36": "pharmacology",
+    "37": "pharmacology",
+    "38": "pharmacology",
+    "39": "pharmacology",
+    "40": "pharmacology",
+    "41": "pharmacognosy",
+    "42": "other-dpharm",
+    "43": "other-dpharm",
+    "44": "pharmacognosy",
+    "45": "pharmacology",
+    "46": "pharmacology",
+    "47": "pharmacology",
+    "48": "pharmacognosy",
+    "49": "pharmaceutics-2",
+    "50": "pharmacology",
+    "51": "pharmacology",
+    "52": "other-dpharm",
+    "53": "jurisprudence",
+    "54": "jurisprudence",
+    "55": "jurisprudence",
+    "56": "hospital-pharmacy",
+    "57": "pharm-chemistry-2",
+    "58": "pharm-chemistry-1",
+    "59": "pharmacology",
+    "60": "pharmacology",
+    "61": "pharm-chemistry-1",
+    "62": "pharm-chemistry-1",
+    "63": "pharmacology",
+    "64": "other-dpharm",
+    "65": "pharmacology",
+    "66": "pharmacology",
+    "67": "pharmacology",
+    "68": "pharmacology",
+    "69": "pharm-chemistry-2",
+    "70": "pharmacology",
+    "71": "pharmacology",
+    "72": "other-dpharm",
+    "73": "pharmacognosy",
+    "74": "pharmacognosy",
+    "75": "pharmacognosy",
+    "76": "pharmacology",
+    "77": "pharmacology",
+    "78": "pharmacology",
+    "79": "pharmacology",
+    "80": "pharmacology",
+    "81": "pharmacology",
+    "82": "pharmacology",
+    "83": "pharmacology",
+    "84": "pharmacognosy",
+    "85": "pharm-chemistry-2",
+    "86": "pharmacognosy",
+    "87": "pharmacology",
+    "88": "pharmacology",
+    "89": "other-dpharm",
+    "90": "pharm-chemistry-2",
+    "91": "pharmacology",
+    "92": "pharmacognosy",
+    "93": "pharmaceutics-2",
+    "94": "hospital-pharmacy",
+    "95": "pharmacology",
+    "96": "pharmacology",
+    "97": "other-dpharm",
+    "98": "other-dpharm",
+    "99": "other-dpharm",
+    "100": "pharmacology"
+  }
+}

@@ -1569,7 +1569,7 @@ export default [
     "id": "veo-2019-062-q072",
     "topic": "english",
     "lang": "en",
-    "question": "He hardly ever makes a mistake,",
+    "question": "He hardly ever makes a mistake, _____ The appropriate question tag for the above sentence is :",
     "options": [
       "did he?",
       "doesn't he?",
@@ -1595,7 +1595,7 @@ export default [
     "id": "veo-2019-062-q074",
     "topic": "english",
     "lang": "en",
-    "question": "The girls as well as their teacher",
+    "question": "The girls as well as their teacher _____ left.",
     "options": [
       "has",
       "have",
@@ -1647,7 +1647,7 @@ export default [
     "id": "veo-2019-062-q076",
     "topic": "english",
     "lang": "en",
-    "question": "You've spelt it wrong. There",
+    "question": "You've spelt it wrong. There _____ be another ‘s’.",
     "options": [
       "ought to",
       "will",
@@ -1699,7 +1699,7 @@ export default [
     "id": "veo-2019-062-q078",
     "topic": "english",
     "lang": "en",
-    "question": "The antonym of diligent is",
+    "question": "The antonym of diligent is _____.",
     "options": [
       "hard working",
       "intelligent",
@@ -1855,7 +1855,7 @@ export default [
     "id": "veo-2019-062-q085",
     "topic": "english",
     "lang": "en",
-    "question": "When",
+    "question": "When _____ Titanic was crossing _____ Atlantic, she struck an iceberg.",
     "options": [
       "the, a",
       "a, the",
@@ -1881,7 +1881,7 @@ export default [
     "id": "veo-2019-062-q086",
     "topic": "english",
     "lang": "en",
-    "question": "After a brief speech the Minister",
+    "question": "After a brief speech the Minister _____ the new statue.",
     "options": [
       "disveiled",
       "overveiled",
@@ -1907,7 +1907,7 @@ export default [
     "id": "veo-2019-062-q087",
     "topic": "english",
     "lang": "en",
-    "question": "It is",
+    "question": "It is _____ to go by train than by car.",
     "options": [
       "more cheaper",
       "cheapest",
@@ -1933,7 +1933,7 @@ export default [
     "id": "veo-2019-062-q088",
     "topic": "english",
     "lang": "en",
-    "question": "The wedding has been",
+    "question": "The wedding has been _____ until June.",
     "options": [
       "put on",
       "put off",
@@ -1959,7 +1959,7 @@ export default [
     "id": "veo-2019-062-q089",
     "topic": "english",
     "lang": "en",
-    "question": "If you do not comply",
+    "question": "If you do not comply _____ the traffic regulations you will get _____ trouble _____ the police.",
     "options": [
       "with, into, with",
       "towards, into, with",
@@ -1985,7 +1985,7 @@ export default [
     "id": "veo-2019-062-q090",
     "topic": "english",
     "lang": "en",
-    "question": "The boy looked much",
+    "question": "The boy looked much _____.",
     "options": [
       "relevied",
       "releaved",
