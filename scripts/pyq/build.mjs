@@ -9,6 +9,7 @@ const cfg = JSON.parse(readFileSync(configFile, "utf8"));
 const ML = /[ഀ-ൿ]/;
 const HI = /[\u0900-\u097F]/; // Devanagari (HSA Hindi)
 const AR = /[\u0600-\u06FF]/; // Arabic (HSA Arabic)
+// Devanagari text is Hindi unless the config sets devanagariLang (HSA Sanskrit: "sa").
 // config "replace": [["⟨†⟩", "പ്ല"], …] = glyphs convert.mjs could not map, fixed for the whole paper
 const replaceAll = (s) => (cfg.replace ?? []).reduce((t, [from, to]) => t.split(from).join(to), s);
 const tidy = (s) =>
@@ -75,7 +76,7 @@ for (const q of qs) {
   result.push({
     id: `${cfg.idPrefix}-q${String(q.n).padStart(3, "0")}`,
     topic,
-    lang: ML.test(question + options.join("")) ? "ml" : HI.test(question + options.join("")) ? "hi" : AR.test(question + options.join("")) ? "ar" : "en",
+    lang: ML.test(question + options.join("")) ? "ml" : HI.test(question + options.join("")) ? (cfg.devanagariLang ?? "hi") : AR.test(question + options.join("")) ? "ar" : "en",
     question,
     options,
     answer: "ABCD".indexOf(q.key),

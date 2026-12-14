@@ -1,0 +1,198 @@
+{
+  "title": "Part Time HSA (Sanskrit) / HSA (Sanskrit), 16 Mar 2022 (Question Code 014/2022)",
+  "idPrefix": "hssa-2022-014",
+  "devanagariLang": "sa",
+  "replace": [
+    [
+      "मुर्व्याण्",
+      "मुर्व्यां"
+    ],
+    [
+      "अर्धण्",
+      "अर्धं"
+    ],
+    [
+      "पुत्रार्थण्",
+      "पुत्रार्थं"
+    ],
+    [
+      "यज्ञकर्मण्",
+      "यज्ञकर्मं"
+    ],
+    [
+      "ऋृग्वेदात्",
+      "ऋग्वेदात्"
+    ],
+    [
+      "प्रगृहयम्",
+      "प्रगृह्यम्"
+    ],
+    [
+      "शैद्ररसस्य",
+      "रौद्ररसस्य"
+    ],
+    [
+      "मुच्छकटिकम्",
+      "मृच्छकटिकम्"
+    ],
+    [
+      "हनुमानष्धिमतरत्",
+      "हनुमानब्धिमतरत्"
+    ],
+    [
+      "बह्मास्मि",
+      "ब्रह्मास्मि"
+    ],
+    [
+      "श्रीघरस्य",
+      "श्रीधरस्य"
+    ],
+    [
+      "समख्यते",
+      "समस्यते"
+    ],
+    [
+      "इति रुपं",
+      "इति रूपं"
+    ],
+    [
+      "⟨’⟩",
+      "फ"
+    ]
+  ],
+  "source": {
+    "type": "pyq",
+    "exam": "HSA Sanskrit",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "",
+    "date": "2022-03-16",
+    "paperCode": "014/2022",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-03/qp_1.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2022-03/fky-014_2022.pdf"
+  },
+  "exclude": {
+    "8": "office-holder (Lokpal chairperson)",
+    "9": "2021 current affairs (2032 Olympics host)",
+    "10": "2021 current affairs (Sahitya Akademi award for 2020)",
+    "11": "2021 current affairs (\"recently decided\" Dowry Prohibition Day)",
+    "14": "office-holder (KSEB chairman)",
+    "15": "2021 current affairs (Laureus award)",
+    "85": "the printed line 'पावतिः एष सान्वयः' is garbled and could not be matched to its source verse"
+  },
+  "fixes": {
+    "2": {
+      "fixedOrder": true,
+      "question": "Which of the statement is/are correct about ‘Swadeshabhimani’ newspaper?\n(i) It starts in 1906 Jan. 19\n(ii) Ramakrishna Pillai is the first editor of the newspaper\n(iii) Vakkom Abdul Khader Moulavi is the Managing Editor of the newspaper\n(iv) The newspaper and press were confiscated on September 26, 1910"
+    },
+    "5": {
+      "fixedOrder": true,
+      "question": "Select the statements suited for Kerala Varma Valiya Koyi Thampuram :\n(i) Written the poem Kavi Bharatham\n(ii) Author of the Novel Akbar\n(iii) First Chairman of Travancore text book committee\n(iv) Translates the Aesop Fables to Malayalam"
+    },
+    "6": {
+      "fixedOrder": true,
+      "question": "Which of the following statement is/are correct about ‘AMRUT’?\n(i) Increase the amenity value of cities by developing greenery and well-maintained open spaces\n(ii) Insurance for rural landless households\n(iii) Reduce pollution by switching to public transport\n(iv) Launched in June 2015"
+    },
+    "7": {
+      "fixedOrder": true,
+      "question": "The main feature/s of the state government scheme THALOLAM is/are :\n(i) Venture implemented to provide free treatment to children affected with chronic diseases.\n(ii) To encourage families to live their children within the family set up rather than sending them to orphanages.\n(iii) This scheme has come into effect from January 1st, 2010 onwards.\n(iv) Assisting the care givers of physically and mentally disabled bed-ridden patients."
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "renaissance",
+    "2": "renaissance",
+    "3": "renaissance",
+    "4": "renaissance",
+    "5": "renaissance",
+    "6": "general-knowledge",
+    "7": "general-knowledge",
+    "12": "general-knowledge",
+    "13": "general-knowledge",
+    "16": "pedagogy",
+    "17": "pedagogy",
+    "18": "pedagogy",
+    "19": "pedagogy",
+    "20": "pedagogy",
+    "21": "kavya-nataka",
+    "22": "vyakarana-samasa",
+    "23": "vyakarana-sandhi",
+    "24": "poetics",
+    "25": "literature-history",
+    "26": "kavya-nataka",
+    "27": "poetics",
+    "28": "poetics",
+    "29": "vyakarana-sandhi",
+    "30": "vyakarana-sandhi",
+    "31": "vedanta",
+    "32": "jyotisa",
+    "33": "nyaya",
+    "34": "literature-history",
+    "35": "literature-history",
+    "36": "vyakarana-samasa",
+    "37": "vyakarana-samasa",
+    "38": "poetics",
+    "39": "poetics",
+    "40": "nyaya",
+    "41": "nyaya",
+    "42": "vedanta",
+    "43": "vedanta",
+    "44": "vyakarana-sandhi",
+    "45": "vyakarana-samasa",
+    "46": "literature-history",
+    "47": "literature-history",
+    "48": "kavya-nataka",
+    "49": "kavya-nataka",
+    "50": "poetics",
+    "51": "vyakarana-sandhi",
+    "52": "vyakarana-sandhi",
+    "53": "poetics",
+    "54": "vedanta",
+    "55": "jyotisa",
+    "56": "poetics",
+    "57": "literature-history",
+    "58": "nyaya",
+    "59": "poetics",
+    "60": "poetics",
+    "61": "nyaya",
+    "62": "vedanta",
+    "63": "nyaya",
+    "64": "vedanta",
+    "65": "vyakarana-sandhi",
+    "66": "vyakarana-sandhi",
+    "67": "kavya-nataka",
+    "68": "literature-history",
+    "69": "vedanta",
+    "70": "poetics",
+    "71": "poetics",
+    "72": "kavya-nataka",
+    "73": "jyotisa",
+    "74": "vyakarana-samasa",
+    "75": "vyakarana-samasa",
+    "76": "vyakarana-samasa",
+    "77": "literature-history",
+    "78": "literature-history",
+    "79": "nyaya",
+    "80": "nyaya",
+    "81": "vedanta",
+    "82": "poetics",
+    "83": "vedanta",
+    "84": "vedanta",
+    "86": "poetics",
+    "87": "nyaya",
+    "88": "vyakarana-samasa",
+    "89": "vyakarana-samasa",
+    "90": "vyakarana-sandhi",
+    "91": "poetics",
+    "92": "vedanta",
+    "93": "kavya-nataka",
+    "94": "poetics",
+    "95": "poetics",
+    "96": "literature-history",
+    "97": "nyaya",
+    "98": "poetics",
+    "99": "jyotisa",
+    "100": "poetics"
+  }
+}

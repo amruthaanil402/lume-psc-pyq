@@ -50,6 +50,8 @@ import * as hshiTopics from "./hsahin/topics";
 import { papers as hshiPapers } from "./hsahin/questions";
 import * as hsarTopics from "./hsaarb/topics";
 import { papers as hsarPapers } from "./hsaarb/questions";
+import * as hssaTopics from "./hsasan/topics";
+import { papers as hssaPapers } from "./hsasan/questions";
 
 export const banks = {
   ldc: {
@@ -276,5 +278,14 @@ export const banks = {
     topicGroups: hsarTopics.topicGroups,
     topics: hsarTopics.topics,
     papers: hsarPapers,
+  },
+  "hsa-sanskrit": {
+    id: "hsa-sanskrit",
+    name: "High School Teacher (Sanskrit)",
+    short: "HSA Sanskrit",
+    syllabusRef: hssaTopics.SYLLABUS_REF,
+    topicGroups: hssaTopics.topicGroups,
+    topics: hssaTopics.topics,
+    papers: hssaPapers,
   },
 };

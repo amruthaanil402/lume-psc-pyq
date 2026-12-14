@@ -21,10 +21,13 @@ export const DEV = {
   m: "ा", r: "ी", s: "ी", w: "ु", "þ": "ु", y: "ू", "ÿ": "ू", z: "ू", "¥": "ृ", o: "े", "¡": "ै",
   "|": "ें", "¢": "ैं", t: "ीं", "§": "ं", "¨": "ं", "±": "ँ", "°": "ॅ", "²": "्", "«": "्र", "´": "्र", "ç": "्य",
   "&": "।", $: "", ">": "",
+  // SHREE-DEV7-0708E as set in HSA Sanskrit 014/2022 (checked against the rendered pages)
+  "‘": "म", "¶": "य", "…": "ः", "“": "ङ्ग", "»": "ख्", "Ä": "ञ्", "#": "ञ्च्", L: "ङ", "@": "ऽ", "³": "क्",
+  "œ": "श्व", "ä": "भ्", "¹": "क्व", x: "ु",
 };
 const PRE_I = new Set(["{", "p", "["]); // ि drawn before its cluster
 const PRE_IM = "q"; // िं drawn before its cluster
-const REPH = { "©": "", u: "ी", "}": "े", "ª": "ण्" }; // reph, reph + ी, reph + े, reph + ण्
+const REPH = { "©": "", u: "ी", "}": "े", "ª": "ण्", "£": "ै" }; // £ = reph + ै (SHREE-DEV7-0708E) // reph, reph + ी, reph + े, reph + ण्
 const NUKTA = new Set(["‹", "μ"]); // drawn before the consonant
 
 const CONS = /[\u0915-\u0939\u0958-\u095F]/u;
@@ -81,7 +84,7 @@ export function convertDev(src) {
   const text = out
     .replace(/ाे/g, "ो").replace(/ाै/g, "ौ").replace(/ाॅ/g, "ॉ").replace(/ाें/g, "ों").replace(/ाैं/g, "ौं")
     .replace(/अा/g, "आ").replace(/आे/g, "ओ").replace(/आै/g, "औ").replace(/आॅ/g, "ऑ").replace(/आें/g, "ओं").replace(/आैं/g, "औं")
-    .replace(/्ा/g, "").replace(/अो/g, "ओ").replace(/अौ/g, "औ").replace(/अॉ/g, "ऑ").replace(/एे/g, "ऐ").replace(/।।/g, "॥");
+    .replace(/्ा/g, "").replace(/्ो/g, "े").replace(/्ौ/g, "ै").replace(/्([\u093E-\u094C])/g, "$1").replace(/अो/g, "ओ").replace(/अौ/g, "औ").replace(/अॉ/g, "ऑ").replace(/एे/g, "ऐ").replace(/।।/g, "॥");
   return { text, unknown };
 }
 
