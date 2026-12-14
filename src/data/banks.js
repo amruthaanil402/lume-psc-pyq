@@ -52,6 +52,8 @@ import * as hsarTopics from "./hsaarb/topics";
 import { papers as hsarPapers } from "./hsaarb/questions";
 import * as hssaTopics from "./hsasan/topics";
 import { papers as hssaPapers } from "./hsasan/questions";
+import * as nurseTopics from "./nurse/topics";
+import { papers as nursePapers } from "./nurse/questions";
 
 export const banks = {
   ldc: {
@@ -287,5 +289,14 @@ export const banks = {
     topicGroups: hssaTopics.topicGroups,
     topics: hssaTopics.topics,
     papers: hssaPapers,
+  },
+  "staff-nurse": {
+    id: "staff-nurse",
+    name: "Staff Nurse",
+    short: "Staff Nurse",
+    syllabusRef: nurseTopics.SYLLABUS_REF,
+    topicGroups: nurseTopics.topicGroups,
+    topics: nurseTopics.topics,
+    papers: nursePapers,
   },
 };

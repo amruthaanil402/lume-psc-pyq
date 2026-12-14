@@ -65,7 +65,7 @@ export const examGroups = [
           { id: "hsa-kannada", name: "Kannada", ml: "കന്നഡ", status: "soon" },
         ],
       },
-      { id: "staff-nurse", name: "Staff Nurse", ml: "സ്റ്റാഫ് നഴ്സ്", status: "soon" },
+      { id: "staff-nurse", name: "Staff Nurse", ml: "സ്റ്റാഫ് നഴ്സ്", status: "live" },
       { id: "jhi", name: "Junior Health Inspector", ml: "ജൂനിയർ ഹെൽത്ത് ഇൻസ്പെക്ടർ", status: "soon" },
       { id: "pharmacist", name: "Pharmacist", ml: "ഫാർമസിസ്റ്റ്", status: "soon" },
       { id: "kseb-se", name: "KSEB Sub Engineer", ml: "കെ.എസ്.ഇ.ബി. സബ് എഞ്ചിനീയർ", status: "soon" },
