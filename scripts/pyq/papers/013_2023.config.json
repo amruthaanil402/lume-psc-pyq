@@ -1,0 +1,452 @@
+{
+  "title": "Sub Engineer (Electrical), Kerala State Electricity Board Ltd, Cat. 553/2021, 10 Feb 2023 (Question Code 013/2023)",
+  "idPrefix": "kse-2023-013",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "KSEB Sub Engineer",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "553/2021",
+    "date": "2023-02-10",
+    "paperCode": "013/2023",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-02/013_2023_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2023-03/fky-13-23.pdf"
+  },
+  "exclude": {
+    "14": "disputable key: induction watt-hour meters are affected by frequency changes; the key says they are free from frequency error",
+    "17": "deleted by the PSC",
+    "38": "deleted by the PSC",
+    "44": "deleted by the PSC",
+    "45": "deleted by the PSC",
+    "50": "deleted by the PSC",
+    "51": "deleted by the PSC",
+    "60": "deleted by the PSC",
+    "72": "disputable key: reducing the anode voltage to zero does turn an SCR off (anode current falls below the holding current); the key says none of the options",
+    "79": "disputable key: both Timer 0 and Timer 1 of the 8051 can run as 16-bit timers (mode 1); the key says Timer 1 only",
+    "92": "needs the circuit figure",
+    "94": "deleted by the PSC"
+  },
+  "fixes": {
+    "1": {
+      "question": "Which of the following statements are TRUE about the resistance of a material?\n(i) Resistance varies directly as its area of cross section\n(ii) Resistance varies inversely as the length of the material\n(iii) Resistance does not depend on the nature of the material\n(iv) Resistance depends on the temperature of the material",
+      "fixedOrder": true
+    },
+    "2": {
+      "question": "Which of the following is NOT a good conductor of electricity?"
+    },
+    "3": {
+      "question": "The SI unit of Electrical Conductivity is:"
+    },
+    "4": {
+      "question": "Two wires A and B have the same cross section and are made of the same material. Resistance of A is 600 Ω and Resistance of B is 200 Ω. The number of times of A is longer than B is:"
+    },
+    "5": {
+      "question": "If two identical 4A, 2 Ω Norton equivalent circuits are connected in parallel with like polarity to like, the combined Norton equivalent circuit is:"
+    },
+    "6": {
+      "question": "The Superposition theorem is essentially based on the concept of:"
+    },
+    "7": {
+      "question": "One Kilowatt hour of electrical energy equals:"
+    },
+    "8": {
+      "question": "Two similar electric charges of 1 Coulomb each are placed 1 meter apart in air. Force of repulsion between them would be nearly:"
+    },
+    "9": {
+      "question": "If a dielectric slab of thickness 6 mm and εr = 5 is inserted between the plates of an air capacitor with plate separation of 8 mm, it’s capacitance is :"
+    },
+    "10": {
+      "question": "A capacitor that stores a charge of 0.2 Coulombs at 10 volts has a capacitance of:"
+    },
+    "11": {
+      "question": "Permeability in a magnetic circuit corresponds to _____ in an Electric Circuit."
+    },
+    "12": {
+      "question": "The lifting power of an electromagnet depends on:",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Which of the following instruments are equally accurate on dc as well as ac circuits?"
+    },
+    "14": {
+      "question": "Induction watt hour meters are free from:"
+    },
+    "15": {
+      "question": "The RMS value of a half wave rectified current is 5A, it’s value for full wave rectification would be:"
+    },
+    "16": {
+      "question": "The reactance offered by a capacitor to alternating current of frequency 50 Hz is 20 Ω. If the frequency is increased to 100 Hz reactance becomes:"
+    },
+    "17": {
+      "question": "Which of the following is NOT considered a fixed cost while calculating the cost of electric power generation?"
+    },
+    "18": {
+      "question": "If power factor is unity, the reactive power is:"
+    },
+    "19": {
+      "question": "In a series RLC circuit, R = 100 Ω, XL = 300 Ω, XC = 200 Ω. The phase angle of the circuit is:"
+    },
+    "20": {
+      "question": "In an ac circuit, the ratio of KW/KVA represents:"
+    },
+    "21": {
+      "question": "Speed/time curve for electric trains for city service does not have:"
+    },
+    "22": {
+      "question": "While considering train movement crest speed is the:"
+    },
+    "23": {
+      "question": "Magnetic materials are heated with the help of:"
+    },
+    "24": {
+      "question": "During regenerative braking of electric motors:"
+    },
+    "25": {
+      "question": "The advantage of corona effect in transmission line is that:"
+    },
+    "26": {
+      "question": "The sag of transmission line is least affected by:"
+    },
+    "27": {
+      "question": "An interconnector between two generating stations facilitates to:"
+    },
+    "28": {
+      "question": "The string efficiency of a suspension type insulator can be increased by:",
+      "fixedOrder": true
+    },
+    "29": {
+      "question": "Volume of copper required for an ac transmission line is inversely proportional to:"
+    },
+    "30": {
+      "question": "Sheaths are used in underground cables to:",
+      "fixedOrder": true
+    },
+    "31": {
+      "question": "Which of the following expressions depicts the diversity factor?"
+    },
+    "32": {
+      "question": "Which of the following is NOT a Non Conventional energy source?"
+    },
+    "33": {
+      "question": "Which of the following methods is an electrical storage method of solar energy?"
+    },
+    "34": {
+      "question": "Impedance relay is used for the protection of:"
+    },
+    "35": {
+      "question": "On which of the following effects of electric current, a fuse operates?"
+    },
+    "36": {
+      "question": "Which of the following circuit breakers are most suitable for the voltage 765 KV?"
+    },
+    "37": {
+      "question": "Deflection torque in a measuring instrument:",
+      "fixedOrder": true
+    },
+    "38": {
+      "question": "Due to phase error energy meter will read:",
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "The scale of a ammeter is uniform. Its type is:"
+    },
+    "40": {
+      "question": "Which of the following bridge is used for the measurement of dielectric loss?"
+    },
+    "41": {
+      "question": "In two – wattmeter method of power measurement, one of the wattmeter shows negative reading when the load power factor angle is:"
+    },
+    "42": {
+      "question": "The current passing through a 10 Ω resistance is given by I = 4 + 2√2 sin 314t A. This current is measured by Permanent magnet moving coil meter is:"
+    },
+    "43": {
+      "question": "Voltages V₁ = 5 sin ωt and V₂ = 10 sin ωt are connected to X and Y terminals of a CRO respectively. What is the shape of figure seen on the CRO?"
+    },
+    "44": {
+      "question": "In a digital voltmeter, the oscillator frequency is 500 KHz. The ramp voltage falls from 8V to V in 25ms. What is the number of pulses counted by the counter?"
+    },
+    "45": {
+      "question": "Hall effect transducers are used for measuring:"
+    },
+    "46": {
+      "question": "As per the recommendation of ISI the number of outlets are permitted in a power circuit:"
+    },
+    "47": {
+      "question": "The SI unit of Luminance is:"
+    },
+    "48": {
+      "question": "A source of light of 1000 Candelas is situated 5 m above a working surface. Calculate the illuminance directly below the source in Lux:"
+    },
+    "49": {
+      "question": "A fluorescent tube can be operated on:",
+      "fixedOrder": true
+    },
+    "50": {
+      "question": "In which type of wiring vulcanized Indian rubber and polyvinyl chloride insulated wires are used as conductor?"
+    },
+    "51": {
+      "question": "The loop earth wire shall be of size less than:"
+    },
+    "52": {
+      "question": "What is the maximum length of the flexible conduit in the motor installation?"
+    },
+    "53": {
+      "question": "The Armature resistance of a 4-Pole Wave wound DC machine is 0.08 Ω. If the armature is rewound as Lap winding. What is the armature resistance?"
+    },
+    "54": {
+      "question": "In three point starter, the overload release coil operate, if _____ current increases beyond set limit."
+    },
+    "55": {
+      "question": "What is the shape of armature flux in DC machine due to armature reaction?"
+    },
+    "56": {
+      "question": "A DC series motor is running at rated speed. If the field winding is short circuited then the motor will",
+      "fixedOrder": true
+    },
+    "57": {
+      "question": "A transformer is a",
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "Which winding structure require more insulation?",
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "If the load power factor of transformer is 0.85 lagging, then its primary power factor is:"
+    },
+    "60": {
+      "question": "The ratio error of a current transformer mainly depends on:",
+      "fixedOrder": true
+    },
+    "61": {
+      "question": "Skewing of squirrel cage rotor bars does not eliminate:"
+    },
+    "62": {
+      "question": "Slip ring induction motor has _____ excitation current and _____ full load power factor as compared to squirrel cage induction motor."
+    },
+    "63": {
+      "question": "The supply voltage to a induction motor is 192V instead of 240V. Determine reduction in starting current in percentage:"
+    },
+    "64": {
+      "question": "Two identical alternators each are rated for 25 MVA, 11 KV having a sub transient reactance of 10% are connected in parallel. The short circuit level at the bus bar is:"
+    },
+    "65": {
+      "question": "In a synchronous generator ratio of short circuit current to open circuit voltage is:"
+    },
+    "66": {
+      "question": "A Synchronous motor is said to be over excited when it is operated at _____ power factor."
+    },
+    "67": {
+      "question": "Reluctance motor is basically:"
+    },
+    "68": {
+      "question": "The step angle of the stepper motor is 5°. If the stepping frequency is 3600 pulses per second, then the shaft speed will be:"
+    },
+    "69": {
+      "question": "When a UJT is used for triggering an SCR, the wave shape of the voltage obtained from the UJT circuit is a:"
+    },
+    "70": {
+      "question": "TRIAC is a:"
+    },
+    "71": {
+      "question": "Choose the correct statement:"
+    },
+    "72": {
+      "question": "An SCR is turned off by:",
+      "fixedOrder": true
+    },
+    "73": {
+      "question": "The load voltage of a chopper can be controlled by varying the:"
+    },
+    "74": {
+      "question": "Which of the device converts the AC supply of one frequency into an AC supply of a different frequency?"
+    },
+    "75": {
+      "question": "The SMPS working is based on:"
+    },
+    "76": {
+      "question": "One of the basic requirements of servo motor is that it must produce high torque at all:"
+    },
+    "77": {
+      "question": "Register of microprocessor which keeps track of the execution of program and which contain the memory address of next instruction to be executed is called:"
+    },
+    "78": {
+      "question": "What is the size of RAM and ROM in 8051 microcontroller?"
+    },
+    "79": {
+      "question": "Which of the timer can operate in the 16 bit condition?",
+      "fixedOrder": true
+    },
+    "80": {
+      "question": "The programmable logic controller is classified into:"
+    },
+    "81": {
+      "question": "Which of the following are the components of process automation?",
+      "fixedOrder": true
+    },
+    "82": {
+      "question": "Distributed control system is _____ system.",
+      "fixedOrder": true
+    },
+    "83": {
+      "question": "Which of the following is a correct statement?",
+      "fixedOrder": true
+    },
+    "84": {
+      "question": "How many levels are present in Distributed Control System manufacturing?"
+    },
+    "85": {
+      "question": "The band gap of Silicon at room temperature is:"
+    },
+    "86": {
+      "question": "The emitter of a transistor is generally heavily doped because it:"
+    },
+    "87": {
+      "question": "Ripple frequency of the output wave form of a full-wave rectifier when fed with a 50 Hz sine wave is:"
+    },
+    "88": {
+      "question": "A zener diode, when used in voltage stabilization circuits, it is biased in:"
+    },
+    "89": {
+      "question": "Regulator IC 7905 provides regulated output voltage equal to:"
+    },
+    "90": {
+      "question": "A network that shifts a waveform to a different DC level, without changing the appearance of the applied signal:"
+    },
+    "91": {
+      "question": "Which of the following multivibrator is called the flip-flop?",
+      "fixedOrder": true
+    },
+    "93": {
+      "question": "Two amplifiers are connected in series (cascaded). The first amplifier has a voltage gain of 12 and the second has a voltage gain of 15. Find the output ac signal if the input signal is 0.05 volt:"
+    },
+    "94": {
+      "question": "How many types of coupling methods are there in a single stage transistor amplifier?"
+    },
+    "95": {
+      "question": "Consider the following statements:\n1. A schmitt trigger circuit can be emitter-coupled-bi-stable circuit.\n2. Schmitt trigger circuit exhibits hysteresis phenomenon.\n3. The output of a Schmitt trigger will be triangular if the input is square wave. Which of these statements are correct?",
+      "fixedOrder": true
+    },
+    "96": {
+      "question": "Op-Amp performs which type of mathematical operations?",
+      "fixedOrder": true
+    },
+    "97": {
+      "question": "What is the value is to be considered for a don’t care condition?"
+    },
+    "98": {
+      "question": "In a J-K flip-flop, if J=K the resulting flip-flop is known as:"
+    },
+    "99": {
+      "question": "Ripple counter also called:"
+    },
+    "100": {
+      "question": "Based on how data is entered or shifted out, shift registers are classified into _____ categories."
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "fundamentals",
+    "2": "fundamentals",
+    "3": "fundamentals",
+    "4": "fundamentals",
+    "5": "fundamentals",
+    "6": "fundamentals",
+    "7": "fundamentals",
+    "8": "fundamentals",
+    "9": "fundamentals",
+    "10": "fundamentals",
+    "11": "fundamentals",
+    "12": "fundamentals",
+    "13": "measurements",
+    "14": "measurements",
+    "15": "fundamentals",
+    "16": "fundamentals",
+    "17": "power-systems",
+    "18": "power-systems",
+    "19": "fundamentals",
+    "20": "power-systems",
+    "21": "power-systems",
+    "22": "power-systems",
+    "23": "power-systems",
+    "24": "power-systems",
+    "25": "power-systems",
+    "26": "power-systems",
+    "27": "power-systems",
+    "28": "power-systems",
+    "29": "power-systems",
+    "30": "power-systems",
+    "31": "power-systems",
+    "32": "power-systems",
+    "33": "power-systems",
+    "34": "power-systems",
+    "35": "power-systems",
+    "36": "power-systems",
+    "37": "measurements",
+    "38": "measurements",
+    "39": "measurements",
+    "40": "measurements",
+    "41": "measurements",
+    "42": "measurements",
+    "43": "measurements",
+    "44": "measurements",
+    "45": "measurements",
+    "46": "measurements",
+    "47": "measurements",
+    "48": "measurements",
+    "49": "measurements",
+    "50": "measurements",
+    "51": "measurements",
+    "52": "measurements",
+    "53": "machines",
+    "54": "machines",
+    "55": "machines",
+    "56": "machines",
+    "57": "machines",
+    "58": "machines",
+    "59": "machines",
+    "60": "machines",
+    "61": "machines",
+    "62": "machines",
+    "63": "machines",
+    "64": "machines",
+    "65": "machines",
+    "66": "machines",
+    "67": "machines",
+    "68": "machines",
+    "69": "power-electronics",
+    "70": "power-electronics",
+    "71": "power-electronics",
+    "72": "power-electronics",
+    "73": "power-electronics",
+    "74": "power-electronics",
+    "75": "power-electronics",
+    "76": "power-electronics",
+    "77": "power-electronics",
+    "78": "power-electronics",
+    "79": "power-electronics",
+    "80": "power-electronics",
+    "81": "power-electronics",
+    "82": "power-electronics",
+    "83": "power-electronics",
+    "84": "power-electronics",
+    "85": "electronics",
+    "86": "electronics",
+    "87": "electronics",
+    "88": "electronics",
+    "89": "electronics",
+    "90": "electronics",
+    "91": "electronics",
+    "92": "electronics",
+    "93": "electronics",
+    "94": "electronics",
+    "95": "electronics",
+    "96": "electronics",
+    "97": "electronics",
+    "98": "electronics",
+    "99": "electronics",
+    "100": "electronics"
+  }
+}

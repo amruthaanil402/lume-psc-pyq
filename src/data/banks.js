@@ -58,6 +58,8 @@ import * as jhiTopics from "./jhi/topics";
 import { papers as jhiPapers } from "./jhi/questions";
 import * as pharmacistTopics from "./pharmacist/topics";
 import { papers as pharmacistPapers } from "./pharmacist/questions";
+import * as ksebTopics from "./kseb/topics";
+import { papers as ksebPapers } from "./kseb/questions";
 
 export const banks = {
   ldc: {
@@ -320,5 +322,14 @@ export const banks = {
     topicGroups: pharmacistTopics.topicGroups,
     topics: pharmacistTopics.topics,
     papers: pharmacistPapers,
+  },
+  "kseb-se": {
+    id: "kseb-se",
+    name: "KSEB Sub Engineer",
+    short: "KSEB Sub Engineer",
+    syllabusRef: ksebTopics.SYLLABUS_REF,
+    topicGroups: ksebTopics.topicGroups,
+    topics: ksebTopics.topics,
+    papers: ksebPapers,
   },
 };

@@ -1,0 +1,451 @@
+{
+  "title": "Sub-Engineer (Local Self Government, Electricity wing of Thrissur), Cat. 770/2025, 3 Aug 2026 (Question Code 074/2026)",
+  "idPrefix": "kse-2026-074",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Sub Engineer (Thrissur Electricity Wing)",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "770/2025",
+    "date": "2026-08-03",
+    "paperCode": "074/2026",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-08/74-26%20%28Set-A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-08/final_answer_key.pdf"
+  },
+  "exclude": {
+    "32": "needs the op-amp circuit figure",
+    "35": "deleted by the PSC",
+    "71": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "72": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "73": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "74": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "75": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "76": "deleted by the PSC",
+    "77": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "78": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "79": "television and communication engineering, outside the KSEB Sub Engineer syllabus",
+    "80": "television and communication engineering, outside the KSEB Sub Engineer syllabus"
+  },
+  "fixes": {
+    "1": {
+      "question": "The distance between two magnetic poles is doubled and their pole strengths are also doubled. The force between them is"
+    },
+    "2": {
+      "question": "The strength of an electromagnet is determined by",
+      "fixedOrder": true
+    },
+    "3": {
+      "question": "A capacitor of 10 μF charged to 400 V is connected in parallel with another capacitor of 5 μF capacitance and charged to 100 V. The common potential is"
+    },
+    "4": {
+      "question": "When the relative permeability of a material is much greater than one, it is",
+      "fixedOrder": true
+    },
+    "5": {
+      "question": "A resistor of 6 Ω is connected in series with parallel combination of a number of resistors, each of 6 Ω. If the total resistance of the circuit is 7 Ω. The number of resistors in parallel is"
+    },
+    "6": {
+      "question": "In any electrical network, the algebraic sum of the currents meeting at a point is zero. The statement is associated with"
+    },
+    "7": {
+      "question": "A circuit has inductance of 3 H. If the circuit current changes at the rate of 15 A/second. Then self induced e.m.f. is"
+    },
+    "8": {
+      "question": "A heater coil rated at 1000 W 200 V is connected to 100 V. Power consumed is"
+    },
+    "9": {
+      "question": "A conductor of length 2 meter moves at right angle to a uniform magnetic field of flux density 1.2 Weber/meter square with a velocity of 30 meter/second. The induced e.m.f. when the conductor moves at an angle of 30 degree to the direction of field is"
+    },
+    "10": {
+      "question": "A capacitor opposes",
+      "fixedOrder": true
+    },
+    "11": {
+      "question": "The input ac supply commonly used in a regulated power supply is"
+    },
+    "12": {
+      "question": "LVDT is used to measure"
+    },
+    "13": {
+      "question": "The basic blocks of a DC power supplies are",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "A fuse protects against"
+    },
+    "15": {
+      "question": "For proper transistor operation, the Emitter-Base junction should be _______ and the Collector-Base junction to be __________."
+    },
+    "16": {
+      "question": "Thermal runaway is mainly caused by"
+    },
+    "17": {
+      "question": "The main purpose of an optocoupler is"
+    },
+    "18": {
+      "question": "Heat in induction heating is produced by"
+    },
+    "19": {
+      "question": "Biasing sets the transistor operating point near the middle of the"
+    },
+    "20": {
+      "question": "Online UPS provides"
+    },
+    "21": {
+      "question": "What tool is used to check if a circuit is energized without making physical contact with the wire?"
+    },
+    "22": {
+      "question": "What does the “Lockout/Tagout” (LOTO) safety procedure prevent?"
+    },
+    "23": {
+      "question": "In a purely capacitive circuit, the alternating voltage _______ the alternating current by 90°."
+    },
+    "24": {
+      "question": "What is the immediate primary consequence of connecting two batteries with different voltage ratings in parallel?",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "An electric scooter needs a 36 V battery pack using standard 3.6 V lithium-ion cells. Each cell has a capacity of 2.5 Ah. If the scooter requires a total pack capacity of 10 Ah, what is the exact total number of individual cells needed to build this pack?"
+    },
+    "26": {
+      "question": "If a sinusoidal ac voltage has a peak value of 100 V, what is its approximate Root-mean-Square (RMS) voltage?"
+    },
+    "27": {
+      "question": "For the ac voltage wave v = 200 sin(314 t), what is the average voltage evaluated over a single half-cycle?"
+    },
+    "28": {
+      "question": "A balanced delta load has an impedance of 10 Ω per phase and is connected to a 3-phase line voltage of 200 V. What is the line current?"
+    },
+    "29": {
+      "question": "For a waveform, the RMS voltage is 12 V and the half-cycle average voltage is 9 V. What is the form factor of this specific waveform?"
+    },
+    "30": {
+      "question": "A capacitive reactance of 10 Ω is operating on a 50 Hz system line. If the line frequency changes to 100 Hz, what is the new capacitive reactance value?"
+    },
+    "31": {
+      "question": "The slew rate of an operational amplifier is defined as the"
+    },
+    "32": {
+      "question": "Find the output voltage (V out ) when the input voltage (V in ) is 2V. +15V V in V out –15V – +"
+    },
+    "33": {
+      "question": "The output of an op-amp differentiator circuit for a sine wave input is"
+    },
+    "34": {
+      "question": "Which of the following is an application of a Schmitt trigger circuit?"
+    },
+    "35": {
+      "question": "How many comparators are required for a flash-type Analog-to-Digital converter (ADC)?",
+      "fixedOrder": true
+    },
+    "36": {
+      "question": "In a Phase-locked loop (PLL), the range of frequencies over which the PLL can maintain lock with the incoming signal is called"
+    },
+    "37": {
+      "question": "Identify the 555-timer pin that should be connected to power supply (+Vcc) when left unused to maintain normal operation."
+    },
+    "38": {
+      "question": "Which principle specifies the necessary condition for sustained oscillations in a linear sinusoidal oscillator?"
+    },
+    "39": {
+      "question": "Which of the following is a non-sinusoidal oscillator?"
+    },
+    "40": {
+      "question": "Among the following, which oscillator has the greatest frequency stability?"
+    },
+    "41": {
+      "question": "In a full wave rectifier circuit, what is the primary purpose of adding a capacitor filter across the output load?"
+    },
+    "42": {
+      "question": "Which power electronic device is structurally equivalent to two SCR connected in inverse parallel, making it ideal for ac power control?"
+    },
+    "43": {
+      "question": "Which protective device detects leakage current and disconnects the supply?"
+    },
+    "44": {
+      "question": "An SCR can be turned on by"
+    },
+    "45": {
+      "question": "In a UJT relaxation oscillator, the frequency of oscillation mainly depends upon"
+    },
+    "46": {
+      "question": "Two identical diodes are used in a center tapped full wave rectifier. If one diode becomes open circuited, the output will behave like"
+    },
+    "47": {
+      "question": "In a plate earthing system, adding water around the earth pit mainly helps to"
+    },
+    "48": {
+      "question": "An electric iron and a water heater cause the fuse to blow whenever they are operated simultaneously. The most likely reason is"
+    },
+    "49": {
+      "question": "A DPST switch is commonly used when it is necessary to"
+    },
+    "50": {
+      "question": "An IGBT is selected instead of an SCR for a high frequency switching application mainly because"
+    },
+    "51": {
+      "question": "Convert hexadecimal number 2A2 to decimal number."
+    },
+    "52": {
+      "question": "The 5 bit Gray code representation of the binary 10111 is"
+    },
+    "53": {
+      "question": "The Boolean function A + BC is a reduced form of"
+    },
+    "54": {
+      "question": "The Carry flag (CY) is located at which exact bit position inside the Program Status Word register?"
+    },
+    "55": {
+      "question": "Why are Schottky transistor preferred over normal bipolar transistors in digital logic circuits like TTL?"
+    },
+    "56": {
+      "question": "How many address lines and data lines are required for a memory chip designed as 4K × 16?"
+    },
+    "57": {
+      "question": "A flip flop has its input T tied steadily to logic 1. If a continuous clock signal with a frequency of f is applied, what will be the frequency of the output signal at Q?"
+    },
+    "58": {
+      "question": "A digital design requires a 3 input AND gate, but only 2 input NAND gates are available in the inventory. What is the minimum number of 2 input NAND gates required to build this 3 input AND gate logic function ?"
+    },
+    "59": {
+      "question": "Why does a standard SRAM cell maintain its data state indefinitely as long as power is applied without requiring any refresh operations?"
+    },
+    "60": {
+      "question": "A digital designer interfaces a 5 V CMOS gate to drive a standard 5 V TTL gate. The voltage specifications are as follows : CMOS : VOH(min) = 4.4 V, VOL(max) = 0.3 V; TTL : VIH(min) = 2.0 V, VIL(max) = 0.8 V. What is the low level noise margin VNL for this interfacing configuration ?"
+    },
+    "61": {
+      "question": "If the armature winding of an alternator is short-pitched by an angle of 30° the Pitch factors is"
+    },
+    "62": {
+      "question": "In the Torque (T) v/s slip (s) characteristics of a Three phase induction motor, the unstable region is where"
+    },
+    "63": {
+      "question": "Kramer system of speed control is used only for"
+    },
+    "64": {
+      "question": "For the rotor of a double-cage induction motor"
+    },
+    "65": {
+      "question": "Property of ferromagnetic materials to change its shape or dimensions when it is subjected to cycle of magnetization is called"
+    },
+    "66": {
+      "question": "The critical field resistance in a DC shunt generator is",
+      "fixedOrder": true
+    },
+    "67": {
+      "question": "The fact that a single-phase induction motor is not self-starting can be well demonstrated by",
+      "fixedOrder": true
+    },
+    "68": {
+      "question": "The maximum load torque a synchronous motor can develop at rated voltage and frequency without losing synchronism is"
+    },
+    "69": {
+      "question": "When a 3 phase alternator is synchronized with existing busbar using three dark lamp method, the higher flickering frequency of the lamps indicates"
+    },
+    "70": {
+      "question": "When ideal transformer is on no-load the angle between primary current and input voltage phasors is",
+      "fixedOrder": true
+    },
+    "71": {
+      "question": "A specific colour is represented by the primary colour voltages: Red = 0.7 volts, Green = 0.2 volts and Blue = 0.5 volts. Which of the following statements is correct regarding this colour?"
+    },
+    "72": {
+      "question": "Consider the following statements regarding colour picture tubes :\nI. delta-gun picture tube employs three separate electron guns, one for each colour signal. The guns are positioned at the vertices of an equilateral triangle and are tilted inward toward the tube axis.\nII. a Trinitron picture tube employs a single electron-gun assembly with three in-line cathodes and the phosphors on the screen are arranged as vertical strips. Which of the following is correct?",
+      "fixedOrder": true
+    },
+    "73": {
+      "question": "In a Pal-d colour television receiver, which of the following statements correctly describes the nature of the signals present at the outputs of the adder and subtractor matrix circuits?",
+      "fixedOrder": true
+    },
+    "74": {
+      "question": "Which of the following correctly represents the signal flow in a satellite television receiving system from transmission to display?"
+    },
+    "75": {
+      "question": "Which of the following correctly differentiates maTV and caTV systems based on their typical area of coverage?"
+    },
+    "76": {
+      "question": "Consider the following statements regarding modulation :\nI. In amplitude modulation, the rate at which the carrier amplitude varies is determined by the frequency of the modulating signal.\nII. In frequency modulation, the rate at which the carrier frequency varies is determined by the frequency of the modulating signal. Which of the following is correct?",
+      "fixedOrder": true
+    },
+    "77": {
+      "question": "In a Frequency modulation system, a 500 Hz modulating signal with an amplitude of 1.6 V produces a modulation index of 50. If the modulating frequency drops to 200 Hz and the amplitude increases to 3.2 V, the resulting maximum frequency deviation and the new modulation index are respectively"
+    },
+    "78": {
+      "question": "Fill in the blanks with the correct option : The signal obtained by sampling a continuous analog waveform is represented using __________. If these samples are further quantized and encoded into a binary digital bit stream, the system is referred to as __________."
+    },
+    "79": {
+      "question": "Consider the following statements.\nI. Thermal noise is caused by the random vibration of charge carriers as a function of temperature.\nII. Shot noise disappears when a steady dc current is established in a device.\nIII. Transit time noise is negligible at low frequencies and becomes significant at high frequencies. Which of the following is true about these statements?",
+      "fixedOrder": true
+    },
+    "80": {
+      "question": "Which of the following statements best defines the radiation resistance of an antenna?"
+    },
+    "81": {
+      "question": "Energy meter is an example of"
+    },
+    "82": {
+      "question": "Three-phase power can be measured using",
+      "fixedOrder": true
+    },
+    "83": {
+      "question": "The essential elements of an electronic instrument are",
+      "fixedOrder": true
+    },
+    "84": {
+      "question": "TOD meter stands for"
+    },
+    "85": {
+      "question": "Find the multiplying factor of a shunt of 500 ohm resistance used with ammeter of 1500 ohm resistance."
+    },
+    "86": {
+      "question": "Dual trace CRO uses"
+    },
+    "87": {
+      "question": "A triangle waveshape is obtained by"
+    },
+    "88": {
+      "question": "Which parameter is critical for avoiding aliasing in data acquisition?"
+    },
+    "89": {
+      "question": "Current transformer (CT) is used to"
+    },
+    "90": {
+      "question": "Synchroscope is used for"
+    },
+    "91": {
+      "question": "What is the bit size of the DPTR register in the 8051 microcontroller?"
+    },
+    "92": {
+      "question": "Which of the following is the general-purpose of RAM area in 8051 microcontroller?"
+    },
+    "93": {
+      "question": "Which flag in the PSW register of 8051 is set when a carry is generated from bit 3 to bit 4 during an arithmetic operation?"
+    },
+    "94": {
+      "question": "An 8051 microcontroller has its EA pin tied to ground. During an instruction fetch, from which memory space will the microcontroller retrieve the opcode ?"
+    },
+    "95": {
+      "question": "Which type of output latch is associated with each port pin of 8051?"
+    },
+    "96": {
+      "question": "In an 8051 microcontroller, how the Timer 1 functions when it is programmed to operate in mode 3?"
+    },
+    "97": {
+      "question": "The crystal frequency of an 8051 microcontroller is 12 MHz. What will be the baud rate if the serial port is configured to operate in Mode 0 ?"
+    },
+    "98": {
+      "question": "Which of the following ‘instruction – addressing mode’ combination is correct?"
+    },
+    "99": {
+      "question": "Which register in 8051 microcontroller does not have an internal address?"
+    },
+    "100": {
+      "question": "Immediately following a hardware reset, what value is automatically loaded into the 8051 port latches?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "fundamentals",
+    "2": "fundamentals",
+    "3": "fundamentals",
+    "4": "fundamentals",
+    "5": "fundamentals",
+    "6": "fundamentals",
+    "7": "fundamentals",
+    "8": "fundamentals",
+    "9": "fundamentals",
+    "10": "fundamentals",
+    "11": "electronics",
+    "12": "measurements",
+    "13": "electronics",
+    "14": "measurements",
+    "15": "electronics",
+    "16": "electronics",
+    "17": "electronics",
+    "18": "power-systems",
+    "19": "electronics",
+    "20": "power-electronics",
+    "21": "measurements",
+    "22": "measurements",
+    "23": "fundamentals",
+    "24": "fundamentals",
+    "25": "fundamentals",
+    "26": "fundamentals",
+    "27": "fundamentals",
+    "28": "fundamentals",
+    "29": "fundamentals",
+    "30": "fundamentals",
+    "31": "electronics",
+    "32": "electronics",
+    "33": "electronics",
+    "34": "electronics",
+    "35": "electronics",
+    "36": "electronics",
+    "37": "electronics",
+    "38": "electronics",
+    "39": "electronics",
+    "40": "electronics",
+    "41": "electronics",
+    "42": "power-electronics",
+    "43": "measurements",
+    "44": "power-electronics",
+    "45": "power-electronics",
+    "46": "electronics",
+    "47": "power-systems",
+    "48": "measurements",
+    "49": "measurements",
+    "50": "power-electronics",
+    "51": "electronics",
+    "52": "electronics",
+    "53": "electronics",
+    "54": "power-electronics",
+    "55": "electronics",
+    "56": "electronics",
+    "57": "electronics",
+    "58": "electronics",
+    "59": "electronics",
+    "60": "electronics",
+    "61": "machines",
+    "62": "machines",
+    "63": "machines",
+    "64": "machines",
+    "65": "fundamentals",
+    "66": "machines",
+    "67": "machines",
+    "68": "machines",
+    "69": "machines",
+    "70": "machines",
+    "71": "electronics",
+    "72": "electronics",
+    "73": "electronics",
+    "74": "electronics",
+    "75": "electronics",
+    "76": "electronics",
+    "77": "electronics",
+    "78": "electronics",
+    "79": "electronics",
+    "80": "electronics",
+    "81": "measurements",
+    "82": "measurements",
+    "83": "measurements",
+    "84": "measurements",
+    "85": "measurements",
+    "86": "measurements",
+    "87": "electronics",
+    "88": "measurements",
+    "89": "measurements",
+    "90": "measurements",
+    "91": "power-electronics",
+    "92": "power-electronics",
+    "93": "power-electronics",
+    "94": "power-electronics",
+    "95": "power-electronics",
+    "96": "power-electronics",
+    "97": "power-electronics",
+    "98": "power-electronics",
+    "99": "power-electronics",
+    "100": "power-electronics"
+  }
+}
