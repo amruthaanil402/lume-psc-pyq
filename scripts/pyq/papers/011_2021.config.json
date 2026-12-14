@@ -1,0 +1,476 @@
+{
+  "title": "Junior Health Inspector Gr II (Health Services), Cat. 172/2019–175/2019, 421/2019, 12 Jan 2021 (Question Code 011/2021)",
+  "idPrefix": "jhi-2021-011",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Junior Health Inspector",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "provisional",
+    "category": "172/2019, 173/2019, 174/2019, 175/2019, 421/2019",
+    "date": "2021-01-12",
+    "paperCode": "011/2021",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/011_2021_set_a.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-01/provisional_answer_key__junior_health_inspector_grii_.pdf"
+  },
+  "exclude": {
+    "20": "pre-2024 current affairs (COVID-19 drugs, 2021)",
+    "28": "dated key: the International Day for Disaster Risk Reduction has been on 13 October since 2009",
+    "29": "disputable key: current first-aid guidance advises against trying to drain water from a drowning victim",
+    "44": "disputable key: Community Health Centres also provide primary health care",
+    "49": "pre-2024 current affairs (World Health Day 2020 theme)",
+    "57": "disputable key: 'redox pond' is not a recognised name for an oxidation pond",
+    "62": "disputable key: television is an audio-visual aid, but the key says 'all of the above'",
+    "76": "disputable key: the 73rd Amendment (introduced as the 72nd Amendment Bill)",
+    "78": "pre-2024 current affairs (COVID-19 'SMS' campaign)",
+    "80": "disputable key: the Epidemic Diseases Act was amended by an ordinance in April 2020 and by an Act in September 2020"
+  },
+  "fixes": {
+    "1": {
+      "question": "The true nerve of hearing which is the portion of auditory nerve."
+    },
+    "2": {
+      "question": "The average life span of RBC"
+    },
+    "3": {
+      "question": "The organ in which the grey matter can be seen in the form of letter ‘H’."
+    },
+    "4": {
+      "question": "The hormone that stimulates the formation of spermatozoa in testes of males."
+    },
+    "5": {
+      "question": "The pacemaker of heart"
+    },
+    "6": {
+      "question": "The specially altered sweat glands in the skin of ear"
+    },
+    "7": {
+      "question": "The volume of air that can be passed in and out of lungs by forcible inspiration and expiration."
+    },
+    "8": {
+      "question": "The area which receives images and impressions for interpretation in the occipital lobe of cerebrum"
+    },
+    "9": {
+      "question": "The insensible water loss which is a simple diffusion of water through skin",
+      "fixedOrder": true
+    },
+    "10": {
+      "question": "A person with blood group A can receive blood of the following blood groups."
+    },
+    "11": {
+      "question": "Which of the following statement is/are correct about Teeth-hygiene ?\n(i) Periodontal disease is the commonest cause of tooth loss.\n(ii) Enamel can repair by itself.\n(iii) Dental plaque is protecting teeth from caries.\n(iv) Halitosis is the term for bad breath.",
+      "fixedOrder": true
+    },
+    "12": {
+      "question": "The following are ‘essential’ amino acids, except\n(i) Phenylalanine\n(ii) Threonine\n(iii) Methionine\n(iv) Valine",
+      "fixedOrder": true
+    },
+    "13": {
+      "question": "Which of the following statement is/are wrong about vitamins ?\n(i) Vitamin B₁ (Thiamine) deficiency results in Beriberi.\n(ii) Vitamin B₂ (Riboflavin) deficiency results in Pellagra.\n(iii) Vitamin B₁₂ deficiency results in Pernicious Anemia.\n(iv) Vitamin C (Ascorbic Acid) is essential for wound healing.",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Which of the following tests are used to assess the quality of pasteurized milk ?\n(i) Phosphatase test\n(ii) Standard plate count\n(iii) Schick test\n(iv) Coliform count",
+      "fixedOrder": true
+    },
+    "15": {
+      "question": "Which of the following bacteria are gram negative ?\n(i) Pneumococci\n(ii) Gonococci\n(iii) Meningococci\n(iv) Streptococci",
+      "fixedOrder": true
+    },
+    "16": {
+      "question": "Which of the following methods of sterilization are working using the technique of dry heat ?\n(i) Hot air oven\n(ii) Autoclave\n(iii) Incinerator\n(iv) Hospital sterilizer",
+      "fixedOrder": true
+    },
+    "17": {
+      "question": "Which of the following statement is/are correct about functions of Sterile Supplies Department (CSSD) in a hospital ?\n(i) Supply of sterile linen for operation theatre\n(ii) Supply of potable drinking water\n(iii) Supply of oxygen gas for operation theatre\n(iv) Disinfection of equipments such as ventilators",
+      "fixedOrder": true
+    },
+    "18": {
+      "question": "Which of the following statements are wrong about different types of infection ?\n(i) First infection by a parasite is known as primary infection.\n(ii) The infection caused by a parasite in a patient suffering from a disease caused by another parasite is known as cross infection.\n(iii) Hospital Acquired infection is known as endogenous infection.\n(iv) Infection in a particular organ is called focal infection.",
+      "fixedOrder": true
+    },
+    "19": {
+      "question": "Which of the following is not a zoonotic disease ?"
+    },
+    "20": {
+      "question": "Which of the following drugs are used to treat Covid-19 ?\n(i) Dexamethasone\n(ii) Favipiravir\n(iii) Remdesivir\n(iv) Tocilizumab",
+      "fixedOrder": true
+    },
+    "21": {
+      "question": "The state of semi unconsciousness in which casualty responds to external stimuli or loud noise."
+    },
+    "22": {
+      "question": "The condition in which the blood is coughed out mixed with air or sputum."
+    },
+    "23": {
+      "question": "When fever is present only for several hours during the day, it can be termed"
+    },
+    "24": {
+      "question": "The first aid for fractures includes the following group :\n(i) Avoid all unnecessary movements\n(ii) Reduce the fracture and bring bones to normal position\n(iii) Apply splints\n(iv) Prevent infection",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "Expand OCHA."
+    },
+    "26": {
+      "question": "A person who met a motor bike accident has a spinal fracture. He is unable to sit and stand following injury. This inability can be termed as."
+    },
+    "27": {
+      "question": "Rehabilitation in which restoration of capacity to earn livelihood is aimed."
+    },
+    "28": {
+      "question": "The World Disaster Reduction Day is observed on (A) 2nd Wednesday of December (B) 2nd Wednesday of October (C) 13th October (D) December 3rd 29. A victim of drowning is rescued. In order to drain out water from the body, the following first aid measures should be taken, except"
+    },
+    "30": {
+      "question": "When a flood is over, the instruction to be followed is"
+    },
+    "31": {
+      "question": "Which is the right option regarding health problems associated with Obesity ?\nI Obesity can lead to gall bladder diseases and sleep apnea\nII It moderately increases the risk of osteoarthritis and gout\nIII There is slightly increased risk of breast, endometrial and colon cancers in obese persons",
+      "fixedOrder": true
+    },
+    "32": {
+      "question": "Read the statements and choose the correct option regarding accidents and injury prevention\nI Safety helmets reduce the risk of head injury by 30% and fatalities by 40%\nII There should be a basic reporting system of all accidents\nIII Drugs such as barbiturates, amphetamines and cannabis can improve the driver's concentration ability",
+      "fixedOrder": true
+    },
+    "33": {
+      "question": "Which is the correct option regarding causes of childhood blindness ?\nI Leading causes are Xerophthalmia, Congenital cataract, and Congenital glaucoma\nII Other causes include uncorrected refractive errors, optic atrophy and retinopathy due to prematurity",
+      "fixedOrder": true
+    },
+    "34": {
+      "question": "Pick the right option after reading the statements on geriatrics\nI The 3 major ailments reported by elderly persons are visual impairment, locomotive disorders and neurological complaints\nII Biological age of an elderly person is identical with his chronological age",
+      "fixedOrder": true
+    },
+    "35": {
+      "question": "Read the following statements about non modifiable risk factors of Hypertension :\nI Blood pressure increases with age in both sexes.\nII Children of hypertensive parents have 45% chance of developing hypertension.\nIII Population studies have shown that blood pressure is higher in white ethnic communities.",
+      "fixedOrder": true
+    },
+    "36": {
+      "question": "Which is the right option related to maternal diabetes ?\nI Offsprings of diabetic pregnancies including gestational diabetes are often small babies\nII Offsprings of diabetic pregnancies including gestational diabetes often tend to develop obesity in childhood\nIII Children born to mothers after they developed diabetes have a 3 fold higher risk of developing diabetes than those born before",
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "Choose the correct option related to proper bio-medical waste management\nI Waste items in yellow bag are treated by autoclaving\nII Waste items in black bag are disposed in secured land fill",
+      "fixedOrder": true
+    },
+    "38": {
+      "question": "Regarding Stroke, which is correct ?\nI Transient Ischemic attacks (TIA) are episodes of irreversible focal and neurological deficit lasting for more than 24 hours\nII First priority in stroke prevention goes to control of arterial hypertension\nIII Previously it was considered as an inevitable part of aging, focus is now on primary prevention through community activation",
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "Which is true considering tobacco use and cancers ?\nI Worldwide, cigarette smoking is responsible for more than one million premature deaths each year\nII Tobacco use leads to cancer of larynx, bladder, pancreas",
+      "fixedOrder": true
+    },
+    "40": {
+      "question": "Which is the correct option ?\nI According to WHO a healthy person aged 18 to 64 years should try to achieve 50 minutes of moderate intensity aerobic physical activities every week\nII Physical activities also include leisure time activities like dancing, playing and gardening",
+      "fixedOrder": true
+    },
+    "41": {
+      "question": "Public Health concept born in"
+    },
+    "42": {
+      "question": "Which of the following disease is caused by Bacteria ?"
+    },
+    "43": {
+      "question": "The concept of Primary Health care came into lime light at a conference held at"
+    },
+    "44": {
+      "question": "Identify the correct combination below providing primary health care services in India.\n(i) Sub Centres\n(ii) Primary Health Centres\n(iii) Community Health Centres\n(iv) Rural Hospitals",
+      "fixedOrder": true
+    },
+    "45": {
+      "question": "Vasectomized persons should be advised not to lift heavy objects or ride bicycles for _____ days after the operation."
+    },
+    "46": {
+      "question": "The day on which the World Health Organization came into force."
+    },
+    "47": {
+      "question": "The system of Registration of Births & Deaths in India is far from satisfactory due to – (Identify the right combination below)\n(i) Lack of Uniformity\n(ii) Lack of Completeness\n(iii) Lack of Accuracy\n(iv) Ignorance of People",
+      "fixedOrder": true
+    },
+    "48": {
+      "question": "Eligible Couple means –"
+    },
+    "49": {
+      "question": "The Tag line of World Health Day 2020."
+    },
+    "50": {
+      "question": "Dosage of TT1 for a woman in early pregnancy is"
+    },
+    "51": {
+      "question": "In excreta disposal, Effluent forms in\n(i) Septic Tank\n(ii) Sewage treatment plant\n(iii) Oxidation pond",
+      "fixedOrder": true
+    },
+    "52": {
+      "question": "Average amount of sewage which flows through the sewage system in 24 hours\n(i) Average scum flow\n(ii) Average sewage flow\n(iii) Dry weather flow",
+      "fixedOrder": true
+    },
+    "53": {
+      "question": "Back washing process introduced with\n(i) Slow sand filter\n(ii) Rapid sand filter\n(iii) Grit chamber",
+      "fixedOrder": true
+    },
+    "54": {
+      "question": "Heart of sewage treatment plant\n(i) Sedimentation tank\n(ii) Trickling filter\n(iii) Aeration tank",
+      "fixedOrder": true
+    },
+    "55": {
+      "question": "Method for refuse disposal\n(i) Dumping\n(ii) Sanitary land fill\n(iii) Manure pits",
+      "fixedOrder": true
+    },
+    "56": {
+      "question": "Estimated volume of water in one cubic metre of a well\n(i) 1000 litres\n(ii) 10000 litres\n(iii) 100 litres",
+      "fixedOrder": true
+    },
+    "57": {
+      "question": "Different name of oxidation pond\n(i) Waste stabilization pond\n(ii) Redox pond\n(iii) Sewage lagoons",
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "Commonly using larvicides for chemical control\n(i) Mineral oils\n(ii) Malathion\n(iii) Lindane",
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "Heart of the slow sand filter\n(i) Vital layer\n(ii) Zoogleal layer\n(iii) Biological layer",
+      "fixedOrder": true
+    },
+    "60": {
+      "question": "The disease associated with rodents\n(i) Salmonellosis\n(ii) Plague\n(iii) Leishmaniasis",
+      "fixedOrder": true
+    },
+    "61": {
+      "question": "In communication “Technical Know-how” is"
+    },
+    "62": {
+      "question": "Television is an example of",
+      "fixedOrder": true
+    },
+    "63": {
+      "question": "Cognitive level of communication is based on"
+    },
+    "64": {
+      "question": "Public Health Act is _____ approach in Health Education.",
+      "fixedOrder": true
+    },
+    "65": {
+      "question": "The concept of ‘Microteaching’ put forward by"
+    },
+    "66": {
+      "question": "The process of ‘Sociometry’ was put forward by"
+    },
+    "67": {
+      "question": "‘Individual Methods’ in health communication is"
+    },
+    "68": {
+      "question": "_____ consist of series of meetings.",
+      "fixedOrder": true
+    },
+    "69": {
+      "question": "Expand DAVP",
+      "fixedOrder": true
+    },
+    "70": {
+      "question": "In Communication “the Cone of Experience” theory put forward by"
+    },
+    "71": {
+      "question": "Expand ‘MBO’."
+    },
+    "72": {
+      "question": "In “POSDCORB”, ‘D’ means"
+    },
+    "73": {
+      "question": "“Determining what is to be done” is"
+    },
+    "74": {
+      "question": "PERT is a _____ technique."
+    },
+    "75": {
+      "question": "The Fourteen Principles of Management put forward by"
+    },
+    "76": {
+      "question": "Panchayati Raj Bill adopted by Parliament in 1992 by _____ amendment. (A) 73rd (B) 70th (C) 72nd (D) 74th 77. Panchayati Raj System initially introduced in"
+    },
+    "77": {
+      "question": "Panchayati Raj System was initially introduced in"
+    },
+    "78": {
+      "question": "In Covid-19 Awareness Campaign “SMS” means"
+    },
+    "79": {
+      "question": "In India “The Air (Prevention and Control of Pollution) Act” enacted in"
+    },
+    "80": {
+      "question": "The Epidemic Disease Act, 1897 amended on"
+    },
+    "81": {
+      "question": "Name the Swiss Psychiatrist who divided personalities into two types extrovert and introvert."
+    },
+    "82": {
+      "question": "Which of the following is obtained by dividing the mental age by chronological age and multiplying by 100 ?"
+    },
+    "83": {
+      "question": "Instead of accepting failure and correcting himself, the individual tries to make excuses and justifies his behaviour. What is it ?"
+    },
+    "84": {
+      "question": "To prepare couple for child birth and child rearing"
+    },
+    "85": {
+      "question": "An individual is faced with problems, he employs certain ways to achieve health, happiness or success."
+    },
+    "86": {
+      "question": "The social group determined by geographical boundaries and/or common values and interests"
+    },
+    "87": {
+      "question": "Condition in which the patient pre-occupied with fears of having serious disease"
+    },
+    "88": {
+      "question": "The family consists of the married couple and their children"
+    },
+    "89": {
+      "question": "Mental Disease descend over from one generation to the other"
+    },
+    "90": {
+      "question": "Name the fundamental right that explains the child labour is an offence"
+    },
+    "91": {
+      "question": "Which is the correct statement ?\nI In Hookworm infection, reservoir is man and source of infection is contaminated soil.\nII In Tetanus, reservoir and source are the same that is, soil.",
+      "fixedOrder": true
+    },
+    "92": {
+      "question": "Read the statements about types of vaccines:\nI Hepatitis A Vaccine is a killed type vaccine\nII Hepatitis B and HPV are Toxoid vaccines\nIII BCG and Rotavirus vaccines are Live attenuated vaccines",
+      "fixedOrder": true
+    },
+    "93": {
+      "question": "Regarding Fixed Dose combination, choose the right option:\nI In DOTS, medicines are now prepared in fixed dose combinations that reduces the number of tablets to be consumed\nII Instead of alternate day regimen, TB patients taking FDC are switched to a daily regimen",
+      "fixedOrder": true
+    },
+    "94": {
+      "question": "Which is the correct statement regarding ORS ?\nI Composition of Trisodium citrate dehydrate in reduced osmolarity ORS is 4.5 g/L\nII At home it can be prepared by mixing 6 teaspoon of salt and one teaspoon of sugar in one litre of water\nIII After each loose stool, children under 2 years of age should be given 50 to 100 ml of ORS",
+      "fixedOrder": true
+    },
+    "95": {
+      "question": "During the first visit of a 9 month old infant, if her mother permits only one injection, which one should be given ?"
+    },
+    "96": {
+      "question": "Pick the correct option associated with H1N1 Influenza infection\nI Inactivated vaccine is administered as a single dose intramuscular injection in the upper arm\nII Live attenuated vaccines are given via nasal spray\nIII Category A patients are at high risk as they have the most severe respiratory symptoms",
+      "fixedOrder": true
+    },
+    "97": {
+      "question": "Choose the correct option\nI Syphilis is caused by Treponema pallidum\nII Whooping cough is caused by Haemophilus ducreyi\nIII Lymphatic Filariasis is caused by Wuchereria bancrofti",
+      "fixedOrder": true
+    },
+    "98": {
+      "question": "Read and choose the correct option:\nI Herd immunity can protect the individual in case of Tetanus\nII Herd immunity is maintained and stepped up by immunization programme",
+      "fixedOrder": true
+    },
+    "99": {
+      "question": "Which is the correct statement about acute flaccid paralysis (AFP) and polio ?\nI Reporting of all cases of AFP in children under 5 years of age is mandatory\nII Polio vaccine should be stored at sub-zero temperature to prevent inactivation\nIII Doses of OPV during PPI are extra doses which supplement and do not replace the doses received during routine immunization service",
+      "fixedOrder": true
+    },
+    "100": {
+      "question": "Which is the correct option related to IDSP ?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "anatomy",
+    "2": "anatomy",
+    "3": "anatomy",
+    "4": "anatomy",
+    "5": "anatomy",
+    "6": "anatomy",
+    "7": "anatomy",
+    "8": "anatomy",
+    "9": "anatomy",
+    "10": "anatomy",
+    "11": "nutrition-microbiology",
+    "12": "nutrition-microbiology",
+    "13": "nutrition-microbiology",
+    "14": "nutrition-microbiology",
+    "15": "nutrition-microbiology",
+    "16": "nutrition-microbiology",
+    "17": "nutrition-microbiology",
+    "18": "nutrition-microbiology",
+    "19": "communicable",
+    "20": "nutrition-microbiology",
+    "21": "first-aid",
+    "22": "first-aid",
+    "23": "first-aid",
+    "24": "first-aid",
+    "25": "first-aid",
+    "26": "first-aid",
+    "27": "first-aid",
+    "28": "first-aid",
+    "29": "first-aid",
+    "30": "first-aid",
+    "31": "ncd",
+    "32": "ncd",
+    "33": "ncd",
+    "34": "ncd",
+    "35": "ncd",
+    "36": "ncd",
+    "37": "ncd",
+    "38": "ncd",
+    "39": "ncd",
+    "40": "ncd",
+    "41": "public-health",
+    "42": "public-health",
+    "43": "public-health",
+    "44": "public-health",
+    "45": "public-health",
+    "46": "public-health",
+    "47": "public-health",
+    "48": "public-health",
+    "49": "public-health",
+    "50": "public-health",
+    "51": "sanitation",
+    "52": "sanitation",
+    "53": "sanitation",
+    "54": "sanitation",
+    "55": "sanitation",
+    "56": "sanitation",
+    "57": "sanitation",
+    "58": "sanitation",
+    "59": "sanitation",
+    "60": "sanitation",
+    "61": "communication",
+    "62": "communication",
+    "63": "communication",
+    "64": "communication",
+    "65": "communication",
+    "66": "communication",
+    "67": "communication",
+    "68": "communication",
+    "69": "communication",
+    "70": "communication",
+    "71": "management-law",
+    "72": "management-law",
+    "73": "management-law",
+    "74": "management-law",
+    "75": "management-law",
+    "76": "management-law",
+    "77": "management-law",
+    "78": "management-law",
+    "79": "management-law",
+    "80": "management-law",
+    "81": "behavioural",
+    "82": "behavioural",
+    "83": "behavioural",
+    "84": "behavioural",
+    "85": "behavioural",
+    "86": "behavioural",
+    "87": "behavioural",
+    "88": "behavioural",
+    "89": "behavioural",
+    "90": "behavioural",
+    "91": "communicable",
+    "92": "communicable",
+    "93": "communicable",
+    "94": "communicable",
+    "95": "communicable",
+    "96": "communicable",
+    "97": "communicable",
+    "98": "communicable",
+    "99": "communicable",
+    "100": "communicable"
+  }
+}

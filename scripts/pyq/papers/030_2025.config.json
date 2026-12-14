@@ -1,0 +1,450 @@
+{
+  "title": "Junior Health Inspector Grade II / Public Health Inspector Grade II, Cat. 089/2024 etc., 25 Apr 2025 (Question Code 030/2025)",
+  "idPrefix": "jhi-2025-030",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Junior Health Inspector",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "089/2024, 174/2024, 175/2024, 611/2024, 694/2024, 695/2024, 696/2024, 697/2024",
+    "date": "2025-04-25",
+    "paperCode": "030/2025",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-04/30-25%20%28Set-A%29.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/junior_health_inspector_final_key-1.pdf"
+  },
+  "exclude": {
+    "32": "deleted by the PSC in the final answer key",
+    "41": "disputable key: the paper asks for 'the father of public health' and keys 'Cholera' (from the saying 'cholera is the father of public health')",
+    "42": "disputable key: the keyed 'Bohr Committee – 1980' does not match any committee (the Bhore Committee reported in 1946)",
+    "46": "deleted by the PSC in the final answer key",
+    "56": "the date Kerala made typhoid vaccination mandatory for food handlers could not be fact-checked as worded",
+    "71": "disputable key: a situational judgement question with more than one defensible answer",
+    "77": "disputable key: the IMS Act protects breastfeeding; 'prevention of increase in child mortality rate' is not one of its stated objectives"
+  },
+  "fixes": {
+    "1": {
+      "question": "Anterior fontanelle in the skull closes by what age after birth ?"
+    },
+    "2": {
+      "question": "Which among the following is a ball and socket type of joint ?\ni. Elbow joint\nii. Ankle joint\niii. Shoulder joint\niv. Hip joint",
+      "fixedOrder": true
+    },
+    "3": {
+      "question": "The smallest bone in human body is"
+    },
+    "4": {
+      "question": "Wrist drop occurs due to injury to which nerve ?"
+    },
+    "5": {
+      "question": "Apex of the heart is felt in adults at which space ?"
+    },
+    "6": {
+      "question": "Major site of production of Erythropoietin is"
+    },
+    "7": {
+      "question": "Which cells of the blood are specifically infected by HIV (Human Immunodeficiency Virus) ?"
+    },
+    "8": {
+      "question": "Which among the following is not an autoimmune disorder ?"
+    },
+    "9": {
+      "question": "Which among the following artery is not usually palpated for examining peripheral pulse ?"
+    },
+    "10": {
+      "question": "Which among the following is not a feature of hypothyroidism ?"
+    },
+    "11": {
+      "question": "Which among the following organism causes amoebic meningoencephalitis and is contracted while swimming in contaminated water ?"
+    },
+    "12": {
+      "question": "The expanded form of ELISA is"
+    },
+    "13": {
+      "question": "Which among the following is ionising radiation used for sterilization of hospital devices ?"
+    },
+    "14": {
+      "question": "Recommended daily allowance for fibre in diet is"
+    },
+    "15": {
+      "question": "Food borne bacterial infections are caused by all except"
+    },
+    "16": {
+      "question": "Choose the incorrect combination of nutrient deficiency and the clinical condition occurring due to the nutrient deficiency."
+    },
+    "17": {
+      "question": "Choose the correct combination of occupational disease and the causative agent."
+    },
+    "18": {
+      "question": "Choose the correct match from the following options of clinical condition and food toxicant."
+    },
+    "19": {
+      "question": "Choose the antimalarial drug from the following options."
+    },
+    "20": {
+      "question": "Choose the incorrect match from the following options of disease and drug given for chemoprophylaxis."
+    },
+    "21": {
+      "question": "All are signs of shock except"
+    },
+    "22": {
+      "question": "What does C stand for in ABC management of critical care ?"
+    },
+    "23": {
+      "question": "All the following are live attenuated vaccines except"
+    },
+    "24": {
+      "question": "All the following are good dietary sources of calcium except"
+    },
+    "25": {
+      "question": "Metabolic syndrome includes all the following except"
+    },
+    "26": {
+      "question": "3 fundamental aspects of disaster management are"
+    },
+    "27": {
+      "question": "Of the following four conditions which is a disability ?"
+    },
+    "28": {
+      "question": "Which among the following is not involved in the recovery phase after a disaster in the disaster cycle ?"
+    },
+    "29": {
+      "question": "The internationally accepted four colour code system in triaging includes"
+    },
+    "30": {
+      "question": "Write the formula using DALY, YLL, YLD used in the measurement of disease burden."
+    },
+    "31": {
+      "question": "The COVID-19 vaccine manufactured by M/S. Serum Institute of India is"
+    },
+    "32": {
+      "question": "Of the 4 serotypes of dengue viruses which all are widespread in India now"
+    },
+    "33": {
+      "question": "Incubation period of Falciparum malaria is"
+    },
+    "34": {
+      "question": "The vector of Japanese Encephalitis is"
+    },
+    "35": {
+      "question": "The software developed by Central TB division in collaboration with National Informatics Centre for TB Surveillance using case based web based IT system is"
+    },
+    "36": {
+      "question": "Complications of measles infection include all the following except"
+    },
+    "37": {
+      "question": "The programme launched by the Ministry of Health and Family Welfare depicting seven colours of the rainbow to fully vaccinate children is"
+    },
+    "38": {
+      "question": "National Health Policy goal is to increase life expectancy at birth from __________ by 2025."
+    },
+    "39": {
+      "question": "Adult hookworm live in human"
+    },
+    "40": {
+      "question": "In States with coverage of measles vaccination more than 80%, second dose of measles vaccine will be given through routine immunisation at _______ age."
+    },
+    "41": {
+      "question": "The father of Public Health"
+    },
+    "42": {
+      "question": "The three tier system of Public Health care delivery in rural areas was based on the recommendations of the"
+    },
+    "43": {
+      "question": "Of the following registers which is not the common register for JHI and JPHN ?"
+    },
+    "44": {
+      "question": "A JHI should be available as ___________ hours on call duty during medical or public health emergency or if requested by higher authority."
+    },
+    "45": {
+      "question": "An eligible couple refers to the currently married couple wherein the wife is in the reproductive age group which generally assumed to lie between the ages of"
+    },
+    "46": {
+      "question": "The ideal IUD candidate as a woman is except"
+    },
+    "47": {
+      "question": "The concept of population education includes educating people about all except"
+    },
+    "48": {
+      "question": "The time limit for registering the event of birth and that of death is __________ days uniformly all over India."
+    },
+    "49": {
+      "question": "The dual record system consisting of continuous enumeration of births and deaths by an enumerator and an independent survey every six months by an investigator- supervisor"
+    },
+    "50": {
+      "question": "One ASHA is for ___________ population."
+    },
+    "51": {
+      "question": "The great sanitary awakening of 19th century took place in"
+    },
+    "52": {
+      "question": "The World Health day theme of 2023 is"
+    },
+    "53": {
+      "question": "Swachh Bharat mission launched in 2nd October 2014 aimed at"
+    },
+    "54": {
+      "question": "Solid waste includes all the following except"
+    },
+    "55": {
+      "question": "Which of the following can be used for biological control of mosquito larva ?"
+    },
+    "56": {
+      "question": "Vaccine which was made mandatory for food handlers in Kerala from 1st April 2023 is"
+    },
+    "57": {
+      "question": "Non-nutritious substances which are added intentionally to food to improve its appearance, flavour, texture or storage properties"
+    },
+    "58": {
+      "question": "Presence of which of the following organism in water indicates recent fecal contamination of water ?"
+    },
+    "59": {
+      "question": "The disinfection action of chlorine in water is due to"
+    },
+    "60": {
+      "question": "Which insects are called “porters of infection” ?"
+    },
+    "61": {
+      "question": "Two-way method of communication is known as"
+    },
+    "62": {
+      "question": "Regarding health education all the following are true except"
+    },
+    "63": {
+      "question": "All the following are true about focus group discussion except"
+    },
+    "64": {
+      "question": "Series of speeches on a selected subject is called"
+    },
+    "65": {
+      "question": "Which of the following are barriers of communication ?",
+      "fixedOrder": true
+    },
+    "66": {
+      "question": "All the following are group approaches for health communication except"
+    },
+    "67": {
+      "question": "All the following are true about “role playing” except"
+    },
+    "68": {
+      "question": "Anti-narcotics campaign launched by the Government of Kerala is called"
+    },
+    "69": {
+      "question": "“Aswamedham” case detection campaign of Kerala targeted which disease ?"
+    },
+    "70": {
+      "question": "Which of the following statement is true about the “Eat-Right Kerala Android APP” launched in June 2023 ?"
+    },
+    "72": {
+      "question": "Read the following statements and choose the option with statements that are true.\ni. Standard drug lists may need to be changed because diseases are being treated which were not previously treated or patients who were formerly treated in hospital are now treated as outpatients.\nii. To change a standard drug list it is essential to know how to decide between alternatives.\niii. To change a standard drug list, comparative effectiveness regardless of convenience and toxicity should be known.\niv. Every decision is based on a comparison of two or more drugs.",
+      "fixedOrder": true
+    },
+    "73": {
+      "question": "The word used for irregular or variable events, including details of where the events take place"
+    },
+    "74": {
+      "question": "What comes under secondary and tertiary in the pyramid of health services ?",
+      "fixedOrder": true
+    },
+    "75": {
+      "question": "What is a group of activities with a common purpose known as ?"
+    },
+    "76": {
+      "question": "Which environmental law was created to hear the pleas with respect to restrictions of areas in which classes of industries, operations or processes shall not be carried out or shall be carried out subject to certain safeguards under Environmental Protection Act (EPA) ?"
+    },
+    "78": {
+      "question": "What is the maximum amount of Glucono delta-lactone, an acidulant, that can be present in meat food products according to Meat Food Products Order (MFPO), 1973 ?"
+    },
+    "79": {
+      "question": "‘Subhiksha Keralam Scheme’ mainly focuses on"
+    },
+    "80": {
+      "question": "Name the mission under Nava Kerala mission that primarily focuses on PHC to FHC transformation as a phased series of infrastructural and administrative changes.",
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "Medical sociology as a specialized field was first proposed by"
+    },
+    "82": {
+      "question": "A social group determined by geographic boundaries and/or common values and interests is called"
+    },
+    "83": {
+      "question": "Which is not a type of learning ?"
+    },
+    "84": {
+      "question": "When fear becomes irrational or exaggerated it is called"
+    },
+    "85": {
+      "question": "As per National Mental Health programme launched in 1982 Primary Health Centre should have facilities for all except"
+    },
+    "86": {
+      "question": "Contact between two people with different types of culture is called"
+    },
+    "87": {
+      "question": "Kuppuswamy socioeconomic status scale includes\ni. Education\nii. Family income\niii. Residential address\niv. Occupation",
+      "fixedOrder": true
+    },
+    "88": {
+      "question": "Psychosocial illness attributed to disturbed emotional states include all except"
+    },
+    "89": {
+      "question": "Personality is a key word in psychology for which all are correct except"
+    },
+    "90": {
+      "question": "When mental age is the same as chronological age the intelligence quotient is"
+    },
+    "91": {
+      "question": "As per World Health Organization (WHO) classification, the normal range of Body mass Index in an adult is"
+    },
+    "92": {
+      "question": "The type of cancer which arises from mesodermal cells constituting the various connective tissues is known as"
+    },
+    "93": {
+      "question": "The reduction of salt intake to an average of not more than 5 gm per day is an intervention in the prevention of hypertension. This intervention comes under"
+    },
+    "94": {
+      "question": "Under the Vitamin A prophylaxis programme, Vitamin A is given orally between the age of 1-6 years at"
+    },
+    "95": {
+      "question": "The colour of the container used for collecting chemical waste is"
+    },
+    "96": {
+      "question": "The following are the characteristics of waste suitable for incineration, except"
+    },
+    "97": {
+      "question": "The most suitable method for treating liquid waste such as blood, urine, stools and hospital sewage is"
+    },
+    "98": {
+      "question": "The study of the physical and psychological changes which are incident to the old age is"
+    },
+    "99": {
+      "question": "Indira Gandhi Old Age Pension Scheme provides monthly pensions to people over"
+    },
+    "100": {
+      "question": "The care does not emphasize cure but rather provides relief of suffering by managing symptoms and maximizing quality of life is"
+    }
+  },
+  "factCheck": {
+    "52": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "WHO marked World Health Day on 7 April 2023, its 75th anniversary, with the theme 'Health For All'.",
+      "sources": [
+        "WHO, 'World Health Day 2023: Health For All'",
+        "PAHO, 'World Health Day 2023 – Health for All'"
+      ]
+    },
+    "70": {
+      "status": "verified",
+      "checkedOn": "2026-12-14",
+      "note": "Kerala's Food Safety Department launched the Eat Right Kerala app on 7 June 2023 (World Food Safety Day); it lists hotels and restaurants that have a hygiene rating.",
+      "sources": [
+        "The South First, 'How Kerala is recommending safe, hygienic eateries'",
+        "Curly Tales, 'Eat-Right Kerala by Food and Safety Department'"
+      ]
+    }
+  },
+  "topics": {
+    "1": "anatomy",
+    "2": "anatomy",
+    "3": "anatomy",
+    "4": "anatomy",
+    "5": "anatomy",
+    "6": "anatomy",
+    "7": "anatomy",
+    "8": "anatomy",
+    "9": "anatomy",
+    "10": "anatomy",
+    "11": "nutrition-microbiology",
+    "12": "nutrition-microbiology",
+    "13": "nutrition-microbiology",
+    "14": "nutrition-microbiology",
+    "15": "nutrition-microbiology",
+    "16": "nutrition-microbiology",
+    "17": "nutrition-microbiology",
+    "18": "nutrition-microbiology",
+    "19": "nutrition-microbiology",
+    "20": "nutrition-microbiology",
+    "21": "first-aid",
+    "22": "first-aid",
+    "23": "communicable",
+    "24": "nutrition-microbiology",
+    "25": "ncd",
+    "26": "first-aid",
+    "27": "first-aid",
+    "28": "first-aid",
+    "29": "first-aid",
+    "30": "public-health",
+    "31": "communicable",
+    "32": "communicable",
+    "33": "communicable",
+    "34": "communicable",
+    "35": "communicable",
+    "36": "communicable",
+    "37": "communicable",
+    "38": "communicable",
+    "39": "communicable",
+    "40": "communicable",
+    "41": "public-health",
+    "42": "public-health",
+    "43": "public-health",
+    "44": "public-health",
+    "45": "public-health",
+    "46": "public-health",
+    "47": "public-health",
+    "48": "public-health",
+    "49": "public-health",
+    "50": "public-health",
+    "51": "sanitation",
+    "52": "public-health",
+    "53": "sanitation",
+    "54": "sanitation",
+    "55": "sanitation",
+    "56": "sanitation",
+    "57": "nutrition-microbiology",
+    "58": "sanitation",
+    "59": "sanitation",
+    "60": "sanitation",
+    "61": "communication",
+    "62": "communication",
+    "63": "communication",
+    "64": "communication",
+    "65": "communication",
+    "66": "communication",
+    "67": "communication",
+    "68": "behavioural",
+    "69": "communicable",
+    "70": "nutrition-microbiology",
+    "71": "management-law",
+    "72": "management-law",
+    "73": "management-law",
+    "74": "management-law",
+    "75": "management-law",
+    "76": "management-law",
+    "77": "management-law",
+    "78": "management-law",
+    "79": "management-law",
+    "80": "management-law",
+    "81": "behavioural",
+    "82": "behavioural",
+    "83": "behavioural",
+    "84": "behavioural",
+    "85": "behavioural",
+    "86": "behavioural",
+    "87": "behavioural",
+    "88": "behavioural",
+    "89": "behavioural",
+    "90": "behavioural",
+    "91": "ncd",
+    "92": "ncd",
+    "93": "ncd",
+    "94": "ncd",
+    "95": "ncd",
+    "96": "ncd",
+    "97": "ncd",
+    "98": "ncd",
+    "99": "ncd",
+    "100": "ncd"
+  }
+}

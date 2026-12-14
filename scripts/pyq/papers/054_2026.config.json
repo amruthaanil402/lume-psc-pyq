@@ -1,0 +1,445 @@
+{
+  "title": "Junior Health Inspector Grade II (Health Services), Cat. 166/2025, 167/2025, 855/2025, online test, 7 Apr 2026 (Question Code 054/2026/OL)",
+  "idPrefix": "jhi-2026-054",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Junior Health Inspector",
+    "booklet": "",
+    "districts": [],
+    "keyType": "final",
+    "category": "166/2025, 167/2025, 855/2025",
+    "date": "2026-04-07",
+    "paperCode": "054/2026/OL",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-04/54-2026.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-04/54-2026.pdf"
+  },
+  "exclude": {
+    "41": "disputable key: no listed method is almost 100% effective; the key says oral pills",
+    "79": "disputable key: in Kerala municipalities the Secretary is usually named as the registrar of births and deaths",
+    "85": "disputable wording: the risk figure for a child of schizophrenic parents is a percentage, not a multiple",
+    "89": "disputable key: 'split personality' is dissociative identity disorder, not schizophrenia"
+  },
+  "fixes": {
+    "1": {
+      "question": "Disease known as hundred day cough"
+    },
+    "2": {
+      "question": "The vector of Japanese Encephalitis (JE)"
+    },
+    "3": {
+      "question": "Mode of transmission of hepatitis B"
+    },
+    "4": {
+      "question": "Diethyl Carbamazine (DEC) is used for the control of"
+    },
+    "5": {
+      "question": "Covering of lungs is called"
+    },
+    "6": {
+      "question": "Coronary arteries supply"
+    },
+    "7": {
+      "question": "Cholera is caused by"
+    },
+    "8": {
+      "question": "Widal test is used in the diagnosis of"
+    },
+    "9": {
+      "question": "Which of the following is true about Rabies virus ?",
+      "fixedOrder": true
+    },
+    "10": {
+      "question": "CD4 count is related to which of the following infection ?"
+    },
+    "11": {
+      "question": "Cretinism is caused by the deficiency of"
+    },
+    "12": {
+      "question": "Insulin is produced by which cells of pancreas"
+    },
+    "13": {
+      "question": "Minimum distance of sanitary well from source of contamination"
+    },
+    "14": {
+      "question": "Which of the following is an example of killed vaccine ?"
+    },
+    "15": {
+      "question": "Chromosomal anomaly in Down's syndrome"
+    },
+    "16": {
+      "question": "Beri Beri occurred due to deficiency of"
+    },
+    "17": {
+      "question": "Birth weight below _____________ is termed as low birth weight."
+    },
+    "18": {
+      "question": "Orthotolidine test is used to determine",
+      "fixedOrder": true
+    },
+    "19": {
+      "question": "Which of the following is true about Clostridium tetani ?"
+    },
+    "20": {
+      "question": "Largest gland in human body"
+    },
+    "21": {
+      "question": "Programme which ensures zero out of pocket expenditure for infant and maternal health services through free health care and referral transport entitlements",
+      "fixedOrder": true
+    },
+    "22": {
+      "question": "Integration of preventive and curative service was the recommendation of"
+    },
+    "23": {
+      "question": "The causative agent of chickenpox"
+    },
+    "24": {
+      "question": "Tetanus spores germinates under ____________________ condition.",
+      "fixedOrder": true
+    },
+    "25": {
+      "question": "National Malaria Control Programme started in the year"
+    },
+    "26": {
+      "question": "Fast breathing and chest indrawing are the symptom of"
+    },
+    "27": {
+      "question": "Mass drug administration is a strategy adopted in _______________ programme."
+    },
+    "28": {
+      "question": "Pulse Polio Immunization started in the year"
+    },
+    "29": {
+      "question": "Bacillus thuringiensis is used to kill"
+    },
+    "30": {
+      "question": "Hepatitis E is a _________________ disease.",
+      "fixedOrder": true
+    },
+    "31": {
+      "question": "Measures taken in advance to reduce the impact of disaster is",
+      "fixedOrder": true
+    },
+    "32": {
+      "question": "Figure of 8 is related to",
+      "fixedOrder": true
+    },
+    "33": {
+      "question": "Crepitus is noted in ________________"
+    },
+    "34": {
+      "question": "Physical or cognitive impairment of an individual",
+      "fixedOrder": true
+    },
+    "35": {
+      "question": "Colour of blood in arterial bleeding"
+    },
+    "36": {
+      "question": "Conductive deafness is caused by malfunctioning of",
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "First respondent of a disaster is"
+    },
+    "38": {
+      "question": "Physiotherapy is considered as ______________ level of prevention.",
+      "fixedOrder": true
+    },
+    "39": {
+      "question": "Main cause of blindness in India"
+    },
+    "40": {
+      "question": "Syndrome results from a decrease in effective circulating blood volume of body due to injury or illness",
+      "fixedOrder": true
+    },
+    "41": {
+      "question": "The birth control measure which has almost 100% effectiveness in preventing pregnancy",
+      "fixedOrder": true
+    },
+    "42": {
+      "question": "Emergency contraception is ideal within ____ hours."
+    },
+    "43": {
+      "question": "The target year for first millennium goals was"
+    },
+    "44": {
+      "question": "Small pox was eradicated globally in the year"
+    },
+    "45": {
+      "question": "Birth control measure targets are fixed using data from __________________ register."
+    },
+    "46": {
+      "question": "Net reproduction rate of 1 can be achieved if the couple protection rate exceeds"
+    },
+    "47": {
+      "question": "Birth should be registered within ____ days."
+    },
+    "48": {
+      "question": "Approximate number of eligible couple per 1000 population of India."
+    },
+    "49": {
+      "question": "In demography India has entered the ______________ phase."
+    },
+    "50": {
+      "question": "All vaccines in PHC is stored in"
+    },
+    "51": {
+      "question": "Which is incorrect term regarding control of disease ?"
+    },
+    "52": {
+      "question": "Which of the following is considered as a disease which cannot be eradicated ?"
+    },
+    "53": {
+      "question": "Which is incorrect regarding ortho tolidine test ?"
+    },
+    "54": {
+      "question": "Which of the following are the major non-communicable diseases of India ?\ni) hypertension\nii) diabetes mellitus\niii) cancer\niv) obesity\nv) accidents",
+      "fixedOrder": true
+    },
+    "55": {
+      "question": "Which is incorrect regarding single chamber incineration ?"
+    },
+    "56": {
+      "question": "Which is incorrect regarding construction of septic tank latrine ?"
+    },
+    "57": {
+      "question": "Which is the correct pair of biomedical waste and colour of bin regarding Biomedical Waste Management rules 2016 ?\ni) Soiled cotton - red\nii) Lancet - white\niii) Glass - white\niv) Syringe - yellow",
+      "fixedOrder": true
+    },
+    "58": {
+      "question": "The most commonly used bacteriological indicator of contamination of water"
+    },
+    "59": {
+      "question": "Which is correct regarding 7-38-55 rule of personal communication ?",
+      "fixedOrder": true
+    },
+    "60": {
+      "question": "All are functions of health communication except"
+    },
+    "61": {
+      "question": "Which of the following is incorrect regarding one-way communication ?"
+    },
+    "62": {
+      "question": "Which of the following is not an element of communication ?"
+    },
+    "63": {
+      "question": "Which of the following term refers to the use of body language in communication ?"
+    },
+    "64": {
+      "question": "The definition of health education as \"a process aimed at encouraging people to want to be healthy, to know how to stay healthy, to do what they can individually and collectively to maintain health and to seek help when needed\" was coined by"
+    },
+    "65": {
+      "question": "Which is false regarding the difference between health education and propaganda ?"
+    },
+    "66": {
+      "question": "Which type of health education approach is used in the given situation providing a bore well to a community ?"
+    },
+    "67": {
+      "question": "Examples of mass approach of health education is\ni) Television\nii) News paper\niii) Posters\niv) Lectures\nv) Panel discussion",
+      "fixedOrder": true
+    },
+    "68": {
+      "question": "The health education method which can be used for expression of values for a specific situation ?"
+    },
+    "69": {
+      "question": "The following are major vector borne diseases in India except"
+    },
+    "70": {
+      "question": "All are the changes included in Intensified National Iron Plus Initiative (I-NIPI) except"
+    },
+    "71": {
+      "question": "The policy formulation is concerned with"
+    },
+    "72": {
+      "question": "Health care management contains a series of functions except"
+    },
+    "73": {
+      "question": "Which among the following is not a principle of management ?"
+    },
+    "74": {
+      "question": "Which of the following is not among the levels of management ?"
+    },
+    "75": {
+      "question": "The chairman of District Public Health Committee as per Kerala Public Health Act 2023."
+    },
+    "76": {
+      "question": "In which of the following country was First Public Health Act introduced ?"
+    },
+    "77": {
+      "question": "The code of criminal procedure came into existence in"
+    },
+    "78": {
+      "question": "Kerala Panchayati Raj Act came into force on"
+    },
+    "79": {
+      "question": "Name the local registrar for birth and death of municipalities in Kerala"
+    },
+    "80": {
+      "question": "Preparation of a project consists of\ni) Title page, introduction, executive summary\nii) Goals and objectives, team organization structure, work plan\niii) Project time line, budget, appendix",
+      "fixedOrder": true
+    },
+    "81": {
+      "question": "The reason for monogamy"
+    },
+    "82": {
+      "question": "Associative social process"
+    },
+    "83": {
+      "question": "The younger generation is taught to conform the values and norms established by the older generation."
+    },
+    "84": {
+      "question": "Hallucinations are"
+    },
+    "85": {
+      "question": "A child born to schizophrenic parents has how many times higher risk of having schizophrenia than a child born to normal parents"
+    },
+    "86": {
+      "question": "A great humanizing agent"
+    },
+    "87": {
+      "question": "The ego functions on the basis of reality principle and begins to develop between ages."
+    },
+    "88": {
+      "question": "At the top of the Maslow's hierarchy pyramid of needs"
+    },
+    "89": {
+      "question": "Split personality is"
+    },
+    "90": {
+      "question": "In drug addiction, with repeated use increasing dose required is"
+    },
+    "91": {
+      "question": "Considering the viral origin of cancers a chief suspect in Ca Cervix is"
+    },
+    "92": {
+      "question": "According to WHO, Obese Class I is"
+    },
+    "93": {
+      "question": "Which among the following is not a recommended dietary modification in prevention of CHD ?"
+    },
+    "94": {
+      "question": "The principal cause of blindness in India is"
+    },
+    "95": {
+      "question": "All statements about palliative care given below are true except."
+    },
+    "96": {
+      "question": "Among the following waste types which one cannot be incinerated ?"
+    },
+    "97": {
+      "question": "Which among the following is not a social assistance programme for elderly ?"
+    },
+    "98": {
+      "question": "Which among the following is an example of active neglect ?"
+    },
+    "99": {
+      "question": "DASH diet is recommended for the prevention and control of"
+    },
+    "100": {
+      "question": "Which among the following is not a risk factor associated with breast cancer ?"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "communicable",
+    "2": "communicable",
+    "3": "communicable",
+    "4": "communicable",
+    "5": "anatomy",
+    "6": "anatomy",
+    "7": "nutrition-microbiology",
+    "8": "nutrition-microbiology",
+    "9": "nutrition-microbiology",
+    "10": "communicable",
+    "11": "anatomy",
+    "12": "anatomy",
+    "13": "sanitation",
+    "14": "communicable",
+    "15": "anatomy",
+    "16": "nutrition-microbiology",
+    "17": "public-health",
+    "18": "sanitation",
+    "19": "nutrition-microbiology",
+    "20": "anatomy",
+    "21": "public-health",
+    "22": "public-health",
+    "23": "communicable",
+    "24": "nutrition-microbiology",
+    "25": "communicable",
+    "26": "communicable",
+    "27": "communicable",
+    "28": "communicable",
+    "29": "sanitation",
+    "30": "communicable",
+    "31": "first-aid",
+    "32": "first-aid",
+    "33": "first-aid",
+    "34": "first-aid",
+    "35": "first-aid",
+    "36": "first-aid",
+    "37": "first-aid",
+    "38": "public-health",
+    "39": "first-aid",
+    "40": "first-aid",
+    "41": "public-health",
+    "42": "public-health",
+    "43": "public-health",
+    "44": "public-health",
+    "45": "public-health",
+    "46": "public-health",
+    "47": "public-health",
+    "48": "public-health",
+    "49": "public-health",
+    "50": "public-health",
+    "51": "communicable",
+    "52": "communicable",
+    "53": "sanitation",
+    "54": "ncd",
+    "55": "ncd",
+    "56": "sanitation",
+    "57": "ncd",
+    "58": "sanitation",
+    "59": "communication",
+    "60": "communication",
+    "61": "communication",
+    "62": "communication",
+    "63": "communication",
+    "64": "communication",
+    "65": "communication",
+    "66": "communication",
+    "67": "communication",
+    "68": "communication",
+    "69": "communicable",
+    "70": "nutrition-microbiology",
+    "71": "management-law",
+    "72": "management-law",
+    "73": "management-law",
+    "74": "management-law",
+    "75": "management-law",
+    "76": "management-law",
+    "77": "management-law",
+    "78": "management-law",
+    "79": "management-law",
+    "80": "management-law",
+    "81": "behavioural",
+    "82": "behavioural",
+    "83": "behavioural",
+    "84": "behavioural",
+    "85": "behavioural",
+    "86": "behavioural",
+    "87": "behavioural",
+    "88": "behavioural",
+    "89": "behavioural",
+    "90": "behavioural",
+    "91": "ncd",
+    "92": "ncd",
+    "93": "ncd",
+    "94": "ncd",
+    "95": "ncd",
+    "96": "ncd",
+    "97": "ncd",
+    "98": "ncd",
+    "99": "ncd",
+    "100": "ncd"
+  }
+}

@@ -54,6 +54,8 @@ import * as hssaTopics from "./hsasan/topics";
 import { papers as hssaPapers } from "./hsasan/questions";
 import * as nurseTopics from "./nurse/topics";
 import { papers as nursePapers } from "./nurse/questions";
+import * as jhiTopics from "./jhi/topics";
+import { papers as jhiPapers } from "./jhi/questions";
 
 export const banks = {
   ldc: {
@@ -298,5 +300,14 @@ export const banks = {
     topicGroups: nurseTopics.topicGroups,
     topics: nurseTopics.topics,
     papers: nursePapers,
+  },
+  jhi: {
+    id: "jhi",
+    name: "Junior Health Inspector",
+    short: "Junior Health Inspector",
+    syllabusRef: jhiTopics.SYLLABUS_REF,
+    topicGroups: jhiTopics.topicGroups,
+    topics: jhiTopics.topics,
+    papers: jhiPapers,
   },
 };

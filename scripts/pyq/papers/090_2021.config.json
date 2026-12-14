@@ -1,0 +1,456 @@
+{
+  "title": "Junior Health Inspector Gr II (Health Services), Cat. 306/2020, 443/2020 to 452/2020, 23 Jul 2021 (Question Code 090/2021)",
+  "idPrefix": "jhi-2021-090",
+  "replace": [],
+  "source": {
+    "type": "pyq",
+    "exam": "Junior Health Inspector",
+    "booklet": "A",
+    "districts": [],
+    "keyType": "final",
+    "category": "306/2020, 443/2020–452/2020",
+    "date": "2021-07-23",
+    "paperCode": "090/2021",
+    "paperUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-07/QUE_2.pdf",
+    "keyUrl": "https://www.keralapsc.gov.in/sites/default/files/2021-08/090_2021.pdf"
+  },
+  "exclude": {
+    "9": "options A and B are printed identically (and C and D)",
+    "33": "deleted by the PSC in the final answer key",
+    "37": "deleted by the PSC in the final answer key",
+    "39": "asks for the vaccine 'lastly introduced' in India, which changes over time",
+    "43": "deleted by the PSC in the final answer key",
+    "45": "deleted by the PSC in the final answer key",
+    "50": "deleted by the PSC in the final answer key",
+    "70": "pre-2024 current affairs (World Health Day 2020 theme)",
+    "73": "disputable key: Zila Parishad members are directly elected since the 73rd Amendment",
+    "75": "disputable key: option C (both) and option D (all of these) mean the same",
+    "92": "the Lorentz formula in the options was lost in extraction"
+  },
+  "fixes": {
+    "1": {
+      "question": "Primary curves of vertebral column are"
+    },
+    "2": {
+      "question": "Venous drainage of heart is into"
+    },
+    "3": {
+      "question": "‘Sphincter of Oddi’ is seen in"
+    },
+    "4": {
+      "question": "Aldosterone increases the excretion of",
+      "fixedOrder": true
+    },
+    "5": {
+      "question": "Amount of air remaining in the air passages and alveoli at the end of quiet expiration is"
+    },
+    "6": {
+      "question": "Hormone which prevent synthesis or release of gonadotropins is"
+    },
+    "7": {
+      "question": "Immature RBCs are known as",
+      "fixedOrder": true
+    },
+    "8": {
+      "question": "Spermatozoa are produced in"
+    },
+    "9": {
+      "question": "True about External Auditory Meatus is"
+    },
+    "10": {
+      "question": "Taste buds are innervated by"
+    },
+    "11": {
+      "question": "The use of drug for curing diseases and relieving their symptoms is concerned with"
+    },
+    "12": {
+      "question": "Oxidation of drug occurs mainly in the"
+    },
+    "13": {
+      "question": "Drug that reduce itching are called",
+      "fixedOrder": true
+    },
+    "14": {
+      "question": "Alteration of a drug in a living organism is known as"
+    },
+    "15": {
+      "question": "All of the following drugs are example of drug inhibitors except"
+    },
+    "16": {
+      "question": "Strain used for BCG Vaccine"
+    },
+    "17": {
+      "question": "The proportion of clinical cases resulting in the severe clinical manifestations is called"
+    },
+    "18": {
+      "question": "Who introduced antiseptic techniques in surgery ?"
+    },
+    "19": {
+      "question": "The first case to come to the attention of the investigator"
+    },
+    "20": {
+      "question": "Disinfection of water by routine chlorination can be classified as"
+    },
+    "21": {
+      "question": "A person who has fallen from a height is suspected of a spinal injury. The first aider should identify the following except"
+    },
+    "22": {
+      "question": "Heimlich maneuver is performed in a victim to"
+    },
+    "23": {
+      "question": "International Day of Disabled Persons is observed on"
+    },
+    "24": {
+      "question": "Yellow, in the four colour code triage system during disaster management, indicates"
+    },
+    "25": {
+      "question": "A person who has been bitten by a snake manifests excessive bleeding from bitten area, vomiting, expansion of eye lids and slow pulse. A first aider should suspect"
+    },
+    "26": {
+      "question": "Rehabilitation which includes restoration of family function and personal dignity and confidence"
+    },
+    "27": {
+      "question": "Expand DALY."
+    },
+    "28": {
+      "question": "The disaster mitigation and emergency prevention in health sector includes one among the following"
+    },
+    "29": {
+      "question": "The main public safety aspect of water quality during rehabilitation phase of disaster"
+    },
+    "30": {
+      "question": "Expand CARE."
+    },
+    "31": {
+      "question": "Objective of Open Vial Policy – 2015"
+    },
+    "32": {
+      "question": "Which among the following disease is having longest incubation period ?"
+    },
+    "33": {
+      "question": "Man-mosquito-man transmission is possible in"
+    },
+    "34": {
+      "question": "Which among the following rickettsia infection is not transmitted through arthropods ?"
+    },
+    "35": {
+      "question": "Which among the following is considered as familial disease ?",
+      "fixedOrder": true
+    },
+    "36": {
+      "question": "Foot-pad culture used for",
+      "fixedOrder": true
+    },
+    "37": {
+      "question": "Which among the following statement is wrong ?"
+    },
+    "38": {
+      "question": "Conventional net treated with insecticide and IRS is recommended for"
+    },
+    "39": {
+      "question": "Which of the following vaccine is lastly introduced in India ?"
+    },
+    "40": {
+      "question": "Which of the following concept is iceberg of disease ?",
+      "fixedOrder": true
+    },
+    "41": {
+      "question": "Name the first country which took initiative to implement family planning programme."
+    },
+    "42": {
+      "question": "Which among the following is not included in the four pillars of Primary Health Care ?"
+    },
+    "43": {
+      "question": "Name the Local Registrar for birth and death.",
+      "fixedOrder": true
+    },
+    "44": {
+      "question": "SET Centre is connected with which disease ?"
+    },
+    "45": {
+      "question": "Among the following which is the responsibly of JHI to control TB ?"
+    },
+    "46": {
+      "question": "“VPD” Stands for",
+      "fixedOrder": true
+    },
+    "47": {
+      "question": "Which one of the following is not an authorized source of Vital Statistic ?"
+    },
+    "48": {
+      "question": "Name the Central Government funded Health Insurance Project Launched in the year 2018."
+    },
+    "49": {
+      "question": "There should be one Primary Health Centre for every ____________ population."
+    },
+    "50": {
+      "question": "Among the following which is the time limit for registration of Birth and Death ?"
+    },
+    "51": {
+      "question": "‘Green belts’ in industrial area comes under the category of"
+    },
+    "52": {
+      "question": "Therapeutic measure in premature infants with hyperbilirubinemia is"
+    },
+    "53": {
+      "question": "Wrong statement about noise."
+    },
+    "54": {
+      "question": "Unit of absorbed dose of radiation",
+      "fixedOrder": true
+    },
+    "55": {
+      "question": "Which one of the following is an inert waste material ?"
+    },
+    "56": {
+      "question": "Estimated number of E.coli in one gram of excreta"
+    },
+    "57": {
+      "question": "Activated sludge process"
+    },
+    "58": {
+      "question": "Filarial parasite in culex mosquito",
+      "fixedOrder": true
+    },
+    "59": {
+      "question": "Which one is a wrong statement ?"
+    },
+    "60": {
+      "question": "Which of the proportion is a rodenticide ?"
+    },
+    "61": {
+      "question": "Purpose of communication",
+      "fixedOrder": true
+    },
+    "62": {
+      "question": "A type of communication in which receiver has the chance of asking questions and clearing doubts"
+    },
+    "63": {
+      "question": "Audience remain as passive in which method of health education ?"
+    },
+    "64": {
+      "question": "Method of health education in which learn by exchanging their views and experiences"
+    },
+    "65": {
+      "question": "The type of communication in which uses accepted form, rule or custom",
+      "fixedOrder": true
+    },
+    "66": {
+      "question": "Flow of information from the audience to the sender is"
+    },
+    "67": {
+      "question": "Headquarter of International Union for Health Education is"
+    },
+    "68": {
+      "question": "“The people have a right and duty to participate individually and collectively in the planning and implementation of their health care” is related to"
+    },
+    "69": {
+      "question": "Which of the following is not a cultural barrier to communication ?"
+    },
+    "70": {
+      "question": "Theme World Health Day 2020"
+    },
+    "71": {
+      "question": "Which of the following is not associated with Panchayati Raj System of India ?"
+    },
+    "72": {
+      "question": "Which of the following is/are included in the structure of Panchayati Raj System ?",
+      "fixedOrder": true
+    },
+    "73": {
+      "question": "Which of the following is true about Zila Parishad ?\ni. An elected body.\nii. Provide essential services and facilities to the rural population.\niii. Established through direct election.\niv. Construct bridges and roads where ever needed.",
+      "fixedOrder": true
+    },
+    "74": {
+      "question": "The new technologies for BMW disposal like chlorine and non-chlorine based systems come under"
+    },
+    "75": {
+      "question": "If any person leaves or take away a person suffering from an infectious disease from a hospital with out permission of Medical Officer in charge or Health Officer shall be punished with",
+      "fixedOrder": true
+    },
+    "76": {
+      "question": "Anganwadi was started by Indian Government as part of which programme ?"
+    },
+    "77": {
+      "question": "Which of the following is/are true about team work skills ?",
+      "fixedOrder": true
+    },
+    "78": {
+      "question": "What is true on barcode system for BMW treatment and disposal ?",
+      "fixedOrder": true
+    },
+    "79": {
+      "question": "Good time management skills includes",
+      "fixedOrder": true
+    },
+    "80": {
+      "question": "High employee turnover is inefficient, management should provide orderly personnel planning"
+    },
+    "81": {
+      "question": "‘Extrovert’ was the term coined by"
+    },
+    "82": {
+      "question": "According to Freud, Super Ego is based on __________ principle.",
+      "fixedOrder": true
+    },
+    "83": {
+      "question": "The period of “Storm and Stress” is"
+    },
+    "84": {
+      "question": "“Hierarchy of Needs” theory put forward by"
+    },
+    "85": {
+      "question": "The Psychologist who developed the concept of Defense Mechanism"
+    },
+    "86": {
+      "question": "Marriage of one woman with several men is"
+    },
+    "87": {
+      "question": "An associative social process is"
+    },
+    "88": {
+      "question": "Who proposed the term “Medical Sociology” ?"
+    },
+    "89": {
+      "question": "Social control by rewards or punishment was called as"
+    },
+    "90": {
+      "question": "“Consanguine Family” which consist of members with ________ relationship.",
+      "fixedOrder": true
+    },
+    "91": {
+      "question": "Non-modifiable risk factors of coronary heart disease include all the following except"
+    },
+    "92": {
+      "question": "Lorentz formula for calculating Body Mass Index is"
+    },
+    "93": {
+      "question": "The phenomenon of persistence of rank order where the blood pressure levels of individuals were followed over a period of years from childhood to adult life",
+      "fixedOrder": true
+    },
+    "94": {
+      "question": "In diabetes, Insulin resistance leads to the following syndrome"
+    },
+    "95": {
+      "question": "The sexually transmitted virus that can be seen in more than 95% of cervical cancer"
+    },
+    "96": {
+      "question": "The largest voluntary organisation working for the care of disadvantaged older people"
+    },
+    "97": {
+      "question": "The most appropriate method of treatment of biomedical waste in yellow plastic bag"
+    },
+    "98": {
+      "question": "The process of mixing waste with cement and other substances in order to minimise the risk of toxic substances migrating to ground water"
+    },
+    "99": {
+      "question": "The major manifestations in revised Jones criteria for the diagnosis of Rheumatic Heart Disease are the following except"
+    },
+    "100": {
+      "question": "The corner stone of palliative care is"
+    }
+  },
+  "factCheck": {},
+  "topics": {
+    "1": "anatomy",
+    "2": "anatomy",
+    "3": "anatomy",
+    "4": "anatomy",
+    "5": "anatomy",
+    "6": "anatomy",
+    "7": "anatomy",
+    "8": "anatomy",
+    "9": "anatomy",
+    "10": "anatomy",
+    "11": "nutrition-microbiology",
+    "12": "nutrition-microbiology",
+    "13": "nutrition-microbiology",
+    "14": "nutrition-microbiology",
+    "15": "nutrition-microbiology",
+    "16": "nutrition-microbiology",
+    "17": "nutrition-microbiology",
+    "18": "nutrition-microbiology",
+    "19": "communicable",
+    "20": "nutrition-microbiology",
+    "21": "first-aid",
+    "22": "first-aid",
+    "23": "first-aid",
+    "24": "first-aid",
+    "25": "first-aid",
+    "26": "first-aid",
+    "27": "public-health",
+    "28": "first-aid",
+    "29": "first-aid",
+    "30": "first-aid",
+    "31": "communicable",
+    "32": "communicable",
+    "33": "communicable",
+    "34": "communicable",
+    "35": "communicable",
+    "36": "communicable",
+    "37": "communicable",
+    "38": "communicable",
+    "39": "communicable",
+    "40": "communicable",
+    "41": "public-health",
+    "42": "public-health",
+    "43": "public-health",
+    "44": "public-health",
+    "45": "public-health",
+    "46": "public-health",
+    "47": "public-health",
+    "48": "public-health",
+    "49": "public-health",
+    "50": "public-health",
+    "51": "sanitation",
+    "52": "sanitation",
+    "53": "sanitation",
+    "54": "sanitation",
+    "55": "sanitation",
+    "56": "sanitation",
+    "57": "sanitation",
+    "58": "sanitation",
+    "59": "sanitation",
+    "60": "sanitation",
+    "61": "communication",
+    "62": "communication",
+    "63": "communication",
+    "64": "communication",
+    "65": "communication",
+    "66": "communication",
+    "67": "communication",
+    "68": "communication",
+    "69": "communication",
+    "70": "communication",
+    "71": "management-law",
+    "72": "management-law",
+    "73": "management-law",
+    "74": "ncd",
+    "75": "management-law",
+    "76": "management-law",
+    "77": "management-law",
+    "78": "ncd",
+    "79": "management-law",
+    "80": "management-law",
+    "81": "behavioural",
+    "82": "behavioural",
+    "83": "behavioural",
+    "84": "behavioural",
+    "85": "behavioural",
+    "86": "behavioural",
+    "87": "behavioural",
+    "88": "behavioural",
+    "89": "behavioural",
+    "90": "behavioural",
+    "91": "ncd",
+    "92": "ncd",
+    "93": "ncd",
+    "94": "ncd",
+    "95": "ncd",
+    "96": "ncd",
+    "97": "ncd",
+    "98": "ncd",
+    "99": "ncd",
+    "100": "ncd"
+  }
+}
